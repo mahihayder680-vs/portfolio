@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&amp;family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"background":"#fcf9f3","surface-tint":"#5f5e5e","outline":"#747878","on-primary-container":"#858383","surface-container-high":"#ebe8e2","inverse-primary":"#c8c6c5","surface-container-low":"#f6f3ed","on-primary-fixed":"#1c1b1b","tertiary-fixed-dim":"#cbc6bc","secondary-container":"#e4dfd8","secondary-fixed-dim":"#cbc6bf","on-secondary-fixed":"#1d1b17","error":"#ba1a1a","on-tertiary":"#ffffff","primary":"#000000","on-secondary":"#ffffff","primary-container":"#1c1b1b","surface-dim":"#dcdad4","on-surface-variant":"#444748","primary-fixed-dim":"#c8c6c5","on-tertiary-fixed-variant":"#4a463f","surface-variant":"#e5e2dc","surface-container":"#f0eee8","on-tertiary-container":"#88837b","inverse-surface":"#31312d","on-error":"#ffffff","outline-variant":"#c4c7c7","on-tertiary-fixed":"#1e1b15","error-container":"#ffdad6","on-background":"#1c1c18","tertiary-fixed":"#e8e2d8","on-secondary-fixed-variant":"#494641","surface-container-highest":"#e5e2dc","surface":"#fcf9f3","surface-bright":"#fcf9f3","on-secondary-container":"#65625d","tertiary-container":"#1e1b15","tertiary":"#000000","secondary":"#615e59","secondary-fixed":"#e7e2db","on-surface":"#1c1c18","inverse-on-surface":"#f3f0ea","surface-container-lowest":"#ffffff","primary-fixed":"#e5e2e1","on-primary-fixed-variant":"#474646","on-error-container":"#93000a","on-primary":"#ffffff"},borderRadius:{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},spacing:{"margin-desktop":"4rem","gutter":"1.5rem","gutter-desktop":"2.5rem","space-md":"1rem","space-lg":"1.75rem","margin":"1.25rem","space-xs":"0.25rem","margin-tablet":"2.5rem","space-xl":"3rem","space-sm":"0.5rem"},fontFamily:{"headline-lg":["Bodoni Moda"],"label-caps-sm":["Hanken Grotesk"],"headline-lg-mobile":["Bodoni Moda"],"body-sm":["Hanken Grotesk"],"headline-sm":["Bodoni Moda"],"title-editorial":["Bodoni Moda"],"display-hero":["Bodoni Moda"],"headline-md":["Bodoni Moda"],"body-lg":["Hanken Grotesk"],"label-caps-md":["Hanken Grotesk"],"body-md":["Hanken Grotesk"],"display-hero-mobile":["Bodoni Moda"],"price-numeral":["Hanken Grotesk"]},fontSize:{"headline-lg":["48px",{"lineHeight":"52px","letterSpacing":"-0.02em","fontWeight":"400"}],"label-caps-sm":["10px",{"lineHeight":"14px","letterSpacing":"0.15em","fontWeight":"600"}],"headline-lg-mobile":["32px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"400"}],"body-sm":["12px",{"lineHeight":"18px","letterSpacing":"0.02em","fontWeight":"400"}],"headline-sm":["22px",{"lineHeight":"28px","letterSpacing":"0em","fontWeight":"500"}],"title-editorial":["18px",{"lineHeight":"24px","letterSpacing":"0.02em","fontWeight":"600"}],"display-hero":["72px",{"lineHeight":"76px","letterSpacing":"-0.03em","fontWeight":"400"}],"headline-md":["28px",{"lineHeight":"34px","letterSpacing":"-0.01em","fontWeight":"500"}],"body-lg":["16px",{"lineHeight":"26px","letterSpacing":"0.01em","fontWeight":"400"}],"label-caps-md":["12px",{"lineHeight":"16px","letterSpacing":"0.12em","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"22px","letterSpacing":"0.015em","fontWeight":"400"}],"display-hero-mobile":["40px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"400"}],"price-numeral":["14px",{"lineHeight":"18px","letterSpacing":"0.05em","fontWeight":"500"}]}}}}</script></head><body class="bg-surface text-on-surface antialiased selection:bg-primary selection:text-on-primary"><div class="fixed top-0 left-0 w-full z-50 bg-surface/95 backdrop-blur-md border-b border-surface-container-highest"><div class="bg-primary text-on-primary px-margin md:px-margin-desktop py-space-xs"><div class="max-w-[1680px] mx-auto flex items-center justify-between font-label-caps-sm text-label-caps-sm uppercase tracking-widest"><div class="hidden md:flex items-center gap-space-sm text-secondary-fixed-dim hover:text-on-primary cursor-pointer transition-colors"><span>USD $</span><span class="opacity-40">|</span><span>GLOBAL</span></div><div class="flex-1 text-center truncate px-space-sm text-on-primary font-medium">COMPLIMENTARY WORLDWIDE EXPRESS SHIPPING ON ORDERS OVER $300 — EXPLORE THE AUTUMN/WINTER COLLECTION</div><div class="hidden md:flex items-center gap-space-sm text-secondary-fixed-dim"><button class="hover:text-on-primary transition-colors flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">close</span></button></div></div></div><header class="w-full"><div class="h-20 max-w-[1680px] mx-auto px-margin md:px-margin-desktop flex items-center justify-between"><div class="flex items-center gap-space-md"><img alt="VELORA Wordmark Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrB0-RD8eHcl-d9ywLDvcOrrf5VDQa3JSZJYsFmL4RhWfR1Q6aNOFvcfgmZYcnTmktAo6CEjPJaJ1ocVCgpNcCP36DO7BpGT0_DPWtO2hk_G1aNeq3dLfb2tvU30UgvWbUAO31o3UAePAs6wP4nf5Dxhc4N9227W9SVukeGCr5flozeAkK8L4EAk2XsWjnb0zKU4zuEkE8EGVR6FPJ2Q-ytWObOSH5x6NDrUxWjFvQ"/><nav class="hidden lg:flex items-center gap-space-lg ml-space-md" data-active-classes="text-primary border-b border-primary pb-0.5"><a class="font-label-caps-md text-label-caps-md uppercase text-on-surface-variant hover:text-on-surface transition-colors" data-path="new-arrivals" href="#">New Arrivals</a><a class="font-label-caps-md text-label-caps-md uppercase text-on-surface-variant hover:text-on-surface transition-colors" data-path="women" href="#">Women</a><a class="font-label-caps-md text-label-caps-md uppercase text-on-surface-variant hover:text-on-surface transition-colors" data-path="men" href="#">Men</a><a class="font-label-caps-md text-label-caps-md uppercase text-on-surface-variant hover:text-on-surface transition-colors" data-path="collections" href="#">Collections</a><a class="font-label-caps-md text-label-caps-md uppercase text-on-surface-variant hover:text-on-surface transition-colors" data-path="editorial" href="#">Editorial</a></nav></div><div class="flex items-center gap-space-md md:gap-space-lg"><button class="flex items-center gap-space-xs text-on-surface-variant hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[20px]">search</span><span class="hidden xl:inline font-label-caps-sm text-label-caps-sm uppercase">Search</span></button><a class="flex items-center gap-space-xs text-on-surface-variant hover:text-on-surface transition-colors" data-path="client-account" href="#"><span class="material-symbols-outlined text-[20px]">account_circle</span><span class="hidden xl:inline font-label-caps-sm text-label-caps-sm uppercase">Account</span></a><a class="flex items-center gap-space-xs text-on-surface-variant hover:text-on-surface transition-colors" data-path="shopping-bag" href="#"><span class="material-symbols-outlined text-[20px]">shopping_bag</span><span class="font-label-caps-sm text-label-caps-sm uppercase">Bag (0)</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header></div><main class="w-full pt-[108px] bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- Top Notification & Free Shipping Progress Bar Bar -->
+<div class="w-full bg-surface-container-low px-margin md:px-margin-desktop py-space-md">
+<div class="max-w-[1680px] mx-auto flex flex-col md:flex-row items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm text-on-surface">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+<span class="font-label-caps-md text-label-caps-md uppercase tracking-wider">
+          Complimentary Worldwide Express Delivery on All Orders Exceeding $300 USD
+        </span>
+</div>
+<!-- Shipping Threshold Progress Indicator -->
+<div class="w-full md:w-80 flex flex-col gap-1.5">
+<div class="flex items-center justify-between font-label-caps-sm text-label-caps-sm text-secondary">
+<span class="text-on-surface font-medium uppercase tracking-widest" id="shipping-progress-text">
+            Qualified for Complimentary Express Shipping
+          </span>
+<span class="font-price-numeral text-price-numeral text-on-surface font-semibold" id="shipping-badge">100%</span>
+</div>
+<div class="w-full h-1 bg-surface-container-highest overflow-hidden">
+<div class="h-full bg-primary transition-all duration-500 ease-out" id="shipping-progress-bar" style="width: 100%"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Breadcrumbs & Editorial Header -->
+<section class="w-full max-w-[1680px] mx-auto px-margin md:px-margin-desktop pt-space-lg pb-space-md">
+<nav class="flex items-center gap-2 font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-secondary mb-space-md">
+<a class="hover:text-on-surface transition-colors" href="#">Home</a>
+<span>/</span>
+<a class="hover:text-on-surface transition-colors" href="#">Client Services</a>
+<span>/</span>
+<span class="text-on-surface">Shopping Bag (<span id="crumb-item-count">2</span>)</span>
+</nav>
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm pb-space-lg border-b border-surface-container-highest">
+<div>
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.25em] text-secondary block mb-space-xs">
+          Autumn / Winter 2025 Permanent Collection
+        </span>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Shopping Bag</h1>
+</div>
+<div class="flex items-center gap-space-md">
+<span class="font-body-sm text-body-sm text-secondary hidden sm:inline">
+          Review your atelier selections &amp; complimentary archival presentation
+        </span>
+<button class="flex items-center gap-space-xs font-label-caps-sm text-label-caps-sm uppercase tracking-widest px-4 py-2 bg-surface-container hover:bg-surface-container-high transition-colors text-on-surface" id="open-drawer-btn">
+<span class="material-symbols-outlined text-[16px]">dock_to_left</span>
+<span>Quick Drawer View</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Main Bag Content: Two-Column Architecture -->
+<section class="w-full max-w-[1680px] mx-auto px-margin md:px-margin-desktop py-space-lg">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-start">
+<!-- LEFT COLUMN: Cart Items -->
+<div class="lg:col-span-8 flex flex-col">
+<!-- Table Column Legend -->
+<div class="hidden sm:grid grid-cols-12 pb-space-sm text-secondary font-label-caps-sm text-label-caps-sm uppercase tracking-widest border-b border-surface-container-highest">
+<div class="col-span-6">Garment &amp; Specifications</div>
+<div class="col-span-3 text-center">Quantity</div>
+<div class="col-span-3 text-right">Price Subtotal</div>
+</div>
+<div class="flex flex-col divide-y divide-surface-container-highest" id="cart-items-container">
+<!-- ITEM 1: The Oversized Blazer -->
+<article class="py-space-lg grid grid-cols-1 sm:grid-cols-12 gap-space-md items-start group transition-all duration-300" id="cart-item-1">
+<div class="sm:col-span-6 flex gap-space-md">
+<div class="w-24 sm:w-28 h-36 sm:h-40 bg-surface-container-high overflow-hidden shrink-0">
+<img alt="The Oversized Double-Breasted Tailored Blazer in Sand Dune" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" src="https://lh3.googleusercontent.com/aida/ALJJyrBzEqgvM2xNd1AcUxC8bnEFujaLRmnlqp_ZMlHfEExXLHAJYjg9lBMEAV2DicF9BkcOw4vZSYIMC8uVFlDk9qropRAe6erQKJ3rX2YezqJInuBmB30ev5W3xI37rFdgGeiKlGRgtGIGhLZyVDazUigL3M_DCDMc01dlxKnS8IykBRsUXeCGf49WP7F8xsEdUTDVz93v09zjyiHvcCPSdrghHxsZYZkxxyuZuoqsAg"/>
+</div>
+<div class="flex flex-col justify-between py-1 min-w-0">
+<div>
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-secondary">Ready-to-Wear</span>
+<h2 class="font-title-editorial text-title-editorial text-on-surface tracking-tight mt-0.5 mb-1">
+                    The Oversized Tailored Blazer
+                  </h2>
+<div class="space-y-0.5 font-body-sm text-body-sm text-secondary">
+<p><span class="text-on-surface">Color:</span> Sand Dune Melange</p>
+<p><span class="text-on-surface">Size:</span> 38 FR / S</p>
+<p><span class="text-on-surface">Art. Nº:</span> 849-825-TN</p>
+</div>
+</div>
+<div class="pt-space-sm flex items-center gap-space-md">
+<button class="font-label-caps-sm text-label-caps-sm uppercase text-secondary hover:text-error transition-colors flex items-center gap-1 group/btn" onclick="removeItem(1)">
+<span class="material-symbols-outlined text-[14px]">close</span>
+<span class="underline underline-offset-4">Remove</span>
+</button>
+<span class="text-surface-container-highest">|</span>
+<button class="font-label-caps-sm text-label-caps-sm uppercase text-secondary hover:text-on-surface transition-colors underline underline-offset-4">
+                    Save to Wishlist
+                  </button>
+</div>
+</div>
+</div>
+<!-- Item 1 Quantity Controller -->
+<div class="sm:col-span-3 flex sm:justify-center items-center">
+<div class="flex items-center border border-surface-container-highest bg-surface-container-low">
+<button aria-label="Decrease quantity" class="w-9 h-9 flex items-center justify-center text-on-surface hover:bg-surface-container-highest transition-colors" onclick="updateQty(1, -1)">
+<span class="material-symbols-outlined text-[16px]">remove</span>
+</button>
+<span class="w-10 text-center font-price-numeral text-price-numeral text-on-surface font-semibold select-none" id="qty-val-1">1</span>
+<button aria-label="Increase quantity" class="w-9 h-9 flex items-center justify-center text-on-surface hover:bg-surface-container-highest transition-colors" onclick="updateQty(1, 1)">
+<span class="material-symbols-outlined text-[16px]">add</span>
+</button>
+</div>
+</div>
+<!-- Item 1 Price Calculation -->
+<div class="sm:col-span-3 flex flex-row sm:flex-col justify-between sm:justify-start sm:items-end gap-1">
+<div class="font-price-numeral text-price-numeral font-semibold text-on-surface tracking-wider text-right">
+                $<span id="item-subtotal-1">189</span>.00 USD
+              </div>
+<span class="font-label-caps-sm text-label-caps-sm text-secondary uppercase tracking-widest sm:text-right">
+                ($189.00 each)
+              </span>
+<!-- Complimentary Archival Ribbon Gift Checkbox -->
+<label class="mt-space-md sm:mt- space-md flex items-start gap-2 cursor-pointer select-none text-left">
+<input checked="" class="mt-0.5 h-3.5 w-3.5 rounded-none border-surface-container-highest accent-primary" type="checkbox"/>
+<span class="font-body-sm text-[11px] leading-tight text-secondary">
+                  Complimentary Archival Box &amp; Silk Ribbon
+                </span>
+</label>
+</div>
+</article>
+<!-- ITEM 2: Travertine Calfskin Tote -->
+<article class="py-space-lg grid grid-cols-1 sm:grid-cols-12 gap-space-md items-start group transition-all duration-300" id="cart-item-2">
+<div class="sm:col-span-6 flex gap-space-md">
+<div class="w-24 sm:w-28 h-36 sm:h-40 bg-surface-container-high overflow-hidden shrink-0">
+<img alt="Travertine Calfskin Tote Bag in Smooth Noir Leather" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" src="https://lh3.googleusercontent.com/aida/ALJJyrComieJO37z_HNsI_Sv5-zEsDiZzmv1Dth08Qmrl57oCt2WrJ450KzCOi3XynGAHBwA2PyyjkpegCapXzOlO0nXEZfIZy5epbn7etyUzn-bxg4QC5XTDcOgqvsavkdmNQPlXAktbJJ3-ehbukWROTUvqBdvnGJPrZtgCpGy_0z_Cg5q-9TZ7-TyJUvDPEo43lzPUXVNMJZhGgTKVIxd5Kp9HST54pQPA-oK1G3mmts"/>
+</div>
+<div class="flex flex-col justify-between py-1 min-w-0">
+<div>
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-secondary">Fine Leathergoods</span>
+<h2 class="font-title-editorial text-title-editorial text-on-surface tracking-tight mt-0.5 mb-1">
+                    Travertine Calfskin Tote
+                  </h2>
+<div class="space-y-0.5 font-body-sm text-body-sm text-secondary">
+<p><span class="text-on-surface">Color:</span> Noir Satiné</p>
+<p><span class="text-on-surface">Hardware:</span> Brushed 24k Gold Plate</p>
+<p><span class="text-on-surface">Art. Nº:</span> 392-104-BK</p>
+</div>
+</div>
+<div class="pt-space-sm flex items-center gap-space-md">
+<button class="font-label-caps-sm text-label-caps-sm uppercase text-secondary hover:text-error transition-colors flex items-center gap-1" onclick="removeItem(2)">
+<span class="material-symbols-outlined text-[14px]">close</span>
+<span class="underline underline-offset-4">Remove</span>
+</button>
+<span class="text-surface-container-highest">|</span>
+<button class="font-label-caps-sm text-label-caps-sm uppercase text-secondary hover:text-on-surface transition-colors underline underline-offset-4">
+                    Save to Wishlist
+                  </button>
+</div>
+</div>
+</div>
+<!-- Item 2 Quantity Controller -->
+<div class="sm:col-span-3 flex sm:justify-center items-center">
+<div class="flex items-center border border-surface-container-highest bg-surface-container-low">
+<button aria-label="Decrease quantity" class="w-9 h-9 flex items-center justify-center text-on-surface hover:bg-surface-container-highest transition-colors" onclick="updateQty(2, -1)">
+<span class="material-symbols-outlined text-[16px]">remove</span>
+</button>
+<span class="w-10 text-center font-price-numeral text-price-numeral text-on-surface font-semibold select-none" id="qty-val-2">1</span>
+<button aria-label="Increase quantity" class="w-9 h-9 flex items-center justify-center text-on-surface hover:bg-surface-container-highest transition-colors" onclick="updateQty(2, 1)">
+<span class="material-symbols-outlined text-[16px]">add</span>
+</button>
+</div>
+</div>
+<!-- Item 2 Price Calculation -->
+<div class="sm:col-span-3 flex flex-row sm:flex-col justify-between sm:justify-start sm:items-end gap-1">
+<div class="font-price-numeral text-price-numeral font-semibold text-on-surface tracking-wider text-right">
+                $<span id="item-subtotal-2">560</span>.00 USD
+              </div>
+<span class="font-label-caps-sm text-label-caps-sm text-secondary uppercase tracking-widest sm:text-right">
+                ($560.00 each)
+              </span>
+<label class="mt-space-md flex items-start gap-2 cursor-pointer select-none text-left">
+<input checked="" class="mt-0.5 h-3.5 w-3.5 rounded-none border-surface-container-highest accent-primary" type="checkbox"/>
+<span class="font-body-sm text-[11px] leading-tight text-secondary">
+                  Protective Twill Dustbag &amp; Authenticity Card
+                </span>
+</label>
+</div>
+</article>
+</div>
+<!-- Cart Lower Secondary Actions -->
+<div class="pt-space-lg mt-space-sm border-t border-surface-container-highest flex flex-col sm:flex-row items-start sm:items-center justify-between gap-space-md">
+<a class="font-label-caps-md text-label-caps-md uppercase tracking-widest text-primary flex items-center gap-2 group hover:text-secondary transition-colors" href="#">
+<span class="material-symbols-outlined text-[16px] group-hover:-translate-x-1 transition-transform">arrow_back</span>
+<span class="border-b border-primary pb-0.5">Continue Exploring Collection</span>
+</a>
+<div class="flex items-center gap-space-lg">
+<button class="font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-secondary hover:text-error transition-colors" onclick="clearBag()">
+              Empty Cart
+            </button>
+<span class="text-surface-container-highest">/</span>
+<button class="font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-on-surface hover:text-secondary transition-colors flex items-center gap-1" onclick="togglePromoAccordion()">
+<span class="material-symbols-outlined text-[16px]">sell</span>
+<span>Atelier Code or Gift Card</span>
+</button>
+</div>
+</div>
+<!-- Hidden Promo Code Drawer/Section -->
+<div class="hidden mt-space-md p-space-md bg-surface-container-low transition-all" id="promo-section">
+<div class="max-w-md">
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-secondary block mb-2">
+              Apply Private Client Voucher or Seasonal Monogram Privilege
+            </span>
+<div class="flex gap-2">
+<input class="flex-1 bg-surface border-b border-on-surface px-3 py-2 font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-on-surface focus:outline-none placeholder:text-secondary" id="promo-input" placeholder="ENTER CODE (E.G. VELORA2025)" type="text"/>
+<button class="bg-primary text-on-primary px-6 py-2 font-label-caps-sm text-label-caps-sm uppercase tracking-widest hover:bg-surface-tint transition-colors" onclick="applyPromo()">
+                Apply
+              </button>
+</div>
+<p class="mt-2 font-body-sm text-[12px] text-secondary hidden" id="promo-feedback"></p>
+</div>
+</div>
+<!-- Atelier Services Callouts -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md mt-space-xl pt-space-lg border-t border-surface-container-highest">
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-[20px] text-primary shrink-0">package_2</span>
+<div>
+<h3 class="font-label-caps-md text-label-caps-md uppercase tracking-wider text-on-surface">Signature Packaging</h3>
+<p class="font-body-sm text-body-sm text-secondary mt-1">Each order arrives encased in archival matte cream boxes tied with heavy ribbed grosgrain.</p>
+</div>
+</div>
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-[20px] text-primary shrink-0">eco</span>
+<div>
+<h3 class="font-label-caps-md text-label-caps-md uppercase tracking-wider text-on-surface">Zero-Carbon Routing</h3>
+<p class="font-body-sm text-body-sm text-secondary mt-1">Direct European fulfillment with 100% certified atmospheric carbon offset programs.</p>
+</div>
+</div>
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-[20px] text-primary shrink-0">published_with_changes</span>
+<div>
+<h3 class="font-label-caps-md text-label-caps-md uppercase tracking-wider text-on-surface">30-Day Atelier Return</h3>
+<p class="font-body-sm text-body-sm text-secondary mt-1">Pre-paid international courier collection scheduled at your preferred private residence.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- RIGHT COLUMN: Order Summary Card (Sticky) -->
+<aside class="lg:col-span-4 sticky top-28">
+<div class="bg-surface-container-low p-space-lg border border-surface-container-highest">
+<div class="flex items-baseline justify-between pb-space-sm border-b border-surface-container-highest">
+<h2 class="font-title-editorial text-title-editorial text-on-surface tracking-tight">Order Summary</h2>
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-secondary">
+<span id="summary-items-count">2</span> Items
+            </span>
+</div>
+<!-- Pricing Line Items -->
+<div class="py-space-md space-y-3 font-body-sm text-body-sm border-b border-surface-container-highest">
+<div class="flex justify-between items-center">
+<span class="text-secondary">Subtotal</span>
+<span class="font-price-numeral text-price-numeral text-on-surface font-medium">
+                $<span id="summary-subtotal">749</span>.00 USD
+              </span>
+</div>
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-1.5">
+<span class="text-secondary">Worldwide Express Delivery</span>
+<span class="material-symbols-outlined text-[14px] text-secondary cursor-help" title="Complimentary express door-to-door courier service.">info</span>
+</div>
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-primary font-bold">
+                COMPLIMENTARY
+              </span>
+</div>
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-1.5">
+<span class="text-secondary">Customs, Duties &amp; Taxes</span>
+<span class="material-symbols-outlined text-[14px] text-secondary cursor-help" title="Delivered Duty Paid (DDP). No additional fees due at destination.">info</span>
+</div>
+<span class="font-body-sm text-body-sm text-secondary uppercase tracking-wider">
+                INCLUDED (DDP)
+              </span>
+</div>
+<div class="hidden flex justify-between items-center text-primary" id="promo-discount-row">
+<span class="font-label-caps-sm uppercase tracking-widest">Seasonal Privilege (-10%)</span>
+<span class="font-price-numeral font-semibold">-$<span id="promo-discount-val">0</span>.00</span>
+</div>
+</div>
+<!-- Total Calculation -->
+<div class="py-space-md flex justify-between items-baseline">
+<div>
+<span class="font-headline-sm text-headline-sm text-on-surface">Estimated Total</span>
+<span class="block font-label-caps-sm text-label-caps-sm text-secondary uppercase tracking-widest mt-0.5">
+                Taxes, VAT and Duties Included
+              </span>
+</div>
+<div class="text-right">
+<div class="font-headline-sm text-headline-sm text-on-surface font-semibold tracking-tight">
+                $<span id="summary-total">749</span>.00
+              </div>
+<span class="font-label-caps-sm text-label-caps-sm text-secondary uppercase tracking-widest">USD Currency</span>
+</div>
+</div>
+<!-- Checkout Primary CTA Button -->
+<div class="pt-space-sm space-y-3">
+<button class="w-full bg-primary text-on-primary h-12 px-space-md flex items-center justify-between font-label-caps-md text-label-caps-md uppercase tracking-[0.18em] hover:bg-surface-tint transition-all duration-200" onclick="handleCheckout()">
+<span class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">lock</span>
+<span>Proceed to Checkout</span>
+</span>
+<span class="font-price-numeral text-price-numeral">
+                $<span id="checkout-btn-total">749</span> USD
+              </span>
+</button>
+<!-- Express Checkout Options -->
+<div class="relative py-2 flex items-center justify-center">
+<div class="absolute inset-0 flex items-center"><div class="w-full border-t border-surface-container-highest"></div></div>
+<span class="relative bg-surface-container-low px-2 font-label-caps-sm text-label-caps-sm text-secondary uppercase tracking-widest">
+                Instant Express Pay
+              </span>
+</div>
+<div class="grid grid-cols-3 gap-2">
+<button class="h-10 bg-[#000000] text-white flex items-center justify-center hover:opacity-90 transition-opacity" title="Apple Pay">
+<span class="font-bold text-[13px] tracking-tight">Pay</span>
+</button>
+<button class="h-10 bg-white border border-surface-container-highest text-black flex items-center justify-center hover:bg-surface-container transition-colors" title="Google Pay">
+<span class="font-medium text-[12px] tracking-wide text-secondary">GPay</span>
+</button>
+<button class="h-10 bg-[#ffc439] text-[#003087] flex items-center justify-center hover:brightness-95 transition-all font-bold italic text-[13px]" title="PayPal">
+                PayPal
+              </button>
+</div>
+</div>
+<!-- Concierge Assistance Accordion -->
+<div class="mt-space-lg pt-space-md border-t border-surface-container-highest space-y-2">
+<div class="flex items-start gap-2 text-secondary">
+<span class="material-symbols-outlined text-[16px] text-primary shrink-0 mt-0.5">support_agent</span>
+<div class="font-body-sm text-[12px] leading-relaxed">
+<span class="text-on-surface font-medium block">Private Concierge &amp; Sizing Consultation</span>
+                Our Parisian stylists are available via telephone or encrypted messaging:
+                <a class="block text-primary underline underline-offset-2 mt-0.5 hover:text-secondary" href="#">+33 1 42 68 55 00</a>
+</div>
+</div>
+<div class="flex items-center gap-2 pt-2 text-[11px] font-label-caps-sm uppercase tracking-widest text-secondary">
+<span class="material-symbols-outlined text-[14px]">shield</span>
+<span>Bank-Grade 256-Bit SSL Encryption</span>
+</div>
+</div>
+</div>
+</aside>
+</div>
+</section>
+<!-- Section 3: Curated Additions / "Complete the Atelier Ensemble" -->
+<section class="w-full max-w-[1680px] mx-auto px-margin md:px-margin-desktop py-space-xl border-t border-surface-container-highest mt-space-lg">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-space-lg gap-space-sm">
+<div>
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-[0.2em] text-secondary block mb-space-xs">
+          Hand-Selected Pairings
+        </span>
+<h2 class="font-headline-md text-headline-md text-on-surface tracking-tight">Complete The Atelier Ensemble</h2>
+</div>
+<a class="font-label-caps-md text-label-caps-md uppercase tracking-widest text-primary hover:text-secondary transition-colors flex items-center gap-1 group" href="#">
+<span>View Curated Runway Looks</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">east</span>
+</a>
+</div>
+<!-- 4-Column Editorial Recommendation Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-desktop">
+<!-- Suggestion 1: Cardholder -->
+<article class="flex flex-col group">
+<div class="relative aspect-[3/4] bg-surface-container-high overflow-hidden mb-space-md">
+<img alt="Atelier Veneziano Minimalist Italian Leather Cardholder" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhAb2pPUjQGBXaNWQdy8LZ7Xapgx68nw1STb9WUj2m8gV41C8u8EVv8y1-wOvw7obpQrgr35svn01suR9Yc67hDH4HRuglPHP3Etrh-yi9oOiHhHdXQPa4Gnmd-wpDUOZJMh4SVB-8E_5d98wDw_Hp1yRhNEw_wUqitnnjiZXt85Gc6x4b_QghQpkqbgYZjzXGak06jkaWqChDsL263zFqIq-1E2JGCGUQSE0qPA"/>
+<button class="absolute bottom-0 left-0 w-full bg-primary/95 backdrop-blur-sm text-on-primary py-3 font-label-caps-sm text-label-caps-sm uppercase tracking-widest opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2 hover:bg-primary" onclick="addSuggestedItem('Atelier Leather Cardholder', 140, 'https://lh3.googleusercontent.com/aida-public/AB6AXuBhAb2pPUjQGBXaNWQdy8LZ7Xapgx68nw1STb9WUj2m8gV41C8u8EVv8y1-wOvw7obpQrgr35svn01suR9Yc67hDH4HRuglPHP3Etrh-yi9oOiHhHdXQPa4Gnmd-wpDUOZJMh4SVB-8E_5d98wDw_Hp1yRhNEw_wUqitnnjiZXt85Gc6x4b_QghQpkqbgYZjzXGak06jkaWqChDsL263zFqIq-1E2JGCGUQSE0qPA')">
+<span class="material-symbols-outlined text-[14px]">add</span>
+<span>Quick Add to Bag</span>
+</button>
+</div>
+<div class="flex items-start justify-between gap-2">
+<div>
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-secondary">Accessories</span>
+<h3 class="font-title-editorial text-title-editorial text-on-surface tracking-tight mt-0.5">
+              Venetian Leather Cardholder
+            </h3>
+<p class="font-body-sm text-body-sm text-secondary">Noir Calfskin / Hand-Stitched</p>
+</div>
+<span class="font-price-numeral text-price-numeral font-medium text-on-surface">$140</span>
+</div>
+</article>
+<!-- Suggestion 2: Cashmere Sweater -->
+<article class="flex flex-col group">
+<div class="relative aspect-[3/4] bg-surface-container-high overflow-hidden mb-space-md">
+<img alt="Grade-A Mongolian Cashmere Ribbed Sweater in Warm Sand" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHpIesqseJdKMBEj9CIn1AhauQLaG8X7u0sTgwb88mMRROr2TpilgjNU9tS7rTzcfxwula1ozNkFWQ58VvzCdQfre3RcbUpfIqYB8Uux1NbGame0aV1eLdxhUY7w5HA6mhw8MsLHQ2igfKG3Tfjj-IWuZSq-bXLxXeqK3B5VU-ErY04ErK3l44Jcr2PlDgdKW25c63JJPn471w2e3CbwSbG1jaXu7dwVBiUt5i2Q"/>
+<button class="absolute bottom-0 left-0 w-full bg-primary/95 backdrop-blur-sm text-on-primary py-3 font-label-caps-sm text-label-caps-sm uppercase tracking-widest opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2 hover:bg-primary" onclick="addSuggestedItem('Mongolian Cashmere Knit', 340, 'https://lh3.googleusercontent.com/aida-public/AB6AXuBHpIesqseJdKMBEj9CIn1AhauQLaG8X7u0sTgwb88mMRROr2TpilgjNU9tS7rTzcfxwula1ozNkFWQ58VvzCdQfre3RcbUpfIqYB8Uux1NbGame0aV1eLdxhUY7w5HA6mhw8MsLHQ2igfKG3Tfjj-IWuZSq-bXLxXeqK3B5VU-ErY04ErK3l44Jcr2PlDgdKW25c63JJPn471w2e3CbwSbG1jaXu7dwVBiUt5i2Q')">
+<span class="material-symbols-outlined text-[14px]">add</span>
+<span>Quick Add to Bag</span>
+</button>
+</div>
+<div class="flex items-start justify-between gap-2">
+<div>
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-secondary">Knitwear</span>
+<h3 class="font-title-editorial text-title-editorial text-on-surface tracking-tight mt-0.5">
+              Mongolian Cashmere Knit
+            </h3>
+<p class="font-body-sm text-body-sm text-secondary">Sand Melange / Ribbed Trim</p>
+</div>
+<span class="font-price-numeral text-price-numeral font-medium text-on-surface">$340</span>
+</div>
+</article>
+<!-- Suggestion 3: Draped Silk Slip Dress -->
+<article class="flex flex-col group">
+<div class="relative aspect-[3/4] bg-surface-container-high overflow-hidden mb-space-md">
+<img alt="Draped Silk Slip Dress in Fluid Black Silk" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" src="https://lh3.googleusercontent.com/aida/ALJJyrDqWVjBe8PiLxjSlN8U6R-bMSdkZOZUr51JmFHAiCODqJ0p8UeX_YwNNF-HypvtivrpCFR_2eOIhOQPnvfA9P2EdH4VIElGVPDTy81m3qATjmK3YEHM8qVO7MB5tNV8vhJhfZhMRnLPHX8QOBM5ua6k47Qm4DbJfMXjv7Ln79ekNDG6_UgDIwFUX8L-FWvy7cXfcL4cHDn_-ulCvcf1UTxKrBhrrKZBidXHFyjQmNc"/>
+<button class="absolute bottom-0 left-0 w-full bg-primary/95 backdrop-blur-sm text-on-primary py-3 font-label-caps-sm text-label-caps-sm uppercase tracking-widest opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2 hover:bg-primary" onclick="addSuggestedItem('Draped Fluid Silk Slip', 390, 'https://lh3.googleusercontent.com/aida/ALJJyrDqWVjBe8PiLxjSlN8U6R-bMSdkZOZUr51JmFHAiCODqJ0p8UeX_YwNNF-HypvtivrpCFR_2eOIhOQPnvfA9P2EdH4VIElGVPDTy81m3qATjmK3YEHM8qVO7MB5tNV8vhJhfZhMRnLPHX8QOBM5ua6k47Qm4DbJfMXjv7Ln79ekNDG6_UgDIwFUX8L-FWvy7cXfcL4cHDn_-ulCvcf1UTxKrBhrrKZBidXHFyjQmNc')">
+<span class="material-symbols-outlined text-[14px]">add</span>
+<span>Quick Add to Bag</span>
+</button>
+</div>
+<div class="flex items-start justify-between gap-2">
+<div>
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-secondary">Dresses</span>
+<h3 class="font-title-editorial text-title-editorial text-on-surface tracking-tight mt-0.5">
+              Draped Fluid Silk Slip
+            </h3>
+<p class="font-body-sm text-body-sm text-secondary">Pure Mulberry Silk / Bias Cut</p>
+</div>
+<span class="font-price-numeral text-price-numeral font-medium text-on-surface">$390</span>
+</div>
+</article>
+<!-- Suggestion 4: Belted Wool Trench Coat -->
+<article class="flex flex-col group">
+<div class="relative aspect-[3/4] bg-surface-container-high overflow-hidden mb-space-md">
+<img alt="Tailored Ivory Wool Trench Coat with Belted Waist" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" src="https://lh3.googleusercontent.com/aida/ALJJyrBSLCrrXDny-PtlPPdxs0dSjAObk76w163_jq26FhzoQ8WpRY-qYQTVo4zRuG6E34va1zfDbSiYnZqCg_yBjfg3yD-mQ6dLOrUj_f0LkSk5WeTdYjOhk666nz9ze1gofgu-xkx9MhdT2JEevcTtB-FTedLc-ZHfnxsfVbTzBNnG3QPDg0VO3QiApkobYsuF8ndE5CCGk48pS5BOgaKSpYOmzdkTq7QLJCNKycLBORo"/>
+<button class="absolute bottom-0 left-0 w-full bg-primary/95 backdrop-blur-sm text-on-primary py-3 font-label-caps-sm text-label-caps-sm uppercase tracking-widest opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2 hover:bg-primary" onclick="addSuggestedItem('Belted Virgin Wool Trench', 620, 'https://lh3.googleusercontent.com/aida/ALJJyrBSLCrrXDny-PtlPPdxs0dSjAObk76w163_jq26FhzoQ8WpRY-qYQTVo4zRuG6E34va1zfDbSiYnZqCg_yBjfg3yD-mQ6dLOrUj_f0LkSk5WeTdYjOhk666nz9ze1gofgu-xkx9MhdT2JEevcTtB-FTedLc-ZHfnxsfVbTzBNnG3QPDg0VO3QiApkobYsuF8ndE5CCGk48pS5BOgaKSpYOmzdkTq7QLJCNKycLBORo')">
+<span class="material-symbols-outlined text-[14px]">add</span>
+<span>Quick Add to Bag</span>
+</button>
+</div>
+<div class="flex items-start justify-between gap-2">
+<div>
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-secondary">Outerwear</span>
+<h3 class="font-title-editorial text-title-editorial text-on-surface tracking-tight mt-0.5">
+              Belted Virgin Wool Trench
+            </h3>
+<p class="font-body-sm text-body-sm text-secondary">Chalk White / Double Weave</p>
+</div>
+<span class="font-price-numeral text-price-numeral font-medium text-on-surface">$620</span>
+</div>
+</article>
+</div>
+</section>
+<!-- Interactive Slide-Out Shopping Bag Drawer Overlay (Hairline Framing, 2D Plane) -->
+<div class="fixed inset-0 z-50 bg-[#121212]/30 backdrop-blur-xs transition-opacity duration-300 opacity-0 pointer-events-none" id="drawer-overlay">
+<div class="absolute top-0 right-0 h-full w-full max-w-md bg-surface shadow-2xl border-l border-surface-container-highest flex flex-col transform translate-x-full transition-transform duration-300 ease-out" id="drawer-panel">
+<!-- Drawer Header -->
+<div class="p-space-md border-b border-surface-container-highest flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="font-title-editorial text-title-editorial text-on-surface">Your Atelier Bag</span>
+<span class="font-label-caps-sm text-label-caps-sm px-2 py-0.5 bg-surface-container-highest text-on-surface" id="drawer-counter-badge">2</span>
+</div>
+<button aria-label="Close drawer" class="p-1 hover:text-secondary text-on-surface transition-colors" id="close-drawer-btn">
+<span class="material-symbols-outlined text-[22px]">close</span>
+</button>
+</div>
+<!-- Free Shipping Gauge inside drawer -->
+<div class="p-space-md bg-surface-container-low border-b border-surface-container-highest">
+<div class="flex justify-between items-center text-on-surface font-label-caps-sm text-label-caps-sm uppercase tracking-widest mb-1.5">
+<span id="drawer-shipping-status">Qualified for Express Worldwide Delivery</span>
+<span class="material-symbols-outlined text-[16px] text-primary">check_circle</span>
+</div>
+<div class="w-full h-1 bg-surface-container-highest">
+<div class="h-full bg-primary" id="drawer-shipping-bar" style="width: 100%"></div>
+</div>
+</div>
+<!-- Drawer Product List -->
+<div class="flex-1 overflow-y-auto p-space-md divide-y divide-surface-container-highest" id="drawer-product-list">
+<!-- Rendered via JS -->
+</div>
+<!-- Drawer Footer -->
+<div class="p-space-md bg-surface-container-low border-t border-surface-container-highest space-y-3">
+<div class="flex justify-between items-baseline">
+<span class="font-label-caps-md text-label-caps-md uppercase tracking-wider text-secondary">Estimated Subtotal</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold">
+            $<span id="drawer-subtotal">749</span>.00 USD
+          </span>
+</div>
+<p class="font-body-sm text-[11px] text-secondary">Taxes and worldwide express duties calculated at checkout.</p>
+<div class="space-y-2 pt-1">
+<button class="w-full bg-primary text-on-primary h-12 font-label-caps-md text-label-caps-md uppercase tracking-widest hover:bg-surface-tint transition-colors flex items-center justify-center gap-2" onclick="handleCheckout()">
+<span class="material-symbols-outlined text-[16px]">lock</span>
+<span>Checkout Now</span>
+</button>
+<button class="w-full border border-primary text-primary h-11 font-label-caps-md text-label-caps-md uppercase tracking-widest hover:bg-surface-container transition-colors" id="drawer-view-bag-btn">
+            Continue To Bag Overview
+          </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Toast Notification for Micro-interactions -->
+<div class="fixed bottom-6 right-6 z-50 bg-primary text-on-primary px-5 py-3 font-label-caps-sm text-label-caps-sm uppercase tracking-widest shadow-xl flex items-center gap-3 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none" id="cart-toast">
+<span class="material-symbols-outlined text-[16px]">check</span>
+<span id="toast-message">Atelier Bag Updated</span>
+</div>
+</div>
+<script>
+  // State representation
+  let cart = [
+    {
+      id: 1,
+      name: "The Oversized Tailored Blazer",
+      category: "Ready-to-Wear",
+      color: "Sand Dune Melange",
+      size: "38 FR / S",
+      artNo: "849-825-TN",
+      price: 189,
+      qty: 1,
+      image: "https://lh3.googleusercontent.com/aida/ALJJyrBzEqgvM2xNd1AcUxC8bnEFujaLRmnlqp_ZMlHfEExXLHAJYjg9lBMEAV2DicF9BkcOw4vZSYIMC8uVFlDk9qropRAe6erQKJ3rX2YezqJInuBmB30ev5W3xI37rFdgGeiKlGRgtGIGhLZyVDazUigL3M_DCDMc01dlxKnS8IykBRsUXeCGf49WP7F8xsEdUTDVz93v09zjyiHvcCPSdrghHxsZYZkxxyuZuoqsAg"
+    },
+    {
+      id: 2,
+      name: "Travertine Calfskin Tote",
+      category: "Fine Leathergoods",
+      color: "Noir Satiné",
+      size: "OS",
+      artNo: "392-104-BK",
+      price: 560,
+      qty: 1,
+      image: "https://lh3.googleusercontent.com/aida/ALJJyrComieJO37z_HNsI_Sv5-zEsDiZzmv1Dth08Qmrl57oCt2WrJ450KzCOi3XynGAHBwA2PyyjkpegCapXzOlO0nXEZfIZy5epbn7etyUzn-bxg4QC5XTDcOgqvsavkdmNQPlXAktbJJ3-ehbukWROTUvqBdvnGJPrZtgCpGy_0z_Cg5q-9TZ7-TyJUvDPEo43lzPUXVNMJZhGgTKVIxd5Kp9HST54pQPA-oK1G3mmts"
+    }
+  ];
+
+  let discountRate = 0;
+
+  function showToast(message) {
+    const toast = document.getElementById('cart-toast');
+    const msg = document.getElementById('toast-message');
+    msg.textContent = message;
+    toast.classList.remove('translate-y-20', 'opacity-0');
+    setTimeout(() => {
+      toast.classList.add('translate-y-20', 'opacity-0');
+    }, 2800);
+  }
+
+  function updateQty(id, change) {
+    const item = cart.find(i => i.id === id);
+    if (!item) return;
+
+    item.qty += change;
+    if (item.qty <= 0) {
+      removeItem(id);
+      return;
+    }
+
+    const qtySpan = document.getElementById(`qty-val-${id}`);
+    if (qtySpan) qtySpan.textContent = item.qty;
+
+    const subtotalSpan = document.getElementById(`item-subtotal-${id}`);
+    if (subtotalSpan) subtotalSpan.textContent = (item.price * item.qty).toLocaleString();
+
+    recalculateTotals();
+    showToast(`Updated quantity for ${item.name}`);
+  }
+
+  function removeItem(id) {
+    const itemRow = document.getElementById(`cart-item-${id}`);
+    if (itemRow) {
+      itemRow.style.opacity = '0';
+      itemRow.style.transform = 'translateX(-20px)';
+      setTimeout(() => {
+        itemRow.remove();
+        cart = cart.filter(i => i.id !== id);
+        recalculateTotals();
+        renderDrawerItems();
+        showToast("Garment removed from atelier bag");
+      }, 250);
+    } else {
+      cart = cart.filter(i => i.id !== id);
+      recalculateTotals();
+      renderDrawerItems();
+    }
+  }
+
+  function clearBag() {
+    if (confirm("Are you sure you wish to empty your atelier selections?")) {
+      cart = [];
+      const container = document.getElementById('cart-items-container');
+      if (container) {
+        container.innerHTML = `
+          <div class="py-space-xl text-center space-y-3">
+            <span class="material-symbols-outlined text-[36px] text-secondary">shopping_bag</span>
+            <p class="font-headline-sm text-headline-sm text-on-surface">Your bag is currently empty.</p>
+            <p class="font-body-sm text-secondary">Explore the latest Autumn/Winter collection to curate your selections.</p>
+            <a href="#" class="inline-block mt-2 bg-primary text-on-primary px-6 py-3 font-label-caps-md uppercase tracking-widest">
+              Explore New Arrivals
+            </a>
+          </div>
+        `;
+      }
+      recalculateTotals();
+      renderDrawerItems();
+      showToast("Atelier bag emptied");
+    }
+  }
+
+  function addSuggestedItem(name, price, image) {
+    const existing = cart.find(i => i.name === name);
+    if (existing) {
+      existing.qty += 1;
+    } else {
+      const newId = Date.now();
+      cart.push({
+        id: newId,
+        name: name,
+        category: "Curated Addition",
+        color: "Atelier Standard",
+        size: "Standard",
+        artNo: `ART-${Math.floor(100+Math.random()*900)}`,
+        price: price,
+        qty: 1,
+        image: image
+      });
+      // Append to the DOM table if it exists
+      const container = document.getElementById('cart-items-container');
+      if (container) {
+        const itemHtml = `
+          <article id="cart-item-${newId}" class="py-space-lg grid grid-cols-1 sm:grid-cols-12 gap-space-md items-start group transition-all duration-300">
+            <div class="sm:col-span-6 flex gap-space-md">
+              <div class="w-24 sm:w-28 h-36 sm:h-40 bg-surface-container-high overflow-hidden shrink-0">
+                <img src="${image}" alt="${name}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" />
+              </div>
+              <div class="flex flex-col justify-between py-1 min-w-0">
+                <div>
+                  <span class="font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-secondary">Curated Piece</span>
+                  <h2 class="font-title-editorial text-title-editorial text-on-surface tracking-tight mt-0.5 mb-1">${name}</h2>
+                  <div class="space-y-0.5 font-body-sm text-body-sm text-secondary">
+                    <p><span class="text-on-surface">Selection:</span> Standard Edition</p>
+                  </div>
+                </div>
+                <div class="pt-space-sm flex items-center gap-space-md">
+                  <button onclick="removeItem(${newId})" class="font-label-caps-sm text-label-caps-sm uppercase text-secondary hover:text-error transition-colors flex items-center gap-1">
+                    <span class="material-symbols-outlined text-[14px]">close</span>
+                    <span class="underline underline-offset-4">Remove</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="sm:col-span-3 flex sm:justify-center items-center">
+              <div class="flex items-center border border-surface-container-highest bg-surface-container-low">
+                <button onclick="updateQty(${newId}, -1)" class="w-9 h-9 flex items-center justify-center text-on-surface hover:bg-surface-container-highest transition-colors">
+                  <span class="material-symbols-outlined text-[16px]">remove</span>
+                </button>
+                <span id="qty-val-${newId}" class="w-10 text-center font-price-numeral text-price-numeral text-on-surface font-semibold">1</span>
+                <button onclick="updateQty(${newId}, 1)" class="w-9 h-9 flex items-center justify-center text-on-surface hover:bg-surface-container-highest transition-colors">
+                  <span class="material-symbols-outlined text-[16px]">add</span>
+                </button>
+              </div>
+            </div>
+            <div class="sm:col-span-3 flex flex-row sm:flex-col justify-between sm:justify-start sm:items-end gap-1">
+              <div class="font-price-numeral text-price-numeral font-semibold text-on-surface tracking-wider text-right">
+                $<span id="item-subtotal-${newId}">${price}</span>.00 USD
+              </div>
+            </div>
+          </article>
+        `;
+        container.insertAdjacentHTML('beforeend', itemHtml);
+      }
+    }
+
+    recalculateTotals();
+    renderDrawerItems();
+    openDrawer();
+    showToast(`Added ${name} to your atelier selection`);
+  }
+
+  function recalculateTotals() {
+    const rawSubtotal = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+    const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
+
+    const discount = Math.round(rawSubtotal * discountRate);
+    const finalTotal = Math.max(0, rawSubtotal - discount);
+
+    // Update Top Breadcrumb & Counter
+    const crumbCount = document.getElementById('crumb-item-count');
+    if (crumbCount) crumbCount.textContent = totalItems;
+
+    const summaryCount = document.getElementById('summary-items-count');
+    if (summaryCount) summaryCount.textContent = totalItems;
+
+    // Update Summary Values
+    const subtotalEl = document.getElementById('summary-subtotal');
+    if (subtotalEl) subtotalEl.textContent = rawSubtotal.toLocaleString();
+
+    const totalEl = document.getElementById('summary-total');
+    if (totalEl) totalEl.textContent = finalTotal.toLocaleString();
+
+    const checkoutBtnTotal = document.getElementById('checkout-btn-total');
+    if (checkoutBtnTotal) checkoutBtnTotal.textContent = finalTotal.toLocaleString();
+
+    // Update Free Shipping Progress Bar ($300 threshold)
+    const threshold = 300;
+    const bar = document.getElementById('shipping-progress-bar');
+    const badge = document.getElementById('shipping-badge');
+    const text = document.getElementById('shipping-progress-text');
+    const drawerBar = document.getElementById('drawer-shipping-bar');
+    const drawerText = document.getElementById('drawer-shipping-status');
+
+    if (rawSubtotal >= threshold) {
+      if (bar) bar.style.width = '100%';
+      if (drawerBar) drawerBar.style.width = '100%';
+      if (badge) badge.textContent = '100%';
+      if (text) text.textContent = 'Qualified for Complimentary Worldwide Express Delivery';
+      if (drawerText) drawerText.textContent = 'Qualified for Express Worldwide Delivery';
+    } else {
+      const remaining = threshold - rawSubtotal;
+      const pct = Math.round((rawSubtotal / threshold) * 100);
+      if (bar) bar.style.width = `${pct}%`;
+      if (drawerBar) drawerBar.style.width = `${pct}%`;
+      if (badge) badge.textContent = `${pct}%`;
+      if (text) text.textContent = `Add $${remaining} more for complimentary worldwide express delivery`;
+      if (drawerText) drawerText.textContent = `$${remaining} away from free express shipping`;
+    }
+
+    // Drawer Subtotal & Counter
+    const drawerSubtotal = document.getElementById('drawer-subtotal');
+    if (drawerSubtotal) drawerSubtotal.textContent = finalTotal.toLocaleString();
+
+    const drawerBadge = document.getElementById('drawer-counter-badge');
+    if (drawerBadge) drawerBadge.textContent = totalItems;
+  }
+
+  function togglePromoAccordion() {
+    const sec = document.getElementById('promo-section');
+    sec.classList.toggle('hidden');
+  }
+
+  function applyPromo() {
+    const input = document.getElementById('promo-input');
+    const val = input.value.trim().toUpperCase();
+    const feedback = document.getElementById('promo-feedback');
+    const discountRow = document.getElementById('promo-discount-row');
+    const discountVal = document.getElementById('promo-discount-val');
+
+    if (val === 'VELORA2025' || val === 'ATELIER10') {
+      discountRate = 0.10;
+      feedback.textContent = 'Privilege code accepted: 10% seasonal concession applied.';
+      feedback.classList.remove('hidden', 'text-error');
+      feedback.classList.add('text-primary');
+      if (discountRow) discountRow.classList.remove('hidden');
+      recalculateTotals();
+      const rawSubtotal = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+      if (discountVal) discountVal.textContent = Math.round(rawSubtotal * 0.10);
+      showToast('10% concession applied to order');
+    } else {
+      feedback.textContent = 'Invalid or expired atelier voucher code.';
+      feedback.classList.remove('hidden', 'text-primary');
+      feedback.classList.add('text-error');
+    }
+  }
+
+  function handleCheckout() {
+    if (cart.length === 0) {
+      alert("Your atelier shopping bag is currently empty.");
+      return;
+    }
+    showToast("Connecting to secure 256-bit checkout vault...");
+  }
+
+  // Drawer Toggle Logic
+  const overlay = document.getElementById('drawer-overlay');
+  const panel = document.getElementById('drawer-panel');
+  const openBtn = document.getElementById('open-drawer-btn');
+  const closeBtn = document.getElementById('close-drawer-btn');
+  const viewBagBtn = document.getElementById('drawer-view-bag-btn');
+
+  function openDrawer() {
+    renderDrawerItems();
+    overlay.classList.remove('opacity-0', 'pointer-events-none');
+    panel.classList.remove('translate-x-full');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeDrawer() {
+    overlay.classList.add('opacity-0', 'pointer-events-none');
+    panel.classList.add('translate-x-full');
+    document.body.style.overflow = '';
+  }
+
+  if (openBtn) openBtn.addEventListener('click', openDrawer);
+  if (closeBtn) closeBtn.addEventListener('click', closeDrawer);
+  if (viewBagBtn) viewBagBtn.addEventListener('click', closeDrawer);
+  if (overlay) {
+    overlay.addEventListener('click', (e) => {
+      if (e.target === overlay) closeDrawer();
+    });
+  }
+
+  function renderDrawerItems() {
+    const list = document.getElementById('drawer-product-list');
+    if (!list) return;
+
+    if (cart.length === 0) {
+      list.innerHTML = `
+        <div class="py-12 text-center text-secondary space-y-2">
+          <p class="font-body-sm">Your shopping bag is empty.</p>
+        </div>
+      `;
+      return;
+    }
+
+    list.innerHTML = cart.map(item => `
+      <div class="py-4 flex gap-3 items-center justify-between">
+        <div class="flex gap-3 items-center">
+          <img src="${item.image}" alt="${item.name}" class="w-16 h-20 object-cover bg-surface-container-high shrink-0" />
+          <div>
+            <h4 class="font-title-editorial text-[14px] text-on-surface leading-tight">${item.name}</h4>
+            <p class="font-body-sm text-[12px] text-secondary mt-0.5">${item.color} • ${item.size}</p>
+            <p class="font-price-numeral text-[13px] font-semibold text-on-surface mt-1">$${item.price} × ${item.qty}</p>
+          </div>
+        </div>
+        <button onclick="removeItem(${item.id})" class="text-secondary hover:text-error transition-colors p-1" title="Remove item">
+          <span class="material-symbols-outlined text-[18px]">close</span>
+        </button>
+      </div>
+    `).join('');
+  }
+
+  // Initial calculation on render
+  recalculateTotals();
+</script></main><footer class="w-full bg-surface-container-low border-t border-surface-container-highest"><div class="max-w-[1680px] mx-auto px-margin md:px-margin-desktop pt-space-xl pb-space-lg"><div class="pb-space-xl border-b border-surface-container-highest grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-baseline"><div class="lg:col-span-5"><span class="font-label-caps-sm text-label-caps-sm uppercase text-secondary block mb-space-xs">The Maison Gazette</span><h3 class="font-headline-md text-headline-md text-on-surface">Receive private runway invitations and seasonal monographs.</h3></div><div class="lg:col-span-7 flex flex-col sm:flex-row items-stretch gap-space-sm"><div class="flex-1 border-b border-on-surface flex items-center"><input class="w-full bg-transparent py-space-sm font-label-caps-sm text-label-caps-sm uppercase text-on-surface placeholder:text-secondary focus:outline-none" placeholder="ENTER YOUR EMAIL ADDRESS" type="email"/></div><button class="bg-primary text-on-primary px-space-lg py-space-sm font-label-caps-sm text-label-caps-sm uppercase tracking-widest hover:bg-on-surface-variant hover:text-on-primary transition-colors">Subscribe</button></div></div><div class="py-space-xl grid grid-cols-2 md:grid-cols-4 gap-gutter-desktop"><div class="flex flex-col gap-space-sm"><span class="font-label-caps-md text-label-caps-md uppercase text-primary mb-space-xs">Shop</span><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Autumn/Winter 2025</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">High Tailoring</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Fine Leathergoods</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Silk &amp; Cashmere</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Permanent Archive</a></div><div class="flex flex-col gap-space-sm"><span class="font-label-caps-md text-label-caps-md uppercase text-primary mb-space-xs">Client Services</span><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Private Concierge</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Bespoke Appointments</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Complimentary Shipping</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Returns &amp; Guarantees</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Garment Care</a></div><div class="flex flex-col gap-space-sm"><span class="font-label-caps-md text-label-caps-md uppercase text-primary mb-space-xs">Atelier &amp; Heritage</span><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Parisian Atelier</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Sustainable Traceability</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Artistic Partnerships</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Careers at Velora</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Press Archives</a></div><div class="flex flex-col gap-space-sm"><span class="font-label-caps-md text-label-caps-md uppercase text-primary mb-space-xs">Connect</span><div class="flex items-center gap-space-md mb-space-sm text-on-surface-variant"><a class="hover:text-on-surface transition-colors" href="#"><span class="material-symbols-outlined text-[18px]">photo_camera</span></a><a class="hover:text-on-surface transition-colors" href="#"><span class="material-symbols-outlined text-[18px]">push_pin</span></a><a class="hover:text-on-surface transition-colors" href="#"><span class="material-symbols-outlined text-[18px]">music_note</span></a><a class="hover:text-on-surface transition-colors" href="#"><span class="material-symbols-outlined text-[18px]">smart_display</span></a></div><span class="font-body-sm text-body-sm text-secondary">Avenue Montaigne, 75008 Paris</span><span class="font-body-sm text-body-sm text-secondary">concierge@velora-atelier.com</span></div></div><div class="pt-space-lg border-t border-surface-container-highest flex flex-col md:flex-row items-center justify-between gap-space-md font-label-caps-sm text-label-caps-sm text-secondary"><div class="flex flex-wrap items-center gap-space-md uppercase"><button class="hover:text-on-surface transition-colors">Currency: USD ($)</button><span class="opacity-30">/</span><button class="hover:text-on-surface transition-colors">Language: English</button></div><div class="text-center uppercase tracking-widest">© 2025 VELORA ATELIER PARIS. ALL RIGHTS RESERVED.</div><div class="flex items-center gap-space-md uppercase"><a class="hover:text-on-surface transition-colors" href="#">Legal Notice</a><a class="hover:text-on-surface transition-colors" href="#">Privacy Policy</a><a class="hover:text-on-surface transition-colors" href="#">Terms of Sale</a></div></div></div></footer></body></html>

@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-secondary": "#ffffff", "surface-container-high": "#e2e7ff", "outline-variant": "#c7c4d7", "surface-variant": "#dae2fd", "surface-bright": "#faf8ff", "inverse-surface": "#283044", "background": "#faf8ff", "error": "#ba1a1a", "surface-container": "#eaedff", "primary-fixed-dim": "#c0c1ff", "tertiary-fixed": "#dbe2fa", "primary": "#4648d4", "surface-tint": "#494bd6", "primary-container": "#6063ee", "on-tertiary-container": "#fefcff", "primary-fixed": "#e1e0ff", "tertiary-container": "#6d7489", "on-secondary-fixed-variant": "#3323cc", "on-primary": "#ffffff", "error-container": "#ffdad6", "tertiary": "#545c70", "on-secondary-fixed": "#0f0069", "on-surface-variant": "#464554", "on-primary-fixed-variant": "#2f2ebe", "on-error-container": "#93000a", "on-tertiary": "#ffffff", "outline": "#767586", "tertiary-fixed-dim": "#bfc6dd", "on-error": "#ffffff", "surface": "#faf8ff", "inverse-primary": "#c0c1ff", "on-tertiary-fixed": "#141b2c", "secondary-fixed": "#e2dfff", "secondary-container": "#645efb", "surface-container-highest": "#dae2fd", "on-primary-container": "#fffbff", "secondary": "#4b41e1", "surface-container-lowest": "#ffffff", "on-surface": "#131b2e", "on-secondary-container": "#fffbff", "on-tertiary-fixed-variant": "#3f4759", "on-background": "#131b2e", "inverse-on-surface": "#eef0ff", "surface-container-low": "#f2f3ff", "on-primary-fixed": "#07006c", "secondary-fixed-dim": "#c3c0ff", "surface-dim": "#d2d9f4" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-lg": "1.5rem", "space-xs": "0.25rem", "gutter-sm": "1rem", "margin-sm": "1rem", "space-md": "1rem", "space-sm": "0.5rem", "space-xl": "2rem", "margin": "2rem", "gutter": "1.5rem" }, "fontFamily": { "title-md": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "body-sm": ["Inter"], "label-sm": ["Inter"], "label-md": ["Inter"], "headline-sm": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Plus Jakarta Sans"], "display": ["Plus Jakarta Sans"], "body-lg": ["Inter"], "body-md": ["Inter"], "headline-lg": ["Plus Jakarta Sans"], "caption": ["Inter"] }, "fontSize": { "title-md": ["16px", { "lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "600" }], "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "600" }], "label-md": ["13px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "500" }], "headline-sm": ["18px", { "lineHeight": "26px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "headline-lg-mobile": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "display": ["44px", { "lineHeight": "52px", "letterSpacing": "-0.025em", "fontWeight": "700" }], "body-lg": ["16px", { "lineHeight": "26px", "letterSpacing": "-0.005em", "fontWeight": "400" }], "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }], "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "caption": ["11px", { "lineHeight": "14px", "fontWeight": "400" }] } } } };</script></head><body class="bg-background font-body-md text-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-lowest z-50 flex flex-col justify-between shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col"><div class="h-16 px-space-md flex items-center justify-between"><div class="flex items-center gap-space-sm"><div class="w-8 h-8 rounded-lg bg-primary flex items-center justify-center text-on-primary shadow-sm"><span class="material-symbols-outlined text-[20px]">change_history</span></div><span class="font-headline-sm text-headline-sm tracking-tight text-on-surface font-bold">FLOWLY</span></div></div><div class="px-space-md py-space-xs"><button class="w-full flex items-center justify-between px-space-sm py-space-xs bg-surface-container-low rounded-lg text-left hover:bg-surface-container hover:text-on-surface transition-colors" type="button"><div class="flex items-center gap-space-sm overflow-hidden"><div class="w-5 h-5 rounded bg-primary-fixed flex items-center justify-center text-on-primary-fixed font-label-sm text-label-sm font-bold">P</div><span class="font-label-md text-label-md text-on-surface truncate">Product Eng Core</span></div><span class="material-symbols-outlined text-on-surface-variant text-[18px]">unfold_more</span></button></div><div class="px-space-md pt-space-md pb-space-xs"><span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant/70">Workspace</span></div><nav class="px-space-md flex flex-col gap-space-xs" data-active-classes="bg-surface-container text-primary font-semibold"><a class="flex items-center justify-between px-space-sm py-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="home" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">grid_view</span><span class="font-label-md text-label-md">Home</span></div></a><a class="flex items-center justify-between px-space-sm py-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="my-tasks" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">check_circle</span><span class="font-label-md text-label-md">My Tasks</span></div><span class="px-space-xs py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm font-semibold leading-none">4</span></a><a aria-current="page" class="flex items-center justify-between px-space-sm py-space-xs rounded-lg transition-colors bg-surface-container text-primary font-semibold" data-path="active-sprints" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">bolt</span><span class="font-label-md text-label-md">Active Sprints</span></div><span class="w-2 h-2 rounded-full bg-primary"></span></a><a class="flex items-center justify-between px-space-sm py-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="roadmap" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">timeline</span><span class="font-label-md text-label-md">Roadmap</span></div></a><a class="flex items-center justify-between px-space-sm py-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="team" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">group</span><span class="font-label-md text-label-md">Team</span></div></a><a class="flex items-center justify-between px-space-sm py-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="settings" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">settings</span><span class="font-label-md text-label-md">Settings</span></div></a></nav></div><div class="p-space-md"><div class="flex items-center justify-between p-space-sm bg-surface-container-low rounded-xl"><div class="flex items-center gap-space-sm overflow-hidden"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="flex flex-col min-w-0"><span class="font-label-md text-label-md text-on-surface font-semibold truncate">Elena Rostova</span><span class="font-caption text-caption text-on-surface-variant truncate">elena@flowly.io</span></div></div><button class="text-on-surface-variant hover:text-on-surface" type="button"><span class="material-symbols-outlined text-[18px]">more_vert</span></button></div></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface-container-lowest/80 backdrop-blur-xl z-40 shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 w-full px-gutter flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md flex-1 max-w-xl"><div class="relative w-full max-w-sm"><span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-[18px]">search</span><input class="w-full pl-9 pr-space-md py-1.5 bg-surface-container-low rounded-lg font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant/70 focus:outline-none focus:bg-surface-container-lowest focus:ring-1 focus:ring-primary" placeholder="Search tasks, sprints, docs (⌘K)..." type="text"/></div><div class="hidden lg:flex items-center gap-space-xs"><button class="flex items-center gap-1 px-space-sm py-1.5 rounded-lg bg-surface-container-low text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-label-md text-label-md" type="button"><span class="material-symbols-outlined text-[16px]">filter_list</span><span>Filter</span></button><button class="flex items-center gap-1 px-space-sm py-1.5 rounded-lg bg-surface-container-low text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-label-md text-label-md" type="button"><span class="material-symbols-outlined text-[16px]">person_outline</span><span>Assigned to me</span></button></div></div><div class="flex items-center gap-space-sm"><button class="w-9 h-9 rounded-lg flex items-center justify-center text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors relative" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-primary"></span></button><button class="flex items-center gap-1.5 px-space-md py-1.5 rounded-lg bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md font-semibold transition-colors shadow-sm" type="button"><span class="material-symbols-outlined text-[18px]">add</span><span>New Task</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center ml-space-xs"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="relative pt-16 w-full min-h-screen bg-background"><div class="flex flex-col w-full">
+<!-- Top Sprint Command Strip -->
+<div class="w-full bg-surface-container-lowest px-gutter py-space-md shadow-sm">
+<div class="flex flex-col xl:flex-row xl:items-center justify-between gap-space-md">
+<!-- Title & Sprint Velocity Health -->
+<div class="flex flex-wrap items-center gap-space-md">
+<div>
+<div class="flex items-center gap-space-sm">
+<span class="px-space-xs py-0.5 rounded-full bg-secondary/10 text-secondary font-label-sm text-label-sm uppercase tracking-wider font-semibold">Active Sprint</span>
+<span class="text-on-surface-variant font-label-md text-label-md flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-tertiary">calendar_today</span>
+              Oct 14 – Oct 28
+            </span>
+</div>
+<h1 class="font-headline-md text-headline-md text-on-surface tracking-tight mt-1">Sprint 24 — Q3 Core Experience</h1>
+</div>
+<!-- Quick Status Pills -->
+<div class="hidden sm:flex items-center gap-space-sm pl-space-md bg-surface-container-low px-space-md py-space-xs rounded-xl">
+<div class="flex flex-col">
+<div class="flex items-center justify-between gap-space-md text-on-surface-variant font-caption text-caption">
+<span>Velocity (68%)</span>
+<span class="font-semibold text-on-surface">24 / 35 pts</span>
+</div>
+<div class="w-44 h-2 bg-surface-container-high rounded-full overflow-hidden mt-1 relative">
+<div class="h-full bg-secondary rounded-full" style="width: 68%;"></div>
+</div>
+</div>
+<div class="h-6 w-px bg-surface-container-high mx-space-xs"></div>
+<div class="flex items-center gap-1.5 text-on-surface">
+<span class="material-symbols-outlined text-[18px] text-secondary">timer</span>
+<span class="font-label-md text-label-md font-semibold">4 days left</span>
+</div>
+</div>
+</div>
+<!-- Controls & Quick Filters -->
+<div class="flex flex-wrap items-center gap-space-sm">
+<div class="flex items-center bg-surface-container-low p-1 rounded-lg">
+<button class="px-space-sm py-1 rounded-md bg-surface-container-lowest text-on-surface font-label-md text-label-md font-medium shadow-sm flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[16px] text-secondary">view_kanban</span> Board
+          </button>
+<button class="px-space-sm py-1 rounded-md text-on-surface-variant hover:text-on-surface font-label-md text-label-md font-medium flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[16px]">format_list_bulleted</span> List
+          </button>
+<button class="px-space-sm py-1 rounded-md text-on-surface-variant hover:text-on-surface font-label-md text-label-md font-medium flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[16px]">show_chart</span> Analytics
+          </button>
+</div>
+<!-- Avatar Filter Stack -->
+<div class="flex items-center -space-x-1.5 overflow-hidden pl-1">
+<div class="w-7 h-7 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-semibold flex items-center justify-center shadow-sm">EL</div>
+<div class="w-7 h-7 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm font-semibold flex items-center justify-center shadow-sm">DF</div>
+<div class="w-7 h-7 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm font-semibold flex items-center justify-center shadow-sm">TC</div>
+<button class="w-7 h-7 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container text-[11px] font-bold flex items-center justify-center shadow-sm" type="button">+4</button>
+</div>
+<button class="flex items-center gap-1.5 px-space-sm py-2 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface font-label-md text-label-md font-medium transition-colors" id="toggleActivityBtn" type="button">
+<span class="material-symbols-outlined text-[18px]">query_stats</span>
+<span class="hidden md:inline">Sprint Intel</span>
+</button>
+<button class="flex items-center gap-1.5 px-space-md py-2 rounded-lg bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md font-semibold transition-all shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px]">add</span>
+<span>New Task</span>
+</button>
+</div>
+</div>
+<!-- Secondary Meta & Board Filters Bar -->
+<div class="flex flex-wrap items-center justify-between gap-space-sm pt-space-sm mt-space-sm">
+<div class="flex flex-wrap items-center gap-space-xs">
+<div class="flex items-center gap-1 px-space-sm py-1 bg-surface-container-low rounded-lg text-on-surface-variant font-label-md text-label-md">
+<span class="material-symbols-outlined text-[16px]">tune</span>
+<span>Filter:</span>
+</div>
+<button class="px-space-sm py-1 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface font-label-md text-label-md flex items-center gap-1" type="button">
+<span>Priority: Any</span>
+<span class="material-symbols-outlined text-[16px] text-tertiary">expand_more</span>
+</button>
+<button class="px-space-sm py-1 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface font-label-md text-label-md flex items-center gap-1" type="button">
+<span>Label: Platform, Core</span>
+<span class="material-symbols-outlined text-[16px] text-tertiary">expand_more</span>
+</button>
+<button class="px-space-sm py-1 rounded-lg bg-surface-container text-primary font-label-md text-label-md flex items-center gap-1" type="button">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+<span>Only My Work</span>
+</button>
+</div>
+<div class="flex items-center gap-space-md text-caption font-caption text-on-surface-variant">
+<span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-secondary"></span> 14 Tasks in Sprint</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[15px] text-primary">verified</span> Ready for Deploy</span>
+</div>
+</div>
+</div>
+<!-- Workspace Canvas: Kanban & Activity Sidecar -->
+<div class="w-full p-gutter flex gap-space-lg items-start overflow-hidden">
+<!-- Kanban Board Core -->
+<div class="flex-1 min-w-0 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-space-md items-start">
+<!-- Column 1: TO DO -->
+<div class="flex flex-col bg-surface-container-low/70 rounded-xl p-space-sm">
+<!-- Col Header -->
+<div class="flex items-center justify-between px-space-xs py-space-xs">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-outline-variant"></span>
+<span class="font-headline-sm text-headline-sm font-semibold text-on-surface text-[15px]">To Do</span>
+<span class="px-1.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm font-semibold">3</span>
+</div>
+<button class="text-on-surface-variant hover:text-on-surface p-1 rounded-md hover:bg-surface-container" type="button"><span class="material-symbols-outlined text-[18px]">add</span></button>
+</div>
+<!-- Task Stream -->
+<div class="flex flex-col gap-space-sm mt-space-sm">
+<!-- Card 1 -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm hover:shadow-md transition-all cursor-grab active:cursor-grabbing group">
+<div class="flex items-center justify-between gap-2 mb-2">
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm font-semibold">High Priority</span>
+<span class="font-label-sm text-label-sm font-medium text-on-surface-variant">FL-492</span>
+</div>
+<h2 class="font-title-md text-title-md text-on-surface font-semibold group-hover:text-primary transition-colors">SSO SAML 2.0 Identity Integration</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 line-clamp-2">Configure Okta &amp; Azure AD federated auth handshakes for enterprise tenants.</p>
+<div class="flex items-center justify-between pt-space-md mt-space-md">
+<div class="flex items-center gap-space-sm text-on-surface-variant font-caption text-caption">
+<span class="flex items-center gap-0.5"><span class="material-symbols-outlined text-[15px]">check_box</span> 2/5</span>
+<span class="flex items-center gap-0.5"><span class="material-symbols-outlined text-[15px]">chat_bubble_outline</span> 4</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface font-label-sm text-label-sm font-semibold">5 pts</span>
+<div class="w-6 h-6 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm flex items-center justify-center font-bold">MK</div>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm hover:shadow-md transition-all cursor-grab group">
+<div class="flex items-center justify-between gap-2 mb-2">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm font-semibold">Medium</span>
+<span class="font-label-sm text-label-sm font-medium text-on-surface-variant">FL-504</span>
+</div>
+<h2 class="font-title-md text-title-md text-on-surface font-semibold group-hover:text-primary transition-colors">Audit Edge API Rate Limiters</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 line-clamp-2">Validate tier-based throttling algorithms in Cloudflare worker scripts.</p>
+<div class="flex items-center justify-between pt-space-md mt-space-md">
+<div class="flex items-center gap-space-sm text-on-surface-variant font-caption text-caption">
+<span class="flex items-center gap-0.5"><span class="material-symbols-outlined text-[15px]">check_box</span> 0/3</span>
+<span class="flex items-center gap-0.5"><span class="material-symbols-outlined text-[15px]">attach_file</span> 1</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface font-label-sm text-label-sm font-semibold">3 pts</span>
+<div class="w-6 h-6 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm flex items-center justify-center font-bold">AL</div>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm hover:shadow-md transition-all cursor-grab group">
+<div class="flex items-center justify-between gap-2 mb-2">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm font-semibold">Low</span>
+<span class="font-label-sm text-label-sm font-medium text-on-surface-variant">FL-511</span>
+</div>
+<h2 class="font-title-md text-title-md text-on-surface font-semibold group-hover:text-primary transition-colors">Webhook Exponential Retry Mock</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 line-clamp-2">Build stress-test staging suites simulating slow customer endpoints.</p>
+<div class="flex items-center justify-between pt-space-md mt-space-md">
+<div class="flex items-center gap-space-sm text-on-surface-variant font-caption text-caption">
+<span class="flex items-center gap-0.5"><span class="material-symbols-outlined text-[15px]">check_box</span> 1/2</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface font-label-sm text-label-sm font-semibold">2 pts</span>
+<div class="w-6 h-6 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm flex items-center justify-center font-bold">DF</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Column 2: IN PROGRESS -->
+<div class="flex flex-col bg-surface-container-low/70 rounded-xl p-space-sm">
+<!-- Col Header -->
+<div class="flex items-center justify-between px-space-xs py-space-xs">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-primary animate-pulse"></span>
+<span class="font-headline-sm text-headline-sm font-semibold text-on-surface text-[15px]">In Progress</span>
+<span class="px-1.5 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm font-semibold">4</span>
+</div>
+<button class="text-on-surface-variant hover:text-on-surface p-1 rounded-md hover:bg-surface-container" type="button"><span class="material-symbols-outlined text-[18px]">add</span></button>
+</div>
+<!-- Task Stream -->
+<div class="flex flex-col gap-space-sm mt-space-sm">
+<!-- Card 1 (Urgent Highlight) -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm hover:shadow-md transition-all cursor-grab group relative overflow-hidden">
+<div class="absolute top-0 left-0 right-0 h-1 bg-error"></div>
+<div class="flex items-center justify-between gap-2 mb-2">
+<span class="px-2 py-0.5 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">warning</span> Urgent
+              </span>
+<span class="font-label-sm text-label-sm font-medium text-on-surface-variant">FL-478</span>
+</div>
+<h2 class="font-title-md text-title-md text-on-surface font-semibold group-hover:text-primary transition-colors">Stripe Webhook Retry Queue DLQ</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 line-clamp-2">Address dropped event notifications during multi-region Postgres replication lag.</p>
+<div class="mt-space-sm bg-surface-container-low p-space-xs rounded-lg flex items-center justify-between text-caption font-caption text-on-surface-variant">
+<span>Branch: <span class="font-mono text-on-surface">fix/stripe-dlq</span></span>
+<span class="text-error font-semibold flex items-center gap-0.5"><span class="material-symbols-outlined text-[14px]">flag</span> Hotfix</span>
+</div>
+<div class="flex items-center justify-between pt-space-md mt-space-sm">
+<div class="flex items-center gap-space-sm text-on-surface-variant font-caption text-caption">
+<span class="flex items-center gap-0.5 text-secondary font-semibold"><span class="material-symbols-outlined text-[15px]">check_box</span> 4/5</span>
+<span class="flex items-center gap-0.5"><span class="material-symbols-outlined text-[15px]">chat_bubble_outline</span> 12</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface font-label-sm text-label-sm font-semibold">5 pts</span>
+<div class="w-6 h-6 rounded-full bg-secondary text-on-secondary font-label-sm text-label-sm flex items-center justify-center font-bold">DF</div>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm hover:shadow-md transition-all cursor-grab group">
+<div class="flex items-center justify-between gap-2 mb-2">
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm font-semibold">High</span>
+<span class="font-label-sm text-label-sm font-medium text-on-surface-variant">FL-485</span>
+</div>
+<h2 class="font-title-md text-title-md text-on-surface font-semibold group-hover:text-primary transition-colors">Dynamic Design Token Library Sync</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 line-clamp-2">Automatic GitHub PR pipeline triggering CSS build artifacts from Figma variables.</p>
+<div class="flex items-center justify-between pt-space-md mt-space-md">
+<div class="flex items-center gap-space-sm text-on-surface-variant font-caption text-caption">
+<span class="flex items-center gap-0.5"><span class="material-symbols-outlined text-[15px]">check_box</span> 6/8</span>
+<span class="flex items-center gap-0.5"><span class="material-symbols-outlined text-[15px]">attachment</span> 3</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface font-label-sm text-label-sm font-semibold">8 pts</span>
+<div class="w-6 h-6 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm flex items-center justify-center font-bold">TC</div>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm hover:shadow-md transition-all cursor-grab group">
+<div class="flex items-center justify-between gap-2 mb-2">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm font-semibold">Medium</span>
+<span class="font-label-sm text-label-sm font-medium text-on-surface-variant">FL-489</span>
+</div>
+<h2 class="font-title-md text-title-md text-on-surface font-semibold group-hover:text-primary transition-colors">Figma Plugin Bi-directional Sync</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 line-clamp-2">Allow engineers to inspect live layout nodes directly in Flowly canvas panels.</p>
+<div class="flex items-center justify-between pt-space-md mt-space-md">
+<div class="flex items-center gap-space-sm text-on-surface-variant font-caption text-caption">
+<span class="flex items-center gap-0.5"><span class="material-symbols-outlined text-[15px]">check_box</span> 2/4</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface font-label-sm text-label-sm font-semibold">3 pts</span>
+<div class="w-6 h-6 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm flex items-center justify-center font-bold">ER</div>
+</div>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm hover:shadow-md transition-all cursor-grab group">
+<div class="flex items-center justify-between gap-2 mb-2">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm font-semibold">Low</span>
+<span class="font-label-sm text-label-sm font-medium text-on-surface-variant">FL-502</span>
+</div>
+<h2 class="font-title-md text-title-md text-on-surface font-semibold group-hover:text-primary transition-colors">Workspace Theme Contrast Fixes</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 line-clamp-2">Ensure WCAG AAA compliance on all secondary data labels and badges.</p>
+<div class="flex items-center justify-between pt-space-md mt-space-md">
+<div class="flex items-center gap-space-sm text-on-surface-variant font-caption text-caption">
+<span class="flex items-center gap-0.5"><span class="material-symbols-outlined text-[15px]">check_box</span> 3/3</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface font-label-sm text-label-sm font-semibold">2 pts</span>
+<div class="w-6 h-6 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm flex items-center justify-center font-bold">DF</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Column 3: IN REVIEW -->
+<div class="flex flex-col bg-surface-container-low/70 rounded-xl p-space-sm">
+<!-- Col Header -->
+<div class="flex items-center justify-between px-space-xs py-space-xs">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary-container"></span>
+<span class="font-headline-sm text-headline-sm font-semibold text-on-surface text-[15px]">In Review</span>
+<span class="px-1.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm font-semibold">2</span>
+</div>
+<button class="text-on-surface-variant hover:text-on-surface p-1 rounded-md hover:bg-surface-container" type="button"><span class="material-symbols-outlined text-[18px]">add</span></button>
+</div>
+<!-- Task Stream -->
+<div class="flex flex-col gap-space-sm mt-space-sm">
+<!-- Card 1 -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm hover:shadow-md transition-all cursor-grab group">
+<div class="flex items-center justify-between gap-2 mb-2">
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm font-semibold">High Priority</span>
+<span class="font-label-sm text-label-sm font-medium text-on-surface-variant">FL-465</span>
+</div>
+<h2 class="font-title-md text-title-md text-on-surface font-semibold group-hover:text-primary transition-colors">Onboarding Flow Redesign V2</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 line-clamp-2">Simplified 3-step project wizard tested with 24 enterprise customer leads.</p>
+<div class="mt-space-sm inline-flex items-center gap-1.5 px-space-xs py-1 rounded bg-primary-fixed/50 text-on-primary-fixed-variant font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">commit</span> PR #1042 Ready • 2 Approvals
+            </div>
+<div class="flex items-center justify-between pt-space-md mt-space-sm">
+<div class="flex items-center gap-space-sm text-on-surface-variant font-caption text-caption">
+<span class="flex items-center gap-0.5"><span class="material-symbols-outlined text-[15px]">check_box</span> 7/7</span>
+<span class="flex items-center gap-0.5"><span class="material-symbols-outlined text-[15px]">chat_bubble_outline</span> 8</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface font-label-sm text-label-sm font-semibold">5 pts</span>
+<div class="w-6 h-6 rounded-full bg-primary-container text-on-primary-container font-label-sm text-label-sm flex items-center justify-center font-bold">AR</div>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm hover:shadow-md transition-all cursor-grab group">
+<div class="flex items-center justify-between gap-2 mb-2">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm font-semibold">Medium</span>
+<span class="font-label-sm text-label-sm font-medium text-on-surface-variant">FL-472</span>
+</div>
+<h2 class="font-title-md text-title-md text-on-surface font-semibold group-hover:text-primary transition-colors">GraphQL Batch Request Deduplication</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 line-clamp-2">Memory-caching Apollo client query payloads to reduce upstream ingress cost.</p>
+<div class="mt-space-sm inline-flex items-center gap-1.5 px-space-xs py-1 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm font-medium">
+<span class="material-symbols-outlined text-[14px]">reviews</span> Waiting on DevOps Signoff
+            </div>
+<div class="flex items-center justify-between pt-space-md mt-space-sm">
+<div class="flex items-center gap-space-sm text-on-surface-variant font-caption text-caption">
+<span class="flex items-center gap-0.5"><span class="material-symbols-outlined text-[15px]">check_box</span> 3/4</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface font-label-sm text-label-sm font-semibold">3 pts</span>
+<div class="w-6 h-6 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm flex items-center justify-center font-bold">SL</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Column 4: COMPLETED -->
+<div class="flex flex-col bg-surface-container-low/70 rounded-xl p-space-sm">
+<!-- Col Header -->
+<div class="flex items-center justify-between px-space-xs py-space-xs">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-primary"></span>
+<span class="font-headline-sm text-headline-sm font-semibold text-on-surface text-[15px]">Completed</span>
+<span class="px-1.5 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm font-semibold">5</span>
+</div>
+<button class="text-on-surface-variant hover:text-on-surface p-1 rounded-md hover:bg-surface-container" type="button"><span class="material-symbols-outlined text-[18px]">more_horiz</span></button>
+</div>
+<!-- Task Stream -->
+<div class="flex flex-col gap-space-sm mt-space-sm">
+<!-- Done Card 1 -->
+<div class="bg-surface-container-lowest/80 p-space-md rounded-xl shadow-sm hover:shadow-md transition-all group opacity-90 hover:opacity-100">
+<div class="flex items-center justify-between gap-2 mb-2">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm font-medium">Done</span>
+<span class="font-label-sm text-label-sm font-medium text-on-surface-variant line-through">FL-440</span>
+</div>
+<h2 class="font-title-md text-title-md text-on-surface font-semibold line-through text-on-surface-variant">Redis Cluster Automated Failover Audit</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant/70 mt-1 line-clamp-2">Tested multi-AZ node drop recovery in under 420 milliseconds.</p>
+<div class="flex items-center justify-between pt-space-md mt-space-md">
+<div class="flex items-center gap-1 text-primary font-caption text-caption font-semibold">
+<span class="material-symbols-outlined text-[15px]">task_alt</span> Verified in Staging
+              </div>
+<div class="flex items-center gap-space-xs">
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm font-semibold">5 pts</span>
+<div class="w-6 h-6 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm flex items-center justify-center font-bold">SL</div>
+</div>
+</div>
+</div>
+<!-- Done Card 2 -->
+<div class="bg-surface-container-lowest/80 p-space-md rounded-xl shadow-sm hover:shadow-md transition-all group opacity-90 hover:opacity-100">
+<div class="flex items-center justify-between gap-2 mb-2">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm font-medium">Done</span>
+<span class="font-label-sm text-label-sm font-medium text-on-surface-variant line-through">FL-448</span>
+</div>
+<h2 class="font-title-md text-title-md text-on-surface font-semibold line-through text-on-surface-variant">Telemetry Collector Daemon Migration</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant/70 mt-1 line-clamp-2">Shipped OpenTelemetry collector v0.96 containers to AWS EKS cluster.</p>
+<div class="flex items-center justify-between pt-space-md mt-space-md">
+<div class="flex items-center gap-1 text-primary font-caption text-caption font-semibold">
+<span class="material-symbols-outlined text-[15px]">task_alt</span> Production
+              </div>
+<div class="flex items-center gap-space-xs">
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm font-semibold">3 pts</span>
+<div class="w-6 h-6 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm flex items-center justify-center font-bold">MK</div>
+</div>
+</div>
+</div>
+<!-- Done Card 3 -->
+<div class="bg-surface-container-lowest/80 p-space-md rounded-xl shadow-sm hover:shadow-md transition-all group opacity-90 hover:opacity-100">
+<div class="flex items-center justify-between gap-2 mb-2">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm font-medium">Done</span>
+<span class="font-label-sm text-label-sm font-medium text-on-surface-variant line-through">FL-452</span>
+</div>
+<h2 class="font-title-md text-title-md text-on-surface font-semibold line-through text-on-surface-variant">Client Workspace Favicon Asset Cache</h2>
+<div class="flex items-center justify-between pt-space-md mt-space-md">
+<span class="text-on-surface-variant font-caption text-caption">PR #1034 merged</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm font-semibold">1 pt</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Collapsible Sprint Intelligence Panel -->
+<div class="w-80 shrink-0 hidden 2xl:flex flex-col gap-space-md transition-all" id="activityPanel">
+<!-- Burndown Trajectory Card -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Trajectory</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold text-[16px]">Sprint Burndown</h3>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm font-bold">92% On Track</span>
+</div>
+<!-- Inline Burndown Chart -->
+<div class="w-full bg-surface-container-low p-space-sm rounded-lg relative overflow-hidden mt-1">
+<div class="flex items-center justify-between text-caption font-caption text-on-surface-variant mb-1">
+<span>Day 1 (35 pts)</span>
+<span class="font-semibold text-primary">Day 10 (11 pts left)</span>
+</div>
+<svg class="w-full h-24 overflow-visible" fill="none" viewbox="0 0 240 80">
+<!-- Guidelines -->
+<line class="text-surface-container-highest" stroke="currentColor" stroke-dasharray="3 3" x1="0" x2="240" y1="20" y2="20"></line>
+<line class="text-surface-container-highest" stroke="currentColor" stroke-dasharray="3 3" x1="0" x2="240" y1="50" y2="50"></line>
+<!-- Guideline ideal trajectory -->
+<path class="text-outline-variant" d="M 10 10 L 230 70" stroke="currentColor" stroke-dasharray="4 4" stroke-width="1.5"></path>
+<!-- Actual Burndown Line -->
+<path class="text-secondary" d="M 10 10 Q 50 14, 80 25 T 140 42 T 180 54" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.5"></path>
+<!-- Current Node -->
+<circle class="fill-secondary" cx="180" cy="54" r="4.5"></circle>
+<circle class="stroke-secondary/30 fill-none" cx="180" cy="54" r="8" stroke-width="2"></circle>
+</svg>
+<div class="flex items-center justify-between text-caption font-caption text-on-surface-variant pt-2">
+<span class="flex items-center gap-1"><span class="w-2.5 h-0.5 bg-outline-variant"></span> Target</span>
+<span class="flex items-center gap-1"><span class="w-2.5 h-1 bg-secondary rounded-full"></span> Actual Velocity</span>
+</div>
+</div>
+<!-- Velocity Metrics breakdown -->
+<div class="grid grid-cols-2 gap-space-xs mt-1">
+<div class="bg-surface-container-low p-2 rounded-lg">
+<span class="font-caption text-caption text-on-surface-variant">Completed</span>
+<p class="font-headline-sm text-headline-sm text-on-surface font-bold text-[18px]">24 <span class="font-body-sm text-body-sm font-normal text-on-surface-variant">pts</span></p>
+</div>
+<div class="bg-surface-container-low p-2 rounded-lg">
+<span class="font-caption text-caption text-on-surface-variant">Daily Burn Rate</span>
+<p class="font-headline-sm text-headline-sm text-secondary font-bold text-[18px]">2.4 <span class="font-body-sm text-body-sm font-normal text-on-surface-variant">pts/d</span></p>
+</div>
+</div>
+</div>
+<!-- Blocker Status Clearance Card -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm">
+<div class="flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-lg bg-primary-fixed flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[20px]">check_circle</span>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-on-surface font-semibold">Zero Active Blockers</h4>
+<p class="font-caption text-caption text-on-surface-variant mt-0.5 leading-relaxed">
+              All architecture dependencies cleared for production deploy. Release candidate scheduled Oct 27.
+            </p>
+</div>
+</div>
+</div>
+<!-- Live Stream Activity Feed -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col flex-1">
+<div class="flex items-center justify-between mb-space-sm">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Live Updates</span>
+<span class="w-2 h-2 rounded-full bg-secondary animate-ping"></span>
+</div>
+<div class="flex flex-col gap-space-md">
+<!-- Item 1 -->
+<div class="flex items-start gap-space-sm">
+<div class="w-7 h-7 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm flex items-center justify-center font-bold shrink-0">
+              SL
+            </div>
+<div class="flex flex-col min-w-0">
+<p class="font-body-sm text-body-sm text-on-surface leading-snug">
+<span class="font-semibold text-on-surface">Sarah Lin</span> moved <span class="text-secondary font-medium">Redis failover</span> to <span class="text-primary font-semibold">Done</span>
+</p>
+<span class="font-caption text-caption text-on-surface-variant mt-0.5">14m ago • Verified</span>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="flex items-start gap-space-sm">
+<div class="w-7 h-7 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm flex items-center justify-center font-bold shrink-0">
+              DF
+            </div>
+<div class="flex flex-col min-w-0">
+<p class="font-body-sm text-body-sm text-on-surface leading-snug">
+<span class="font-semibold text-on-surface">Devon F.</span> pushed commit to <span class="font-mono text-on-surface text-[11px] bg-surface-container px-1 py-0.5 rounded">fix/stripe-dlq</span>
+</p>
+<span class="font-caption text-caption text-on-surface-variant mt-0.5">32m ago • Hotfix</span>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="flex items-start gap-space-sm">
+<div class="w-7 h-7 rounded-full bg-primary-container text-on-primary-container font-label-sm text-label-sm flex items-center justify-center font-bold shrink-0">
+              AR
+            </div>
+<div class="flex flex-col min-w-0">
+<p class="font-body-sm text-body-sm text-on-surface leading-snug">
+<span class="font-semibold text-on-surface">Alex R.</span> opened PR <span class="text-primary font-medium">#1042</span> for Onboarding V2
+              </p>
+<span class="font-caption text-caption text-on-surface-variant mt-0.5">1h ago • 2 reviewers</span>
+</div>
+</div>
+<!-- Item 4 -->
+<div class="flex items-start gap-space-sm">
+<div class="w-7 h-7 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm flex items-center justify-center font-bold shrink-0">
+              TC
+            </div>
+<div class="flex flex-col min-w-0">
+<p class="font-body-sm text-body-sm text-on-surface leading-snug">
+<span class="font-semibold text-on-surface">Tanya C.</span> completed 3 subtasks on <span class="font-medium text-on-surface">Token Sync</span>
+</p>
+<span class="font-caption text-caption text-on-surface-variant mt-0.5">2h ago</span>
+</div>
+</div>
+</div>
+<button class="w-full mt-space-md py-2 bg-surface-container-low hover:bg-surface-container text-on-surface-variant hover:text-on-surface rounded-lg font-label-md text-label-md font-medium text-center transition-colors" type="button">
+          View All Sprint Log (48)
+        </button>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Simple drawer toggle interaction for Sprint Intel panel
+  document.addEventListener('DOMContentLoaded', () => {
+    const toggleBtn = document.getElementById('toggleActivityBtn');
+    const panel = document.getElementById('activityPanel');
+    if (toggleBtn && panel) {
+      toggleBtn.addEventListener('click', () => {
+        panel.classList.toggle('hidden');
+        panel.classList.toggle('2xl:flex');
+      });
+    }
+  });
+</script></main></div></body></html>

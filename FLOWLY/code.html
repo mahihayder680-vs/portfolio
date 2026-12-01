@@ -1,0 +1,960 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "primary": "#4648d4", "on-primary": "#ffffff", "surface-container-low": "#f2f3ff", "inverse-primary": "#c0c1ff", "on-tertiary": "#ffffff", "primary-container": "#6063ee", "secondary": "#4b41e1", "on-tertiary-fixed-variant": "#3f4759", "primary-fixed-dim": "#c0c1ff", "surface-variant": "#dae2fd", "on-background": "#131b2e", "tertiary-fixed-dim": "#bfc6dd", "error": "#ba1a1a", "primary-fixed": "#e1e0ff", "secondary-container": "#645efb", "on-secondary-fixed-variant": "#3323cc", "tertiary": "#545c70", "on-surface-variant": "#464554", "on-tertiary-fixed": "#141b2c", "surface-container": "#eaedff", "on-primary-fixed-variant": "#2f2ebe", "on-secondary-container": "#fffbff", "on-tertiary-container": "#fefcff", "surface-bright": "#faf8ff", "tertiary-container": "#6d7489", "outline-variant": "#c7c4d7", "on-primary-container": "#fffbff", "secondary-fixed-dim": "#c3c0ff", "on-error": "#ffffff", "surface": "#faf8ff", "surface-container-lowest": "#ffffff", "outline": "#767586", "on-secondary-fixed": "#0f0069", "inverse-surface": "#283044", "surface-container-highest": "#dae2fd", "error-container": "#ffdad6", "on-secondary": "#ffffff", "surface-container-high": "#e2e7ff", "surface-tint": "#494bd6", "on-surface": "#131b2e", "inverse-on-surface": "#eef0ff", "tertiary-fixed": "#dbe2fa", "on-primary-fixed": "#07006c", "surface-dim": "#d2d9f4", "background": "#faf8ff", "on-error-container": "#93000a", "secondary-fixed": "#e2dfff" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "gutter-sm": "1rem", "space-xl": "2rem", "space-xs": "0.25rem", "space-md": "1rem", "space-sm": "0.5rem", "margin-sm": "1rem", "gutter": "1.5rem", "space-lg": "1.5rem", "margin": "2rem" }, "fontFamily": { "headline-lg": [ "Plus Jakarta Sans" ], "headline-md": [ "Plus Jakarta Sans" ], "display": [ "Plus Jakarta Sans" ], "headline-sm": [ "Plus Jakarta Sans" ], "body-lg": [ "Inter" ], "label-sm": [ "Inter" ], "body-sm": [ "Inter" ], "body-md": [ "Inter" ], "label-md": [ "Inter" ], "caption": [ "Inter" ], "headline-lg-mobile": [ "Plus Jakarta Sans" ], "title-md": [ "Plus Jakarta Sans" ] }, "fontSize": { "headline-lg": [ "32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" } ], "headline-md": [ "24px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "600" } ], "display": [ "44px", { "lineHeight": "52px", "letterSpacing": "-0.025em", "fontWeight": "700" } ], "headline-sm": [ "18px", { "lineHeight": "26px", "letterSpacing": "-0.01em", "fontWeight": "600" } ], "body-lg": [ "16px", { "lineHeight": "26px", "letterSpacing": "-0.005em", "fontWeight": "400" } ], "label-sm": [ "11px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "600" } ], "body-sm": [ "12px", { "lineHeight": "18px", "fontWeight": "400" } ], "body-md": [ "14px", { "lineHeight": "22px", "fontWeight": "400" } ], "label-md": [ "13px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "500" } ], "caption": [ "11px", { "lineHeight": "14px", "fontWeight": "400" } ], "headline-lg-mobile": [ "26px", { "lineHeight": "34px", "letterSpacing": "-0.015em", "fontWeight": "700" } ], "title-md": [ "16px", { "lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "600" } ] } } } };</script></head><body class="bg-surface font-body-md text-on-surface antialiased min-h-screen flex flex-col"><header class="fixed top-0 left-0 right-0 w-full z-50 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 max-w-7xl mx-auto px-margin flex items-center justify-between"><div class="flex items-center gap-space-lg"><a class="flex items-center gap-space-sm" data-path="product" href="#"><img alt="FLOWLY Brand Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrChmZ5qnaCXD8zTj1GETy1NCZUub0TWfPssJ4KQNnHg4ODPwznd6gDmi2ZqGlVy_1eEdt2ugDTGe4M64nIB96smWTOjnpyQyhGh4ZXxhLjOJ7l28pG6LB4ZuigGU5K7uOWBSTvpogNXLWmMDb_ykgTgGceBDFotQIMew78n3Cm3I3ld-DWtt6mPhqhR0ddaNSJtYcHpHcSOs3lwRMgUliCU3rSJh41qgpmKMC-0rgAK"/><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight">FLOWLY</span></a><nav class="hidden md:flex items-center gap-space-lg" data-active-classes="text-primary font-title-md"><a aria-current="page" class="transition-colors text-primary font-title-md" data-path="product" href="#">Product</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="solutions" href="#">Solutions</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="pricing" href="#">Pricing</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="resources" href="#">Resources</a></nav></div><div class="flex items-center gap-space-md"><a class="hidden sm:inline-flex items-center font-label-md text-label-md text-on-surface-variant hover:text-on-surface px-space-md py-space-sm transition-colors" data-path="login" href="#">Log in</a><a class="inline-flex items-center font-label-md text-label-md bg-primary hover:bg-primary-container text-on-primary px-space-lg py-space-sm rounded-lg shadow-[0_1px_2px_rgba(70,72,212,0.2)] transition-all" data-path="register" href="#">Start Free Trial</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-16 bg-surface flex-1"><div class="flex flex-col w-full">
+<!-- SECTION 1: HERO -->
+<section class="relative w-full pt-12 pb-24 overflow-hidden bg-surface">
+<!-- Ambient subtle violet glow canvas -->
+<div class="absolute -top-32 left-1/2 -translate-x-1/2 w-[900px] h-[500px] bg-gradient-to-b from-primary/10 via-secondary/5 to-transparent rounded-full blur-3xl pointer-events-none -z-10"></div>
+<div class="max-w-7xl mx-auto px-margin flex flex-col items-center text-center">
+<!-- Eyebrow Badge -->
+<div class="inline-flex items-center gap-space-xs px-space-md py-1.5 rounded-full bg-surface-container-high shadow-sm mb-space-lg transition-transform hover:scale-[1.02] cursor-default">
+<span class="text-[14px]">✨</span>
+<span class="font-label-md text-label-md text-primary font-semibold">Introducing Flowly 2.0</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="font-label-md text-label-md text-on-surface-variant">The calm work operating system</span>
+</div>
+<!-- Main Headline -->
+<h1 class="font-display text-display max-w-4xl text-on-surface tracking-tight mb-space-md">
+        Your Team's Work. <br class="hidden sm:inline"/>
+<span class="text-primary bg-gradient-to-r from-primary via-secondary to-primary bg-clip-text text-transparent">Finally in Flow.</span>
+</h1>
+<!-- Subtitle -->
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mb-space-xl">
+        FLOWLY unifies messy task backlogs, cross-functional timelines, and asynchronous updates into one beautifully orchestrated workspace. Cut meeting bloat and ship with calm velocity.
+      </p>
+<!-- Action Group -->
+<div class="flex flex-col sm:flex-row items-center gap-space-md mb-space-lg">
+<a class="group flex items-center justify-center gap-space-xs bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md px-space-xl py-3 rounded-lg shadow-md hover:shadow-lg transition-all" data-path="register" href="#">
+<span>Start Free Trial</span>
+<span class="material-symbols-outlined text-[18px] group-hover:translate-x-0.5 transition-transform">arrow_forward</span>
+</a>
+<button class="flex items-center justify-center gap-space-xs bg-surface-container-lowest hover:bg-surface-container-low text-on-surface font-label-md text-label-md px-space-lg py-3 rounded-lg shadow-sm hover:shadow transition-all" id="open-demo-btn">
+<span class="material-symbols-outlined text-[20px] text-primary" style="font-variation-settings: 'FILL' 1;">play_circle</span>
+<span>Watch Interactive Demo</span>
+<span class="font-caption text-caption bg-surface-container text-on-surface-variant px-1.5 py-0.5 rounded">2 min</span>
+</button>
+</div>
+<div class="flex flex-wrap items-center justify-center gap-space-md text-on-surface-variant font-caption text-caption mb-16">
+<div class="flex items-center gap-1">
+<span class="text-[#EAB308]">★★★★★</span>
+<span class="font-medium text-on-surface">4.9/5</span>
+<span>from 2,400+ reviews on G2 &amp; Capterra</span>
+</div>
+<span class="hidden sm:inline text-outline-variant">•</span>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-primary">verified_user</span>
+<span>SOC2 Type II Certified &amp; GDPR Compliant</span>
+</div>
+</div>
+<!-- Hero UI Mockup Layered Showcase -->
+<div class="relative w-full max-w-6xl mx-auto">
+<!-- Floating Stat Chip Left -->
+<div class="absolute -top-6 -left-4 sm:left-4 z-20 hidden md:flex items-center gap-space-sm bg-surface-container-lowest/95 backdrop-blur-md px-space-md py-space-xs rounded-xl shadow-lg animate-bounce duration-1000">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">trending_up</span>
+</div>
+<div class="text-left">
+<div class="font-label-sm text-label-sm text-on-surface font-semibold">Sprint Velocity +28%</div>
+<div class="font-caption text-caption text-on-surface-variant">Compared to last cycle</div>
+</div>
+</div>
+<!-- Floating Stat Chip Right -->
+<div class="absolute -bottom-6 -right-4 sm:right-6 z-20 hidden md:flex items-center gap-space-sm bg-surface-container-lowest/95 backdrop-blur-md px-space-md py-space-xs rounded-xl shadow-lg">
+<div class="w-8 h-8 rounded-lg bg-[#ECFDF5] flex items-center justify-center text-[#047857]">
+<span class="material-symbols-outlined text-[20px]">task_alt</span>
+</div>
+<div class="text-left">
+<div class="font-label-sm text-label-sm text-on-surface font-semibold">All 6 Blockers Cleared</div>
+<div class="font-caption text-caption text-[#047857]">Ready for production deploy</div>
+</div>
+</div>
+<!-- Main Desktop Container -->
+<div class="w-full bg-surface-container-lowest rounded-2xl shadow-2xl overflow-hidden text-left">
+<!-- Window Header / Browser Chrome -->
+<div class="bg-surface-container-low px-space-lg py-3 flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="flex items-center gap-1.5">
+<span class="w-3 h-3 rounded-full bg-[#EF4444]"></span>
+<span class="w-3 h-3 rounded-full bg-[#F59E0B]"></span>
+<span class="w-3 h-3 rounded-full bg-[#10B981]"></span>
+</div>
+<div class="ml-space-md flex items-center gap-space-xs bg-surface-container-lowest px-3 py-1 rounded-md text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">lock</span>
+<span>flowly.app/workspace/core-q3</span>
+</div>
+</div>
+<div class="flex items-center gap-space-md">
+<div class="flex -space-x-1.5">
+<div class="w-6 h-6 rounded-full bg-primary-fixed text-primary flex items-center justify-center font-caption text-caption font-bold">AK</div>
+<div class="w-6 h-6 rounded-full bg-secondary text-on-secondary flex items-center justify-center font-caption text-caption font-bold">MR</div>
+<div class="w-6 h-6 rounded-full bg-surface-container-high text-on-surface flex items-center justify-center font-caption text-caption font-bold">+4</div>
+</div>
+<span class="w-2 h-2 rounded-full bg-[#10B981] animate-ping"></span>
+</div>
+</div>
+<!-- App Subnav -->
+<div class="bg-surface-container px-space-lg py-2.5 flex flex-wrap items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-md">
+<div class="flex items-center gap-space-xs font-title-md text-title-md text-on-surface">
+<span class="material-symbols-outlined text-[18px] text-primary">bolt</span>
+<span>Sprint 24 — Q3 Core Experience</span>
+</div>
+<span class="bg-[#EEF2FF] text-[#4F46E5] font-label-sm text-label-sm px-2 py-0.5 rounded-full font-medium">Active Sprint</span>
+</div>
+<div class="flex items-center gap-space-lg font-caption text-caption text-on-surface-variant">
+<div>Burndown Target: <strong class="text-on-surface">84% completed</strong></div>
+<div class="w-28 h-2 rounded-full bg-surface-container-highest overflow-hidden">
+<div class="w-5/6 h-full bg-primary rounded-full"></div>
+</div>
+</div>
+</div>
+<!-- Kanban Board Workspace -->
+<div class="p-space-lg grid grid-cols-1 md:grid-cols-3 gap-space-lg bg-surface-container-lowest">
+<!-- Column 1: In Progress -->
+<div class="bg-surface-container-low rounded-xl p-space-md flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="w-2.5 h-2.5 rounded-full bg-primary"></span>
+<span class="font-title-md text-title-md text-on-surface">In Progress</span>
+<span class="bg-surface-container-highest px-2 py-0.5 rounded-full font-caption text-caption text-on-surface-variant">3</span>
+</div>
+<button class="text-on-surface-variant hover:text-on-surface">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+<!-- Task Card -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm hover:shadow-md transition-shadow cursor-pointer flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm bg-primary-fixed text-primary px-2 py-0.5 rounded-full font-medium">#Backend</span>
+<span class="material-symbols-outlined text-[16px] text-[#F59E0B]" title="High Priority">flag</span>
+</div>
+<h4 class="font-title-md text-title-md text-on-surface">Stripe webhook retry queue</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">Ensure idempotent event consumer handles concurrent subscription edge-cases gracefully.</p>
+<div class="w-full bg-surface-container h-1.5 rounded-full overflow-hidden mt-1">
+<div class="w-3/4 h-full bg-primary rounded-full"></div>
+</div>
+<div class="flex items-center justify-between pt-space-xs mt-1">
+<div class="flex items-center gap-1 font-caption text-caption text-on-surface-variant">
+<span class="material-symbols-outlined text-[14px]">chat_bubble</span>
+<span>7</span>
+</div>
+<div class="w-6 h-6 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center font-caption text-caption font-bold">JD</div>
+</div>
+</div>
+<!-- Secondary Mini Card -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm hover:shadow-md transition-shadow cursor-pointer flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm bg-surface-container text-on-surface-variant px-2 py-0.5 rounded-full font-medium">#Infra</span>
+<span class="material-symbols-outlined text-[16px] text-outline" title="Normal Priority">remove</span>
+</div>
+<h4 class="font-title-md text-title-md text-on-surface">Redis cluster failover audit</h4>
+<div class="flex items-center justify-between pt-space-xs">
+<span class="font-caption text-caption text-error font-medium flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[14px]">alarm</span> Due Today
+                  </span>
+<div class="w-6 h-6 rounded-full bg-surface-container-high text-on-surface flex items-center justify-center font-caption text-caption font-bold">SM</div>
+</div>
+</div>
+</div>
+<!-- Column 2: In Review -->
+<div class="bg-surface-container-low rounded-xl p-space-md flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<span class="font-title-md text-title-md text-on-surface">In Review</span>
+<span class="bg-surface-container-highest px-2 py-0.5 rounded-full font-caption text-caption text-on-surface-variant">2</span>
+</div>
+<button class="text-on-surface-variant hover:text-on-surface">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+<!-- Task Card -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm hover:shadow-md transition-shadow cursor-pointer flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm bg-secondary-fixed text-on-secondary-fixed-variant px-2 py-0.5 rounded-full font-medium">#DesignOps</span>
+<span class="material-symbols-outlined text-[16px] text-error" title="Urgent">priority_high</span>
+</div>
+<h4 class="font-title-md text-title-md text-on-surface">Design token library sync</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Figma REST API pipeline exporting JSON schema tokens straight into Tailwind theme build.</p>
+<div class="flex items-center justify-between pt-space-xs mt-2">
+<div class="flex -space-x-1">
+<div class="w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center font-caption text-caption font-bold">LW</div>
+<div class="w-6 h-6 rounded-full bg-surface-variant text-on-surface flex items-center justify-center font-caption text-caption font-bold">EK</div>
+</div>
+<span class="font-caption text-caption text-primary font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">link</span> PR #849
+                  </span>
+</div>
+</div>
+</div>
+<!-- Column 3: Done -->
+<div class="bg-surface-container-low rounded-xl p-space-md flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="w-2.5 h-2.5 rounded-full bg-[#10B981]"></span>
+<span class="font-title-md text-title-md text-on-surface">Completed</span>
+<span class="bg-surface-container-highest px-2 py-0.5 rounded-full font-caption text-caption text-on-surface-variant">8</span>
+</div>
+<button class="text-on-surface-variant hover:text-on-surface">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+<!-- Task Card -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm hover:shadow-md transition-shadow cursor-pointer flex flex-col gap-space-sm opacity-90">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm bg-[#ECFDF5] text-[#047857] px-2 py-0.5 rounded-full font-medium">#Growth</span>
+<span class="material-symbols-outlined text-[16px] text-[#10B981]">check_circle</span>
+</div>
+<h4 class="font-title-md text-title-md text-on-surface line-through decoration-outline">Onboarding flow redesign</h4>
+<div class="flex items-center gap-1.5 font-caption text-caption text-on-surface-variant">
+<span class="material-symbols-outlined text-[14px] text-[#10B981]">done_all</span>
+<span>4/4 subtasks completed</span>
+</div>
+<div class="flex items-center justify-between pt-space-xs mt-1">
+<span class="font-caption text-caption text-on-surface-variant">Shipped 2h ago</span>
+<div class="w-6 h-6 rounded-full bg-primary-fixed text-primary flex items-center justify-center font-caption text-caption font-bold">AL</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 2: LOGO TICKER STRIP -->
+<section class="w-full py-12 bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-margin text-center">
+<p class="font-label-sm text-label-sm tracking-widest text-on-surface-variant uppercase mb-space-lg font-semibold">
+        Trusted by high-momentum engineering and product organizations
+      </p>
+<div class="flex flex-wrap items-center justify-center gap-8 md:gap-14 opacity-75 grayscale hover:grayscale-0 transition-all duration-300">
+<div class="flex items-center gap-2 font-headline-sm text-headline-sm font-bold tracking-tighter text-on-surface">
+<span class="material-symbols-outlined text-primary text-[28px]">token</span> VORTEX.AI
+        </div>
+<div class="flex items-center gap-2 font-headline-sm text-headline-sm font-bold tracking-tighter text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[28px]">blur_on</span> LUMINA
+        </div>
+<div class="flex items-center gap-2 font-headline-sm text-headline-sm font-bold tracking-tighter text-on-surface">
+<span class="material-symbols-outlined text-primary text-[28px]">bolt</span> RAYCAST LABS
+        </div>
+<div class="flex items-center gap-2 font-headline-sm text-headline-sm font-bold tracking-tighter text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[28px]">grain</span> PULSE TECH
+        </div>
+<div class="flex items-center gap-2 font-headline-sm text-headline-sm font-bold tracking-tighter text-on-surface">
+<span class="material-symbols-outlined text-primary text-[28px]">all_inclusive</span> HYPERION
+        </div>
+<div class="flex items-center gap-2 font-headline-sm text-headline-sm font-bold tracking-tighter text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[28px]">schema</span> KINETIC
+        </div>
+</div>
+</div>
+</section>
+<!-- SECTION 3: CORE VALUE PILLARS (BENTO) -->
+<section class="w-full py-24 bg-surface">
+<div class="max-w-7xl mx-auto px-margin">
+<div class="text-center max-w-3xl mx-auto mb-16">
+<div class="inline-flex items-center gap-1 font-label-md text-label-md text-primary font-semibold mb-2">
+<span>ARCHITECTURAL CLARITY</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-space-md">
+          Everything you need to orchestrate high-performing teams
+        </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+          Eliminate context switching across disconnected tools. Three interconnected pillars designed for extreme speed and intellectual calm.
+        </p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-space-lg">
+<!-- Pillar Card 1: Task Management -->
+<div class="bg-surface-container-lowest p-space-xl rounded-2xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+<div>
+<div class="w-12 h-12 rounded-xl bg-surface-container-high text-primary flex items-center justify-center mb-space-lg group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[28px]">check_box</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-space-sm">Smart Task Hierarchy</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-lg">
+              Context-rich tasks equipped with automated priorities, custom metric fields, nested sub-items, and instant markdown design documents.
+            </p>
+</div>
+<!-- Micro Preview 1 -->
+<div class="bg-surface-container-low rounded-xl p-space-md space-y-space-sm text-left">
+<div class="flex items-center justify-between text-on-surface">
+<span class="font-title-md text-title-md">Sync API v3 Endpoints</span>
+<span class="font-label-sm text-label-sm bg-error-container text-on-error-container px-2 py-0.5 rounded-full font-bold">Urgent</span>
+</div>
+<div class="space-y-1.5 font-caption text-caption text-on-surface-variant">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[14px] text-primary">check_circle</span>
+<span class="line-through">Generate OpenAPI spec</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[14px] text-primary">check_circle</span>
+<span class="line-through">Setup OAuth2 token revocation</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[14px] text-outline">radio_button_unchecked</span>
+<span>Load test rate-limiter threshold</span>
+</div>
+</div>
+<div class="pt-2 flex items-center justify-between font-caption text-caption text-on-surface-variant">
+<span>Estimated: <strong>8 Story Points</strong></span>
+<span class="text-primary font-medium">Sprint 24</span>
+</div>
+</div>
+</div>
+<!-- Pillar Card 2: Real-Time Team Collaboration -->
+<div class="bg-surface-container-lowest p-space-xl rounded-2xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+<div>
+<div class="w-12 h-12 rounded-xl bg-surface-container-high text-secondary flex items-center justify-center mb-space-lg group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[28px]">group_work</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-space-sm">Real-Time Team Sync</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-lg">
+              Presence cursors, in-thread audio huddles, contextual Figma embeds, and automated asynchronous morning check-in briefings.
+            </p>
+</div>
+<!-- Micro Preview 2 -->
+<div class="bg-surface-container-low rounded-xl p-space-md space-y-space-sm text-left">
+<div class="flex items-center justify-between pb-1">
+<div class="flex items-center gap-2">
+<div class="relative">
+<div class="w-7 h-7 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-caption text-caption font-bold">SL</div>
+<span class="absolute bottom-0 right-0 w-2 h-2 rounded-full bg-[#10B981]"></span>
+</div>
+<div>
+<div class="font-label-sm text-label-sm text-on-surface font-semibold">Sarah Lin</div>
+<div class="font-caption text-caption text-on-surface-variant">Viewing task now</div>
+</div>
+</div>
+<span class="bg-[#ECFDF5] text-[#047857] font-caption text-caption px-2 py-0.5 rounded-full font-medium">Huddle Active</span>
+</div>
+<div class="bg-surface-container-lowest p-2.5 rounded-lg text-on-surface font-caption text-caption">
+<span class="font-semibold text-primary">@dev-team</span> Figma specs for responsive tables are locked. Ready to inspect! 🚀
+              <div class="flex gap-1.5 mt-2">
+<span class="bg-surface-container px-1.5 py-0.5 rounded text-[11px]">👍 4</span>
+<span class="bg-surface-container px-1.5 py-0.5 rounded text-[11px]">🔥 2</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Pillar Card 3: Autonomous Velocity Tracking -->
+<div class="bg-surface-container-lowest p-space-xl rounded-2xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+<div>
+<div class="w-12 h-12 rounded-xl bg-surface-container-high text-primary flex items-center justify-center mb-space-lg group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[28px]">query_stats</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-space-sm">Autonomous Velocity</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-lg">
+              Predictive cycle time forecasting, automated blocker alerts, and live burndown intelligence without manual spreadsheet reconciliation.
+            </p>
+</div>
+<!-- Micro Preview 3 (Inline SVG Chart) -->
+<div class="bg-surface-container-low rounded-xl p-space-md text-left">
+<div class="flex items-center justify-between mb-2">
+<span class="font-title-md text-title-md text-on-surface">Release Trajectory</span>
+<span class="font-label-sm text-label-sm text-[#047857] font-semibold">98.4% Confidence</span>
+</div>
+<!-- Lightweight SVG Sparkline Burnup -->
+<div class="w-full h-20 flex items-end">
+<svg class="w-full h-full overflow-visible" viewbox="0 0 240 70">
+<defs>
+<lineargradient id="gradient-chart" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#4648d4" stop-opacity="0.25"></stop>
+<stop offset="100%" stop-color="#4648d4" stop-opacity="0.0"></stop>
+</lineargradient>
+</defs>
+<path d="M 0,60 L 40,55 L 80,45 L 120,42 L 160,28 L 200,18 L 240,8 L 240,70 L 0,70 Z" fill="url(#gradient-chart)"></path>
+<path d="M 0,60 L 40,55 L 80,45 L 120,42 L 160,28 L 200,18 L 240,8" fill="none" stroke="#4648d4" stroke-linecap="round" stroke-width="2.5"></path>
+<circle cx="200" cy="18" fill="#4648d4" r="4"></circle>
+<circle cx="240" cy="8" fill="#645efb" r="4"></circle>
+</svg>
+</div>
+<div class="flex justify-between font-caption text-caption text-on-surface-variant pt-2">
+<span>Day 1</span>
+<span>Mid-Sprint</span>
+<span>Projected Deploy</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 4: INTERACTIVE PRODUCT VIEWS SHOWCASE -->
+<section class="w-full py-20 bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-margin">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-space-xl gap-space-md">
+<div>
+<span class="font-label-md text-label-md text-primary font-semibold">FLUID WORKFLOW ENGINES</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mt-1">Switch perspectives in a single click</h2>
+</div>
+<!-- Tab Navigation Buttons -->
+<div class="inline-flex p-1 bg-surface-container rounded-xl gap-1">
+<button class="px-space-md py-2 rounded-lg font-label-md text-label-md transition-all bg-surface-container-lowest text-primary shadow-sm font-semibold" id="tab-btn-list" onclick="switchView('list')">
+            List View
+          </button>
+<button class="px-space-md py-2 rounded-lg font-label-md text-label-md transition-all text-on-surface-variant hover:text-on-surface" id="tab-btn-kanban" onclick="switchView('kanban')">
+            Kanban Board
+          </button>
+<button class="px-space-md py-2 rounded-lg font-label-md text-label-md transition-all text-on-surface-variant hover:text-on-surface" id="tab-btn-timeline" onclick="switchView('timeline')">
+            Gantt &amp; Timeline
+          </button>
+<button class="px-space-md py-2 rounded-lg font-label-md text-label-md transition-all text-on-surface-variant hover:text-on-surface" id="tab-btn-workload" onclick="switchView('workload')">
+            Team Capacity
+          </button>
+</div>
+</div>
+<!-- Container Window -->
+<div class="bg-surface-container-lowest rounded-2xl shadow-xl overflow-hidden min-h-[460px] flex flex-col">
+<!-- Control Header Filter Bar -->
+<div class="px-space-lg py-3 bg-surface-container-high/50 flex flex-wrap items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-sm flex-1 max-w-md">
+<span class="material-symbols-outlined text-[18px] text-outline">search</span>
+<input class="w-full bg-transparent font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none" placeholder="Filter tasks by owner, tag, or keyword..." type="text"/>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="flex items-center gap-1 font-label-sm text-label-sm text-on-surface-variant bg-surface-container-lowest px-space-md py-1.5 rounded-lg shadow-sm hover:text-on-surface">
+<span class="material-symbols-outlined text-[16px]">filter_list</span> Group: Status
+            </button>
+<button class="flex items-center gap-1 font-label-sm text-label-sm text-on-surface-variant bg-surface-container-lowest px-space-md py-1.5 rounded-lg shadow-sm hover:text-on-surface">
+<span class="material-symbols-outlined text-[16px]">person</span> Assignee: All
+            </button>
+<button class="flex items-center gap-1 font-label-sm text-label-sm bg-primary text-on-primary px-space-md py-1.5 rounded-lg shadow-sm hover:bg-primary-container">
+<span class="material-symbols-outlined text-[16px]">add</span> New Task
+            </button>
+</div>
+</div>
+<!-- VIEW 1: LIST (Default Active) -->
+<div class="flex-1 overflow-x-auto p-space-md" id="view-list">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="font-caption text-caption text-on-surface-variant border-b border-surface-container uppercase">
+<th class="py-2.5 px-3 font-semibold">Task Name</th>
+<th class="py-2.5 px-3 font-semibold">Status</th>
+<th class="py-2.5 px-3 font-semibold">Assignee</th>
+<th class="py-2.5 px-3 font-semibold">Priority</th>
+<th class="py-2.5 px-3 font-semibold">Due Date</th>
+<th class="py-2.5 px-3 font-semibold text-right">Tags</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-low font-body-md text-body-md text-on-surface">
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="py-3 px-3 font-medium flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-outline cursor-pointer hover:text-primary">check_box_outline_blank</span>
+<span>Implement Zero-Knowledge Auth Proofs</span>
+</td>
+<td class="py-3 px-3">
+<span class="font-label-sm text-label-sm bg-[#EEF2FF] text-[#4F46E5] px-2.5 py-0.5 rounded-full font-medium">In Progress</span>
+</td>
+<td class="py-3 px-3">
+<div class="flex items-center gap-2 font-caption text-caption">
+<div class="w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center font-bold">MK</div>
+<span>Max K.</span>
+</div>
+</td>
+<td class="py-3 px-3">
+<span class="flex items-center gap-1 font-caption text-caption text-error font-semibold">
+<span class="material-symbols-outlined text-[16px]">priority_high</span> Urgent
+                  </span>
+</td>
+<td class="py-3 px-3 font-caption text-caption text-error font-medium">Tomorrow</td>
+<td class="py-3 px-3 text-right">
+<span class="font-caption text-caption bg-surface-container px-2 py-0.5 rounded text-on-surface-variant">Security</span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="py-3 px-3 font-medium flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-outline cursor-pointer hover:text-primary">check_box_outline_blank</span>
+<span>Cross-region latency replication test</span>
+</td>
+<td class="py-3 px-3">
+<span class="font-label-sm text-label-sm bg-error-container text-on-error-container px-2.5 py-0.5 rounded-full font-medium">Blocked</span>
+</td>
+<td class="py-3 px-3">
+<div class="flex items-center gap-2 font-caption text-caption">
+<div class="w-6 h-6 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center font-bold">TC</div>
+<span>Tanya C.</span>
+</div>
+</td>
+<td class="py-3 px-3">
+<span class="flex items-center gap-1 font-caption text-caption text-[#F59E0B] font-semibold">
+<span class="material-symbols-outlined text-[16px]">flag</span> High
+                  </span>
+</td>
+<td class="py-3 px-3 font-caption text-caption text-on-surface-variant">Oct 26</td>
+<td class="py-3 px-3 text-right">
+<span class="font-caption text-caption bg-surface-container px-2 py-0.5 rounded text-on-surface-variant">DevOps</span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="py-3 px-3 font-medium flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-outline cursor-pointer hover:text-primary">check_box_outline_blank</span>
+<span>Figma tokens dynamic CSS compilation</span>
+</td>
+<td class="py-3 px-3">
+<span class="font-label-sm text-label-sm bg-secondary-fixed text-on-secondary-fixed-variant px-2.5 py-0.5 rounded-full font-medium">Ready for QA</span>
+</td>
+<td class="py-3 px-3">
+<div class="flex items-center gap-2 font-caption text-caption">
+<div class="w-6 h-6 rounded-full bg-primary-fixed text-primary flex items-center justify-center font-bold">DF</div>
+<span>Devon F.</span>
+</div>
+</td>
+<td class="py-3 px-3">
+<span class="flex items-center gap-1 font-caption text-caption text-outline">
+<span class="material-symbols-outlined text-[16px]">remove</span> Medium
+                  </span>
+</td>
+<td class="py-3 px-3 font-caption text-caption text-on-surface-variant">Oct 29</td>
+<td class="py-3 px-3 text-right">
+<span class="font-caption text-caption bg-surface-container px-2 py-0.5 rounded text-on-surface-variant">Design</span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="py-3 px-3 font-medium flex items-center gap-2 text-on-surface-variant line-through">
+<span class="material-symbols-outlined text-[18px] text-[#10B981]">check_box</span>
+<span>Migrate telemetry collector to ClickHouse</span>
+</td>
+<td class="py-3 px-3">
+<span class="font-label-sm text-label-sm bg-[#ECFDF5] text-[#047857] px-2.5 py-0.5 rounded-full font-medium">Done</span>
+</td>
+<td class="py-3 px-3">
+<div class="flex items-center gap-2 font-caption text-caption">
+<div class="w-6 h-6 rounded-full bg-surface-variant text-on-surface flex items-center justify-center font-bold">AR</div>
+<span>Alex R.</span>
+</div>
+</td>
+<td class="py-3 px-3">
+<span class="flex items-center gap-1 font-caption text-caption text-outline">
+<span class="material-symbols-outlined text-[16px]">remove</span> Low
+                  </span>
+</td>
+<td class="py-3 px-3 font-caption text-caption text-[#047857]">Yesterday</td>
+<td class="py-3 px-3 text-right">
+<span class="font-caption text-caption bg-surface-container px-2 py-0.5 rounded text-on-surface-variant">Data</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- VIEW 2: KANBAN (Hidden by default) -->
+<div class="hidden flex-1 p-space-lg grid grid-cols-1 md:grid-cols-3 gap-space-lg bg-surface-container-low" id="view-kanban">
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm space-y-3">
+<span class="font-title-md text-title-md font-semibold text-on-surface">To Do (4)</span>
+<div class="p-3 bg-surface-container-low rounded-lg font-body-sm text-body-sm text-on-surface">
+              Draft SLA customer guarantee terms
+              <div class="flex justify-between items-center mt-2">
+<span class="font-caption text-caption text-primary">Doc</span>
+<span class="w-5 h-5 rounded-full bg-primary text-on-primary text-[10px] flex items-center justify-center">JD</span>
+</div>
+</div>
+<div class="p-3 bg-surface-container-low rounded-lg font-body-sm text-body-sm text-on-surface">
+              PostgreSQL connection pool optimization
+              <div class="flex justify-between items-center mt-2">
+<span class="font-caption text-caption text-error font-semibold">High</span>
+<span class="w-5 h-5 rounded-full bg-secondary text-on-secondary text-[10px] flex items-center justify-center">MK</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm space-y-3">
+<span class="font-title-md text-title-md font-semibold text-primary">In Progress (2)</span>
+<div class="p-3 bg-surface-container-low rounded-lg font-body-sm text-body-sm text-on-surface">
+              Design token library sync
+              <div class="flex justify-between items-center mt-2">
+<span class="font-caption text-caption text-secondary font-semibold">Active PR</span>
+<span class="w-5 h-5 rounded-full bg-primary-fixed text-primary text-[10px] flex items-center justify-center">LW</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm space-y-3">
+<span class="font-title-md text-title-md font-semibold text-[#047857]">Deployed (12)</span>
+<div class="p-3 bg-surface-container-low rounded-lg font-body-sm text-body-sm text-on-surface line-through opacity-70">
+              Onboarding flow redesign
+              <div class="flex justify-between items-center mt-2">
+<span class="font-caption text-caption text-[#047857]">Released</span>
+<span class="w-5 h-5 rounded-full bg-surface-container-highest text-on-surface text-[10px] flex items-center justify-center">EK</span>
+</div>
+</div>
+</div>
+</div>
+<!-- VIEW 3: TIMELINE (Hidden by default) -->
+<div class="hidden flex-1 p-space-lg space-y-4 bg-surface-container-lowest" id="view-timeline">
+<div class="flex justify-between text-on-surface-variant font-caption text-caption pb-2">
+<span>Oct 1 - Week 1</span>
+<span>Oct 8 - Week 2</span>
+<span>Oct 15 - Week 3</span>
+<span>Oct 22 - Week 4</span>
+</div>
+<div class="space-y-3">
+<div class="flex items-center gap-4">
+<span class="w-36 font-body-sm text-body-sm truncate text-on-surface">Core Auth v2</span>
+<div class="flex-1 bg-surface-container-low h-8 rounded-lg relative overflow-hidden">
+<div class="absolute left-[10%] w-[45%] h-full bg-primary/20 rounded-md flex items-center px-3 text-primary font-caption text-caption font-semibold">
+                  Authentication Engine Sprint
+                </div>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<span class="w-36 font-body-sm text-body-sm truncate text-on-surface">Billing Engine</span>
+<div class="flex-1 bg-surface-container-low h-8 rounded-lg relative overflow-hidden">
+<div class="absolute left-[40%] w-[35%] h-full bg-secondary/20 rounded-md flex items-center px-3 text-secondary font-caption text-caption font-semibold">
+                  Stripe Webhook Pipelines
+                </div>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<span class="w-36 font-body-sm text-body-sm truncate text-on-surface">Mobile App Sync</span>
+<div class="flex-1 bg-surface-container-low h-8 rounded-lg relative overflow-hidden">
+<div class="absolute left-[60%] w-[30%] h-full bg-[#10B981]/20 rounded-md flex items-center px-3 text-[#047857] font-caption text-caption font-semibold">
+                  Offline Storage Engine
+                </div>
+</div>
+</div>
+</div>
+</div>
+<!-- VIEW 4: WORKLOAD (Hidden by default) -->
+<div class="hidden flex-1 p-space-lg space-y-4 bg-surface-container-lowest" id="view-workload">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div class="p-space-md bg-surface-container-low rounded-xl">
+<div class="flex justify-between items-center mb-2">
+<span class="font-title-md text-title-md text-on-surface">Alex Rivera (Lead Arch)</span>
+<span class="font-caption text-caption text-[#047857] font-semibold">Optimal Load (82%)</span>
+</div>
+<div class="w-full bg-surface-container h-2 rounded-full overflow-hidden">
+<div class="w-[82%] h-full bg-primary rounded-full"></div>
+</div>
+<p class="font-caption text-caption text-on-surface-variant mt-2">4 active sprint tasks assigned, 0 overdue blockers.</p>
+</div>
+<div class="p-space-md bg-surface-container-low rounded-xl">
+<div class="flex justify-between items-center mb-2">
+<span class="font-title-md text-title-md text-on-surface">Elena Rostova (Frontend)</span>
+<span class="font-caption text-caption text-error font-semibold">Over capacity (115%)</span>
+</div>
+<div class="w-full bg-surface-container h-2 rounded-full overflow-hidden">
+<div class="w-full h-full bg-error rounded-full"></div>
+</div>
+<p class="font-caption text-caption text-on-surface-variant mt-2">7 active sprint tasks assigned. Suggest reassigning 2 items.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 5: HOW TEAMS USE FLOWLY (3-STEP WORKFLOW) -->
+<section class="w-full py-24 bg-surface">
+<div class="max-w-7xl mx-auto px-margin">
+<div class="text-center max-w-2xl mx-auto mb-20">
+<span class="font-label-md text-label-md text-primary font-semibold">CALM VELOCITY METHODOLOGY</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mt-1">From messy ideas to shipped code in three effortless steps</h2>
+</div>
+<div class="relative grid grid-cols-1 md:grid-cols-3 gap-space-xl">
+<!-- Connecting Line for Desktop -->
+<div class="hidden md:block absolute top-14 left-[15%] right-[15%] h-0.5 border-t-2 border-dashed border-surface-container-highest -z-0"></div>
+<!-- Step 1 -->
+<div class="relative z-10 flex flex-col items-center text-center">
+<div class="w-16 h-16 rounded-2xl bg-surface-container-lowest shadow-md flex items-center justify-center font-headline-md text-headline-md text-primary mb-space-lg">
+            01
+          </div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs font-semibold">Plan with Precision</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs">
+            Transform messy whiteboard notes and user stories into modular sprint backlogs and structured roadmaps in seconds.
+          </p>
+</div>
+<!-- Step 2 -->
+<div class="relative z-10 flex flex-col items-center text-center">
+<div class="w-16 h-16 rounded-2xl bg-primary text-on-primary shadow-lg flex items-center justify-center font-headline-md text-headline-md mb-space-lg">
+            02
+          </div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs font-semibold">Assign &amp; Align</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs">
+            Automatic capacity balancing ensures no single contributor burns out, while live thread huddles maintain alignment.
+          </p>
+</div>
+<!-- Step 3 -->
+<div class="relative z-10 flex flex-col items-center text-center">
+<div class="w-16 h-16 rounded-2xl bg-surface-container-lowest shadow-md flex items-center justify-center font-headline-md text-headline-md text-secondary mb-space-lg">
+            03
+          </div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs font-semibold">Ship in Pure Flow</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs">
+            GitHub actions and staging environments auto-resolve items, publishing clean customer release changelogs instantly.
+          </p>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 6: TRANSPARENT PRICING -->
+<section class="w-full py-24 bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-margin">
+<div class="text-center max-w-3xl mx-auto mb-16">
+<span class="font-label-md text-label-md text-primary font-semibold">PREDICTABLE INVESTMENT</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mt-1 mb-space-md">
+          Transparent plans for teams of every scale
+        </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-space-lg">
+          No hidden seat multipliers, no surprise add-ons. Switch plans or cancel anytime with one simple click.
+        </p>
+<!-- Billing Cycle Toggle -->
+<div class="inline-flex items-center bg-surface-container p-1 rounded-xl">
+<button class="px-space-md py-1.5 rounded-lg font-label-md text-label-md transition-all text-on-surface-variant hover:text-on-surface" id="billing-monthly" onclick="setBilling('monthly')">
+            Billed monthly
+          </button>
+<button class="px-space-md py-1.5 rounded-lg font-label-md text-label-md transition-all bg-surface-container-lowest text-primary shadow-sm font-semibold flex items-center gap-1.5" id="billing-annual" onclick="setBilling('annual')">
+<span>Billed annually</span>
+<span class="bg-[#ECFDF5] text-[#047857] font-caption text-caption px-1.5 py-0.5 rounded font-bold">Save 20%</span>
+</button>
+</div>
+</div>
+<!-- Pricing Cards Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-space-lg items-stretch">
+<!-- Starter Tier -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-xl shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div>
+<div class="font-title-md text-title-md text-on-surface font-semibold mb-1">Starter</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-6">For solo founders and freelance creators organizing initial MVPs.</p>
+<div class="flex items-baseline gap-1 mb-6">
+<span class="font-display text-display text-on-surface">$0</span>
+<span class="font-body-md text-body-md text-on-surface-variant">/ user / mo</span>
+</div>
+<ul class="space-y-3 font-body-md text-body-md text-on-surface mb-8">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-primary">check</span> Up to 3 active projects
+              </li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-primary">check</span> Standard Kanban &amp; List views
+              </li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-primary">check</span> 500MB cloud document storage
+              </li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-primary">check</span> Community knowledge base access
+              </li>
+</ul>
+</div>
+<a class="w-full py-3 rounded-lg text-center font-label-md text-label-md bg-surface-container hover:bg-surface-container-high text-on-surface transition-colors font-medium" data-path="register" href="#">
+            Get Started Free
+          </a>
+</div>
+<!-- Pro Tier (Highlighted) -->
+<div class="relative bg-surface-container-lowest rounded-2xl p-space-xl shadow-xl flex flex-col justify-between scale-100 lg:-translate-y-2 ring-2 ring-primary/20">
+<div class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-gradient-to-r from-primary to-secondary text-on-primary font-label-sm text-label-sm px-space-md py-1 rounded-full shadow-md font-semibold tracking-wide">
+            MOST POPULAR FOR GROWING TEAMS
+          </div>
+<div>
+<div class="font-title-md text-title-md text-primary font-semibold mb-1 mt-2">Pro</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-6">For dedicated squads shipping production features weekly.</p>
+<div class="flex items-baseline gap-1 mb-6">
+<span class="font-display text-display text-on-surface" id="price-pro">$12</span>
+<span class="font-body-md text-body-md text-on-surface-variant">/ user / mo</span>
+</div>
+<ul class="space-y-3 font-body-md text-body-md text-on-surface mb-8">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-primary">check</span> Unlimited projects &amp; task milestones
+              </li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-primary">check</span> Full Timeline, Gantt &amp; Workload views
+              </li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-primary">check</span> Automated GitHub, GitLab &amp; Figma sync
+              </li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-primary">check</span> Unlimited workflow automations
+              </li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-primary">check</span> Priority engineering email support
+              </li>
+</ul>
+</div>
+<a class="w-full py-3 rounded-lg text-center font-label-md text-label-md bg-primary hover:bg-primary-container text-on-primary transition-colors font-medium shadow-md" data-path="register" href="#">
+            Start 14-Day Pro Trial
+          </a>
+</div>
+<!-- Team / Scale Tier -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-xl shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div>
+<div class="font-title-md text-title-md text-on-surface font-semibold mb-1">Team &amp; Enterprise</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-6">For scaling engineering orgs requiring rigorous security &amp; SSO.</p>
+<div class="flex items-baseline gap-1 mb-6">
+<span class="font-display text-display text-on-surface" id="price-team">$28</span>
+<span class="font-body-md text-body-md text-on-surface-variant">/ user / mo</span>
+</div>
+<ul class="space-y-3 font-body-md text-body-md text-on-surface mb-8">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-primary">check</span> SAML 2.0 Single Sign-On (SSO)
+              </li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-primary">check</span> Scoped guest passes for contractors
+              </li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-primary">check</span> SOC-2 Type II audit telemetry logs
+              </li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-primary">check</span> Dedicated Technical Account Lead
+              </li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-primary">check</span> 99.99% Enterprise uptime SLA
+              </li>
+</ul>
+</div>
+<a class="w-full py-3 rounded-lg text-center font-label-md text-label-md bg-surface-container hover:bg-surface-container-high text-on-surface transition-colors font-medium" data-path="solutions" href="#">
+            Contact Sales &amp; Demo
+          </a>
+</div>
+</div>
+<div class="mt-12 text-center text-on-surface-variant font-caption text-caption">
+        Need custom invoicing, purchase orders, or on-premise VPC hosting? <a class="text-primary font-medium underline" href="#">Speak with our Solutions Architects</a>
+</div>
+</div>
+</section>
+<!-- SECTION 7: FREQUENTLY ASKED QUESTIONS -->
+<section class="w-full py-24 bg-surface">
+<div class="max-w-4xl mx-auto px-margin">
+<div class="text-center mb-16">
+<span class="font-label-md text-label-md text-primary font-semibold">ANSWERS &amp; DETAILS</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mt-1">Frequently asked questions</h2>
+</div>
+<div class="space-y-space-md">
+<!-- FAQ item 1 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm">
+<button class="w-full p-space-lg text-left flex items-center justify-between font-title-md text-title-md text-on-surface hover:text-primary transition-colors" onclick="toggleFaq('faq-1')">
+<span>How does the 14-day free trial work?</span>
+<span class="material-symbols-outlined text-[20px] transition-transform" id="faq-1-icon">expand_more</span>
+</button>
+<div class="px-space-lg pb-space-lg font-body-md text-body-md text-on-surface-variant leading-relaxed" id="faq-1-body">
+            Your 14-day trial gives you unconditional, unrestricted access to the complete Flowly Pro feature suite. We do not require credit card details to begin. If you decide not to upgrade at the end of the trial period, your workspace transitions gracefully to the free Starter tier without data disruption.
+          </div>
+</div>
+<!-- FAQ item 2 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm">
+<button class="w-full p-space-lg text-left flex items-center justify-between font-title-md text-title-md text-on-surface hover:text-primary transition-colors" onclick="toggleFaq('faq-2')">
+<span>Can our team import historical backlogs from Jira, Asana, or Trello?</span>
+<span class="material-symbols-outlined text-[20px] transition-transform" id="faq-2-icon">expand_more</span>
+</button>
+<div class="hidden px-space-lg pb-space-lg font-body-md text-body-md text-on-surface-variant leading-relaxed" id="faq-2-body">
+            Yes. Flowly incorporates a zero-friction Migration Assistant. Simply connect your existing Jira Cloud instance, Asana Organization, or Trello boards. Flowly maps past sprint histories, assignees, custom fields, comments, and attachments within under 90 seconds.
+          </div>
+</div>
+<!-- FAQ item 3 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm">
+<button class="w-full p-space-lg text-left flex items-center justify-between font-title-md text-title-md text-on-surface hover:text-primary transition-colors" onclick="toggleFaq('faq-3')">
+<span>How does FLOWLY protect our proprietary project data?</span>
+<span class="material-symbols-outlined text-[20px] transition-transform" id="faq-3-icon">expand_more</span>
+</button>
+<div class="hidden px-space-lg pb-space-lg font-body-md text-body-md text-on-surface-variant leading-relaxed" id="faq-3-body">
+            Security is engineered into our core. Flowly is SOC-2 Type II certified and fully GDPR compliant. All data in transit is protected using modern TLS 1.3 cryptography, and all persistent database storage is encrypted with military-grade AES-256 keys. We provide automatic daily backups with point-in-time recovery.
+          </div>
+</div>
+<!-- FAQ item 4 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm">
+<button class="w-full p-space-lg text-left flex items-center justify-between font-title-md text-title-md text-on-surface hover:text-primary transition-colors" onclick="toggleFaq('faq-4')">
+<span>Can we invite external clients or guest contractors?</span>
+<span class="material-symbols-outlined text-[20px] transition-transform" id="faq-4-icon">expand_more</span>
+</button>
+<div class="hidden px-space-lg pb-space-lg font-body-md text-body-md text-on-surface-variant leading-relaxed" id="faq-4-body">
+            Yes. Read-only client observer passes are 100% free and unlimited on Pro and Team tiers. For freelance contributors, you can assign scoped guest seats restricted strictly to designated project channels and specific boards.
+          </div>
+</div>
+<!-- FAQ item 5 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm">
+<button class="w-full p-space-lg text-left flex items-center justify-between font-title-md text-title-md text-on-surface hover:text-primary transition-colors" onclick="toggleFaq('faq-5')">
+<span>What integrations are available out of the box?</span>
+<span class="material-symbols-outlined text-[20px] transition-transform" id="faq-5-icon">expand_more</span>
+</button>
+<div class="hidden px-space-lg pb-space-lg font-body-md text-body-md text-on-surface-variant leading-relaxed" id="faq-5-body">
+            We offer native 2-way synchronizations with GitHub, GitLab, Slack, Discord, Figma, Google Calendar, Notion, and Zapier. Additionally, our comprehensive REST and GraphQL developer APIs allow your engineering team to trigger custom webhooks effortlessly.
+          </div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 8: FINAL HIGH-CONVERSION BANNER -->
+<section class="w-full py-20 bg-surface">
+<div class="max-w-7xl mx-auto px-margin">
+<div class="relative overflow-hidden rounded-3xl bg-gradient-to-r from-primary via-secondary-container to-secondary p-space-xl md:p-16 text-on-primary text-center shadow-2xl">
+<!-- Ambient decorative shapes -->
+<div class="absolute -top-24 -left-24 w-80 h-80 rounded-full bg-white/10 blur-2xl pointer-events-none"></div>
+<div class="absolute -bottom-24 -right-24 w-80 h-80 rounded-full bg-black/10 blur-2xl pointer-events-none"></div>
+<div class="relative z-10 max-w-3xl mx-auto">
+<h2 class="font-headline-lg text-headline-lg font-bold mb-space-md tracking-tight">
+            Ready to bring calm to your team's workflow?
+          </h2>
+<p class="font-body-lg text-body-lg text-on-secondary-container mb-space-xl opacity-95">
+            Join over 40,000+ engineers, product managers, and builders who ship faster and stress less with FLOWLY.
+          </p>
+<div class="flex flex-col sm:flex-row items-center justify-center gap-space-md mb-space-lg">
+<a class="w-full sm:w-auto px-space-xl py-3.5 bg-surface-container-lowest text-primary hover:bg-surface-container-low font-label-md text-label-md rounded-lg shadow-lg hover:shadow-xl transition-all font-semibold" data-path="register" href="#">
+              Start Free Trial — 14 Days On Us
+            </a>
+<a class="w-full sm:w-auto px-space-lg py-3.5 bg-white/10 hover:bg-white/20 text-on-primary font-label-md text-label-md rounded-lg transition-all font-medium" data-path="solutions" href="#">
+              Book a 1-on-1 Product Demo
+            </a>
+</div>
+<div class="flex flex-wrap items-center justify-center gap-space-md font-caption text-caption text-on-primary/80">
+<span>✓ No credit card required</span>
+<span>•</span>
+<span>✓ 2-minute instant setup</span>
+<span>•</span>
+<span>✓ Cancel anytime with 1 click</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Client Behavior Scripts -->
+<script>
+    // Tab View Switcher logic
+    function switchView(viewName) {
+      const views = ['list', 'kanban', 'timeline', 'workload'];
+      views.forEach(v => {
+        const viewEl = document.getElementById('view-' + v);
+        const btnEl = document.getElementById('tab-btn-' + v);
+        if (v === viewName) {
+          viewEl.classList.remove('hidden');
+          btnEl.className = 'px-space-md py-2 rounded-lg font-label-md text-label-md transition-all bg-surface-container-lowest text-primary shadow-sm font-semibold';
+        } else {
+          viewEl.classList.add('hidden');
+          btnEl.className = 'px-space-md py-2 rounded-lg font-label-md text-label-md transition-all text-on-surface-variant hover:text-on-surface';
+        }
+      });
+    }
+
+    // Pricing Billing Toggle logic
+    function setBilling(cycle) {
+      const monthlyBtn = document.getElementById('billing-monthly');
+      const annualBtn = document.getElementById('billing-annual');
+      const proPrice = document.getElementById('price-pro');
+      const teamPrice = document.getElementById('price-team');
+
+      if (cycle === 'annual') {
+        annualBtn.className = 'px-space-md py-1.5 rounded-lg font-label-md text-label-md transition-all bg-surface-container-lowest text-primary shadow-sm font-semibold flex items-center gap-1.5';
+        monthlyBtn.className = 'px-space-md py-1.5 rounded-lg font-label-md text-label-md transition-all text-on-surface-variant hover:text-on-surface';
+        proPrice.textContent = '$12';
+        teamPrice.textContent = '$28';
+      } else {
+        monthlyBtn.className = 'px-space-md py-1.5 rounded-lg font-label-md text-label-md transition-all bg-surface-container-lowest text-primary shadow-sm font-semibold';
+        annualBtn.className = 'px-space-md py-1.5 rounded-lg font-label-md text-label-md transition-all text-on-surface-variant hover:text-on-surface flex items-center gap-1.5';
+        proPrice.textContent = '$15';
+        teamPrice.textContent = '$35';
+      }
+    }
+
+    // FAQ Accordion logic
+    function toggleFaq(id) {
+      const body = document.getElementById(id + '-body');
+      const icon = document.getElementById(id + '-icon');
+      const isHidden = body.classList.contains('hidden');
+
+      if (isHidden) {
+        body.classList.remove('hidden');
+        icon.style.transform = 'rotate(180deg)';
+      } else {
+        body.classList.add('hidden');
+        icon.style.transform = 'rotate(0deg)';
+      }
+    }
+
+    // Interactive Demo Video / Walkthrough Alert micro-interaction
+    document.getElementById('open-demo-btn')?.addEventListener('click', () => {
+      alert('Launching Flowly 2.0 interactive sandbox. Prepare to explore uninterrupted flow state!');
+    });
+  </script>
+</div></main><footer class="w-full bg-surface-container-low text-on-surface mt-auto"><div class="max-w-7xl mx-auto px-margin pt-space-xl pb-space-lg"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-gutter mb-space-xl"><div class="lg:col-span-2 flex flex-col justify-between"><div class="space-y-space-md"><div class="flex items-center gap-space-sm"><img alt="FLOWLY Brand Logo" class="h-7 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrChmZ5qnaCXD8zTj1GETy1NCZUub0TWfPssJ4KQNnHg4ODPwznd6gDmi2ZqGlVy_1eEdt2ugDTGe4M64nIB96smWTOjnpyQyhGh4ZXxhLjOJ7l28pG6LB4ZuigGU5K7uOWBSTvpogNXLWmMDb_ykgTgGceBDFotQIMew78n3Cm3I3ld-DWtt6mPhqhR0ddaNSJtYcHpHcSOs3lwRMgUliCU3rSJh41qgpmKMC-0rgAK"/><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight">FLOWLY</span></div><p class="font-body-md text-body-md text-on-surface-variant max-w-sm">High-velocity execution and intellectual calm for modern engineering and product teams. Replace chaotic work clutter with structural clarity.</p></div><div class="mt-space-lg"><div class="inline-flex items-center gap-space-xs px-space-sm py-1 rounded-full bg-surface-container text-primary font-label-sm text-label-sm"><span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>All Systems Operational</div></div></div><div><h4 class="font-title-md text-title-md text-on-surface mb-space-md">Product</h4><ul class="space-y-space-sm"><li class="leading-normal"><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" data-path="product" href="#">Features</a></li><li class="leading-normal"><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" data-path="roadmap" href="#">Roadmap</a></li><li class="leading-normal"><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" data-path="integrations" href="#">Integrations</a></li><li class="leading-normal"><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" data-path="changelog" href="#">Changelog</a></li></ul></div><div><h4 class="font-title-md text-title-md text-on-surface mb-space-md">Solutions</h4><ul class="space-y-space-sm"><li class="leading-normal"><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" data-path="solutions" href="#">Startups</a></li><li class="leading-normal"><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" data-path="solutions" href="#">Agencies</a></li><li class="leading-normal"><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" data-path="solutions" href="#">Freelancers</a></li><li class="leading-normal"><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" data-path="solutions" href="#">Enterprise</a></li></ul></div><div><h4 class="font-title-md text-title-md text-on-surface mb-space-md">Resources</h4><ul class="space-y-space-sm"><li class="leading-normal"><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" data-path="resources" href="#">Documentation</a></li><li class="leading-normal"><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" data-path="resources" href="#">Guides</a></li><li class="leading-normal"><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" data-path="resources" href="#">Community</a></li><li class="leading-normal"><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" data-path="resources" href="#">API</a></li></ul></div><div><h4 class="font-title-md text-title-md text-on-surface mb-space-md">Stay Updated</h4><p class="font-body-sm text-body-sm text-on-surface-variant mb-space-sm">Get the latest workflow playbooks, releases, and architectural frameworks.</p><form class="flex flex-col gap-space-xs" onsubmit="event.preventDefault();"><input class="w-full px-space-md py-space-sm rounded-lg bg-surface-container-lowest text-on-surface placeholder:text-outline font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary" placeholder="work@company.com" type="email"/><button class="w-full py-space-sm px-space-md rounded-lg bg-secondary hover:bg-secondary-container text-on-secondary font-label-md text-label-md transition-colors" type="submit">Subscribe</button></form></div></div><div class="pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md bg-surface-container-low"><p class="font-body-sm text-body-sm text-on-surface-variant">© 2025 FLOWLY Technologies Inc. All rights reserved.</p><div class="flex flex-wrap items-center gap-space-md font-body-sm text-body-sm text-on-surface-variant"><a class="hover:text-on-surface transition-colors" data-path="privacy" href="#">Privacy</a><a class="hover:text-on-surface transition-colors" data-path="terms" href="#">Terms</a><a class="hover:text-on-surface transition-colors" data-path="cookies" href="#">Cookies</a><a class="hover:text-on-surface transition-colors" data-path="security" href="#">SOC-2</a></div></div></div></footer></body></html>

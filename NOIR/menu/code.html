@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>NOIR CAFÉ — Specialty Coffee House</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "secondary-container": "#4f4b44", "on-secondary-fixed": "#1e1b15", "primary": "#f2bc89", "outline": "#9d8e82", "on-error": "#690005", "on-surface": "#f0dfd6", "inverse-primary": "#7f562b", "on-secondary-fixed-variant": "#4a463f", "on-tertiary": "#4b2700", "tertiary": "#f9b981", "tertiary-fixed-dim": "#f9b981", "inverse-surface": "#f0dfd6", "surface-container-highest": "#3d332d", "surface": "#1a120d", "primary-fixed": "#ffdcbe", "error": "#ffb4ab", "on-secondary-container": "#c1bbb2", "primary-container": "#c89666", "surface-container-high": "#312822", "background": "#1a120d", "error-container": "#93000a", "on-background": "#f0dfd6", "outline-variant": "#50453b", "surface-tint": "#f2bc89", "surface-variant": "#3d332d", "on-primary-fixed": "#2d1600", "surface-container": "#271e18", "on-tertiary-fixed": "#2e1600", "surface-bright": "#413731", "primary-fixed-dim": "#f2bc89", "on-error-container": "#ffdad6", "tertiary-fixed": "#ffdcc0", "on-tertiary-fixed-variant": "#683c0e", "tertiary-container": "#cf945e", "on-surface-variant": "#d4c3b7", "on-secondary": "#333029", "secondary": "#ccc6bc", "surface-container-lowest": "#140d08", "on-primary-fixed-variant": "#633e16", "surface-container-low": "#221a15", "inverse-on-surface": "#382e29", "on-tertiary-container": "#552d00", "on-primary": "#492902", "surface-dim": "#1a120d", "secondary-fixed": "#e8e2d8", "on-primary-container": "#512f07", "secondary-fixed-dim": "#ccc6bc" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "space-sm": "0.75rem", "space-md": "1.25rem", "margin-tablet": "2.5rem", "margin-desktop": "4.5rem", "space-lg": "2.25rem", "space-xl": "3.75rem", "gutter": "1.5rem", "margin": "1.25rem", "space-xs": "0.375rem", "gutter-desktop": "2.5rem" }, "fontFamily": { "headline-lg": [ "Playfair Display" ], "body-lg": [ "Plus Jakarta Sans" ], "label-sm": [ "Plus Jakarta Sans" ], "headline-md": [ "Playfair Display" ], "headline-sm": [ "Playfair Display" ], "display-mobile": [ "Playfair Display" ], "body-sm": [ "Plus Jakarta Sans" ], "body-md": [ "Plus Jakarta Sans" ], "label-md": [ "Plus Jakarta Sans" ], "headline-lg-mobile": [ "Playfair Display" ], "display": [ "Playfair Display" ] }, "fontSize": { "headline-lg": [ "3rem", { "lineHeight": "3.5rem", "letterSpacing": "-0.01em", "fontWeight": "400" } ], "body-lg": [ "1.125rem", { "lineHeight": "1.875rem", "letterSpacing": "0.01em", "fontWeight": "300" } ], "label-sm": [ "0.6875rem", { "lineHeight": "0.9rem", "letterSpacing": "0.16em", "fontWeight": "600" } ], "headline-md": [ "2rem", { "lineHeight": "2.5rem", "letterSpacing": "0em", "fontWeight": "500" } ], "headline-sm": [ "1.5rem", { "lineHeight": "2rem", "letterSpacing": "0em", "fontWeight": "600" } ], "display-mobile": [ "2.75rem", { "lineHeight": "3.25rem", "letterSpacing": "-0.01em", "fontWeight": "400" } ], "body-sm": [ "0.8125rem", { "lineHeight": "1.35rem", "letterSpacing": "0.015em", "fontWeight": "400" } ], "body-md": [ "0.9375rem", { "lineHeight": "1.6rem", "letterSpacing": "0.01em", "fontWeight": "400" } ], "label-md": [ "0.75rem", { "lineHeight": "1rem", "letterSpacing": "0.14em", "fontWeight": "600" } ], "headline-lg-mobile": [ "2rem", { "lineHeight": "2.5rem", "letterSpacing": "0em", "fontWeight": "400" } ], "display": [ "4.5rem", { "lineHeight": "5rem", "letterSpacing": "-0.02em", "fontWeight": "400" } ] } } } }</script></head><body class="bg-surface-container-lowest font-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 left-0 w-full z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.4)]"><div class="h-20 w-full px-margin md:px-margin-tablet lg:px-margin-desktop flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-md"><a class="flex items-center gap-space-sm group" data-path="home" href="#"><span class="font-headline-sm text-headline-sm tracking-wider uppercase text-on-surface group-hover:text-primary transition-colors duration-200">NOIR CAFÉ</span><span class="font-label-sm text-label-sm uppercase text-outline tracking-widest hidden sm:inline-block">Atelier</span></a></div><nav class="hidden md:flex items-center gap-space-xs" data-active-classes="bg-surface-container-high text-primary font-medium rounded-lg"><a class="px-space-sm py-2 text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors rounded-lg font-label-md text-label-md uppercase tracking-wider" data-path="home" href="#">Home</a><a class="px-space-sm py-2 text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors rounded-lg font-label-md text-label-md uppercase tracking-wider" data-path="menu" href="#">Menu</a><a class="px-space-sm py-2 text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors rounded-lg font-label-md text-label-md uppercase tracking-wider" data-path="our-story" href="#">Our Story</a><a class="px-space-sm py-2 text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors rounded-lg font-label-md text-label-md uppercase tracking-wider" data-path="locations" href="#">Locations</a></nav><div class="flex items-center gap-space-md"><a class="inline-flex items-center justify-center px-space-md py-2.5 rounded-lg bg-surface-container-low text-primary hover:bg-primary hover:text-on-primary font-label-md text-label-md uppercase tracking-widest transition-all duration-300 shadow-[0_0_0_1px_rgba(200,150,102,0.4)] hover:shadow-[0_0_0_1px_rgba(200,150,102,0.9)]" data-path="reservations" href="#">Reserve a Table</a><div class="flex items-center pl-2"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrBGU7YIfAluNygVJ7J3POgkopXc7XasXvxA-8g_SMI04CRTeT2L_4PYOLhhjAc7dY_lanJydRiVMH4R8VcQXjGlN2rhsnZjNb5HSiikUJSUGhBbuBiXcofSWpgVx-rED41DhYeoMbv3KJbE15vOfOPzTms6JUebcRjc1Kk9NnIdeAiRY64bKfIBddrq_FYosO1f_Lg4beNcbPcTKfn_9oWcKtfA6hFHeaRaE085b1Y7VQ"/></div></div></div></header><main class="w-full pt-20 bg-surface-container-lowest"><div class="flex flex-col w-full">
+<!-- Top Subtle Background Atmosphere -->
+<div class="relative w-full overflow-hidden">
+<div class="absolute -top-32 -left-32 w-96 h-96 bg-primary-container/10 rounded-full blur-3xl pointer-events-none"></div>
+<div class="absolute top-96 -right-32 w-[30rem] h-[30rem] bg-primary/5 rounded-full blur-3xl pointer-events-none"></div>
+<!-- Editorial Header & Hero Section -->
+<section class="w-full px-margin md:px-margin-tablet lg:px-margin-desktop pt-space-xl pb-space-lg">
+<div class="max-w-7xl mx-auto flex flex-col space-y-space-md">
+<!-- Eyebrow & Issue Stamp -->
+<div class="flex flex-wrap items-center justify-between gap-space-sm border-b border-outline-variant/30 pb-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="inline-block w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary">Harvest Vol. IV — Seasonal Extractions &amp; Kitchen</span>
+</div>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-outline">Updated Weekly • Micro-Lot Release No. 28</span>
+</div>
+<!-- Main Headline Block -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-end pt-space-xs">
+<div class="lg:col-span-8 flex flex-col space-y-space-xs">
+<h1 class="font-headline-lg text-headline-lg md:text-[3.75rem] text-on-surface tracking-tight leading-none">
+              The Complete Menu
+            </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl font-light">
+              A sensory catalog of direct-trade micro-lot coffees, heritage botanical teas, and viennoiserie crafted with slow fermentation and cultured Normandy butter.
+            </p>
+</div>
+<!-- Atmospheric Micro Stats -->
+<div class="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col justify-end gap-space-sm font-label-sm text-label-sm text-outline-variant">
+<div class="flex items-center justify-between bg-surface-container-low px-space-md py-space-xs rounded-lg">
+<span class="text-on-surface-variant uppercase tracking-widest">Water Mineralization</span>
+<span class="text-primary font-medium tracking-wide">125 ppm • 6.8 pH</span>
+</div>
+<div class="flex items-center justify-between bg-surface-container-low px-space-md py-space-xs rounded-lg">
+<span class="text-on-surface-variant uppercase tracking-widest">Oven Schedules</span>
+<span class="text-primary font-medium tracking-wide">06:00 &amp; 13:00 Daily</span>
+</div>
+</div>
+</div>
+<!-- Complimentary Service Note Banner -->
+<div class="bg-surface-container-low/80 backdrop-blur-sm p-space-md rounded-xl flex flex-col md:flex-row md:items-center justify-between gap-space-sm mt-space-sm shadow-sm">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-xl flex-shrink-0">spa</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              House oat, fresh macadamia, and whole organic meadow milk served at no additional surcharge. Complimentary micro-filtered still and sparkling mineral water poured table-side.
+            </p>
+</div>
+<div class="flex items-center gap-2 flex-shrink-0 text-primary font-label-sm text-label-sm uppercase tracking-wider">
+<span class="material-symbols-outlined text-base">verified</span>
+<span>Zero Surcharges</span>
+</div>
+</div>
+<!-- Legend and Category Nav Bar (Sticky Filter Strip) -->
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md pt-space-sm">
+<!-- Dietary / Origin Pills Legend -->
+<div class="flex flex-wrap items-center gap-2">
+<span class="font-label-sm text-label-sm uppercase text-outline tracking-wider mr-1">Legend:</span>
+<span class="px-2 py-0.5 rounded-DEFAULT bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm tracking-widest" title="Single Origin">SO • Single-Origin</span>
+<span class="px-2 py-0.5 rounded-DEFAULT bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm tracking-widest" title="Vegan">V • Vegan</span>
+<span class="px-2 py-0.5 rounded-DEFAULT bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm tracking-widest" title="Gluten-Free">GF • Gluten-Free</span>
+<span class="px-2 py-0.5 rounded-DEFAULT bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm tracking-widest" title="Dairy-Free">DF • Dairy-Free</span>
+<span class="px-2 py-0.5 rounded-DEFAULT bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm tracking-widest" title="House Blend">HB • House Blend</span>
+</div>
+<!-- Quick Category Filters -->
+<div class="flex flex-wrap gap-1.5 p-1 bg-surface-container-low rounded-xl" id="category-filter-bar">
+<button class="category-pill active-category px-3.5 py-1.5 rounded-lg text-primary bg-surface-container-high font-label-sm text-label-sm uppercase tracking-wider transition-all duration-200" data-target="all" onclick="filterCategory('all')">
+              All Offerings
+            </button>
+<button class="category-pill px-3.5 py-1.5 rounded-lg text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm uppercase tracking-wider transition-all duration-200" data-target="espresso" onclick="filterCategory('espresso')">
+              Espresso &amp; Classics
+            </button>
+<button class="category-pill px-3.5 py-1.5 rounded-lg text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm uppercase tracking-wider transition-all duration-200" data-target="filter" onclick="filterCategory('filter')">
+              Filter &amp; Slow Drip
+            </button>
+<button class="category-pill px-3.5 py-1.5 rounded-lg text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm uppercase tracking-wider transition-all duration-200" data-target="botanicals" onclick="filterCategory('botanicals')">
+              Matcha &amp; Elixirs
+            </button>
+<button class="category-pill px-3.5 py-1.5 rounded-lg text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm uppercase tracking-wider transition-all duration-200" data-target="kitchen" onclick="filterCategory('kitchen')">
+              Viennoiserie &amp; Food
+            </button>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 1: ESPRESSO & CLASSICS -->
+<section class="menu-category-section w-full px-margin md:px-margin-tablet lg:px-margin-desktop py-space-lg" data-category="espresso">
+<div class="max-w-7xl mx-auto flex flex-col space-y-space-md">
+<!-- Section Header With Editorial Accent -->
+<div class="flex flex-col sm:flex-row sm:items-end justify-between gap-space-xs pb-space-xs border-b border-outline-variant/20">
+<div class="flex items-baseline gap-space-sm">
+<span class="font-label-sm text-label-sm text-primary tracking-widest uppercase">01 / EXTRACTIONS</span>
+<h2 class="font-headline-md text-headline-md text-on-surface tracking-normal">Espresso &amp; Classics</h2>
+</div>
+<span class="font-body-sm text-body-sm text-outline">Pulled on customized Synesso MVP with temperature profiling (93.5°C)</span>
+</div>
+<!-- 2-Column Responsive Card Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- Item 1 -->
+<article class="bg-surface-container-low hover:bg-surface-container transition-colors duration-300 p-space-md rounded-xl flex flex-col justify-between space-y-space-sm group shadow-sm">
+<div class="flex flex-col space-y-2">
+<div class="flex items-start justify-between gap-2">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary">Finca El Paraíso • Double Anaerobic</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Single Origin Espresso</h3>
+</div>
+<span class="font-label-md text-label-md text-primary font-semibold">$4.50</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Expressive lactic fermentation yielding vivid fruit clarity, unctuous floral aromatics, and lingering bittersweet chocolate.
+              </p>
+</div>
+<div class="flex items-center justify-between pt-space-xs border-t border-outline-variant/15">
+<div class="flex items-center gap-1.5 text-secondary font-label-sm text-label-sm">
+<span class="inline-block w-1.5 h-1.5 rounded-full bg-primary"></span>
+<span>Wild rose, cacao nibs, raspberry compote</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="px-1.5 py-0.5 rounded-DEFAULT bg-surface-container text-on-surface font-label-sm text-[0.625rem] tracking-wider">SO</span>
+<span class="px-1.5 py-0.5 rounded-DEFAULT bg-surface-container text-on-surface font-label-sm text-[0.625rem] tracking-wider">V</span>
+<span class="px-1.5 py-0.5 rounded-DEFAULT bg-surface-container text-on-surface font-label-sm text-[0.625rem] tracking-wider">GF</span>
+</div>
+</div>
+</article>
+<!-- Item 2 -->
+<article class="bg-surface-container-low hover:bg-surface-container transition-colors duration-300 p-space-md rounded-xl flex flex-col justify-between space-y-space-sm group shadow-sm">
+<div class="flex flex-col space-y-2">
+<div class="flex items-start justify-between gap-2">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Equal Parts 1:1 • 4oz Libbey Glass</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Cortado 1:1</h3>
+</div>
+<span class="font-label-md text-label-md text-primary font-semibold">$5.25</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Equal parts double ristretto extraction and silky steamed micro-textured dairy or oat milk, balancing sharp crema with sweet warmth.
+              </p>
+</div>
+<div class="flex items-center justify-between pt-space-xs border-t border-outline-variant/15">
+<div class="flex items-center gap-1.5 text-secondary font-label-sm text-label-sm">
+<span class="inline-block w-1.5 h-1.5 rounded-full bg-primary"></span>
+<span>Dark chocolate, toasted hazelnut, velvet body</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="px-1.5 py-0.5 rounded-DEFAULT bg-surface-container text-on-surface font-label-sm text-[0.625rem] tracking-wider">GF</span>
+<span class="px-1.5 py-0.5 rounded-DEFAULT bg-surface-container text-on-surface font-label-sm text-[0.625rem] tracking-wider">HB</span>
+</div>
+</div>
+</article>
+<!-- Item 3 -->
+<article class="bg-surface-container-low hover:bg-surface-container transition-colors duration-300 p-space-md rounded-xl flex flex-col justify-between space-y-space-sm group shadow-sm">
+<div class="flex flex-col space-y-2">
+<div class="flex items-start justify-between gap-2">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Washed Tarrazú Harvest • 6oz Ceramic Cup</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Velvet Flat White</h3>
+</div>
+<span class="font-label-md text-label-md text-primary font-semibold">$5.75</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Glossy microfoam folded through a concentrated double-shot of our high-altitude single origin harvest with zero air bubbles.
+              </p>
+</div>
+<div class="flex items-center justify-between pt-space-xs border-t border-outline-variant/15">
+<div class="flex items-center gap-1.5 text-secondary font-label-sm text-label-sm">
+<span class="inline-block w-1.5 h-1.5 rounded-full bg-primary"></span>
+<span>Candied orange peel, warm butterscotch</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="px-1.5 py-0.5 rounded-DEFAULT bg-surface-container text-on-surface font-label-sm text-[0.625rem] tracking-wider">SO</span>
+<span class="px-1.5 py-0.5 rounded-DEFAULT bg-surface-container text-on-surface font-label-sm text-[0.625rem] tracking-wider">GF</span>
+</div>
+</div>
+</article>
+<!-- Item 4 -->
+<article class="bg-surface-container-low hover:bg-surface-container transition-colors duration-300 p-space-md rounded-xl flex flex-col justify-between space-y-space-sm group shadow-sm">
+<div class="flex flex-col space-y-2">
+<div class="flex items-start justify-between gap-2">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-tertiary">Signature Infusion • Hot or Iced</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Bourbon Smoked Vanilla Latte</h3>
+</div>
+<span class="font-label-md text-label-md text-primary font-semibold">$6.50</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                House-infused Madagascar vanilla bean cured in charred bourbon oak casks, demerara raw sugar, and steamed milk of your choosing.
+              </p>
+</div>
+<div class="flex items-center justify-between pt-space-xs border-t border-outline-variant/15">
+<div class="flex items-center gap-1.5 text-secondary font-label-sm text-label-sm">
+<span class="inline-block w-1.5 h-1.5 rounded-full bg-primary"></span>
+<span>Smoked caramel, vanilla pod, brown butter</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="px-1.5 py-0.5 rounded-DEFAULT bg-surface-container text-on-surface font-label-sm text-[0.625rem] tracking-wider">V opt</span>
+<span class="px-1.5 py-0.5 rounded-DEFAULT bg-surface-container text-on-surface font-label-sm text-[0.625rem] tracking-wider">GF</span>
+</div>
+</div>
+</article>
+<!-- Item 5 -->
+<article class="bg-surface-container-low hover:bg-surface-container transition-colors duration-300 p-space-md rounded-xl flex flex-col justify-between space-y-space-sm group shadow-sm">
+<div class="flex flex-col space-y-2">
+<div class="flex items-start justify-between gap-2">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Estate Single Origin Cacao • 8oz</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Sea Salt &amp; Dark Chocolate Mocha</h3>
+</div>
+<span class="font-label-md text-label-md text-primary font-semibold">$7.00</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Melted 72% Ecuadorian heirloom chocolate ganache, flaky Maldon sea salt crystal garnish, and an intense double ristretto crown.
+              </p>
+</div>
+<div class="flex items-center justify-between pt-space-xs border-t border-outline-variant/15">
+<div class="flex items-center gap-1.5 text-secondary font-label-sm text-label-sm">
+<span class="inline-block w-1.5 h-1.5 rounded-full bg-primary"></span>
+<span>Dark cocoa, salted caramel, rich crema</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="px-1.5 py-0.5 rounded-DEFAULT bg-surface-container text-on-surface font-label-sm text-[0.625rem] tracking-wider">GF</span>
+</div>
+</div>
+</article>
+<!-- Item 6 -->
+<article class="bg-surface-container-low hover:bg-surface-container transition-colors duration-300 p-space-md rounded-xl flex flex-col justify-between space-y-space-sm group shadow-sm">
+<div class="flex flex-col space-y-2">
+<div class="flex items-start justify-between gap-2">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-tertiary">Chilled Botanic • Highball Glass</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Espresso Tonic</h3>
+</div>
+<span class="font-label-md text-label-md text-primary font-semibold">$6.75</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Double shot pulled over hand-carved ice, artisanal cinchona bark Mediterranean tonic, and an oil-expressed organic rosemary sprig.
+              </p>
+</div>
+<div class="flex items-center justify-between pt-space-xs border-t border-outline-variant/15">
+<div class="flex items-center gap-1.5 text-secondary font-label-sm text-label-sm">
+<span class="inline-block w-1.5 h-1.5 rounded-full bg-primary"></span>
+<span>Grapefruit zest, sparkling bitters, floral aromatics</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="px-1.5 py-0.5 rounded-DEFAULT bg-surface-container text-on-surface font-label-sm text-[0.625rem] tracking-wider">V</span>
+<span class="px-1.5 py-0.5 rounded-DEFAULT bg-surface-container text-on-surface font-label-sm text-[0.625rem] tracking-wider">GF</span>
+</div>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- SECTION 2: FILTER & COLD BREW (Editorial Split with Photo) -->
+<section class="menu-category-section w-full px-margin md:px-margin-tablet lg:px-margin-desktop py-space-lg" data-category="filter">
+<div class="max-w-7xl mx-auto flex flex-col space-y-space-md">
+<!-- Section Header -->
+<div class="flex flex-col sm:flex-row sm:items-end justify-between gap-space-xs pb-space-xs border-b border-outline-variant/20">
+<div class="flex items-baseline gap-space-sm">
+<span class="font-label-sm text-label-sm text-primary tracking-widest uppercase">02 / SLOW BAR</span>
+<h2 class="font-headline-md text-headline-md text-on-surface tracking-normal">Filter &amp; Slow Drip</h2>
+</div>
+<span class="font-body-sm text-body-sm text-outline">Brew ratio calibrated at 1:16.2 using Japanese natural unbleached filters</span>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-stretch">
+<!-- Atmospheric Photographic Tile -->
+<div class="lg:col-span-4 relative rounded-xl overflow-hidden min-h-[380px] bg-surface-container shadow-sm flex flex-col justify-end p-space-md">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="A moody, high-end editorial close-up photograph of a slow pour-over coffee extraction in a ceramic dripper at Noir Café. Warm amber rays of sunlight filtering onto deep espresso timber counters, delicate wisps of steam, and artisanal glassware in dark brown and caramel tones." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDIInwYIpTYxaj6m3heSUqboXZSP5_DAuE01Gf8jPnybsAnC2Nmug2sVoEwbh7VGdWghast-Y3Po-GgeiBmRLHoJabrylyMsjcbKeIxWt-froiaJ3VpwxJgBMAZuCO5g_8UmYMDuYlCdxIol0h6zDp1hqy6PTP0HPvBvq5pTBEWrhWzrH_jKtLBJ-06LDTgScck_aphmFTWIWU3OQkdsC39OKGu4-yDtXx_2ThhgGKG')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/60 to-transparent"></div>
+<div class="relative z-10 flex flex-col space-y-2">
+<span class="px-2 py-0.5 w-max rounded-DEFAULT bg-primary/20 text-primary font-label-sm text-label-sm uppercase tracking-widest">
+                The Slow Bar
+              </span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Precision Immersion &amp; Gravity</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant font-light">
+                Each cup is ground fresh on SSP burrs to order, pre-infused for 45 seconds to bloom, and gravity-filtered at exact pulse intervals.
+              </p>
+</div>
+</div>
+<!-- Items List Column -->
+<div class="lg:col-span-8 flex flex-col space-y-space-xs">
+<!-- Filter Item 1 -->
+<div class="bg-surface-container-low hover:bg-surface-container transition-colors duration-200 p-space-md rounded-xl flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm shadow-sm">
+<div class="flex flex-col space-y-1 max-w-xl">
+<div class="flex items-center gap-space-xs">
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Hario V60 Single-Origin</h4>
+<span class="px-1.5 py-0.5 rounded-DEFAULT bg-surface-container text-primary font-label-sm text-[0.625rem]">SO</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Ethiopian Yirgacheffe Washed • 2,100 masl</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                  Delicate citrus blossoms, candied bergamot, jasmine tea aromatics, and clean crystalline white peach finish.
+                </p>
+</div>
+<div class="flex sm:flex-col items-baseline sm:items-end justify-between sm:justify-center flex-shrink-0">
+<span class="font-label-md text-label-md text-primary font-semibold">$6.50</span>
+<span class="font-label-sm text-label-sm text-outline">Single Decanter</span>
+</div>
+</div>
+<!-- Filter Item 2 -->
+<div class="bg-surface-container-low hover:bg-surface-container transition-colors duration-200 p-space-md rounded-xl flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm shadow-sm">
+<div class="flex flex-col space-y-1 max-w-xl">
+<div class="flex items-center gap-space-xs">
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Chemex Service for Two</h4>
+<span class="px-1.5 py-0.5 rounded-DEFAULT bg-surface-container text-primary font-label-sm text-[0.625rem]">SO</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Colombian Pink Bourbon Washed • 1,950 masl</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                  Shared decanter served in heated earthen tumblers. Crisp red currant, fresh lemongrass, and deep wild honey sweetness.
+                </p>
+</div>
+<div class="flex sm:flex-col items-baseline sm:items-end justify-between sm:justify-center flex-shrink-0">
+<span class="font-label-md text-label-md text-primary font-semibold">$11.00</span>
+<span class="font-label-sm text-label-sm text-outline">600ml Service</span>
+</div>
+</div>
+<!-- Filter Item 3 -->
+<div class="bg-surface-container-low hover:bg-surface-container transition-colors duration-200 p-space-md rounded-xl flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm shadow-sm">
+<div class="flex flex-col space-y-1 max-w-xl">
+<div class="flex items-center gap-space-xs">
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Kyoto 16-Hour Slow-Drip Tower</h4>
+<span class="px-1.5 py-0.5 rounded-DEFAULT bg-surface-container text-primary font-label-sm text-[0.625rem]">SO</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Indonesian Sumatra Aceh • Medium-Dark</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                  Extracted one glacial droplet per three seconds. Viscous mouthfeel displaying rich dark molasses, cured cedar wood, and sweet pipe tobacco.
+                </p>
+</div>
+<div class="flex sm:flex-col items-baseline sm:items-end justify-between sm:justify-center flex-shrink-0">
+<span class="font-label-md text-label-md text-primary font-semibold">$7.50</span>
+<span class="font-label-sm text-label-sm text-outline">Limited Daily Lot</span>
+</div>
+</div>
+<!-- Filter Item 4 -->
+<div class="bg-surface-container-low hover:bg-surface-container transition-colors duration-200 p-space-md rounded-xl flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm shadow-sm">
+<div class="flex flex-col space-y-1 max-w-xl">
+<div class="flex items-center gap-space-xs">
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Flash-Chilled Nitro Brew</h4>
+<span class="px-1.5 py-0.5 rounded-DEFAULT bg-surface-container text-on-surface font-label-sm text-[0.625rem]">V</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">High Elevation Ethiopian • Flash Cask</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                  Brewed hot at 95°C for maximum flavor saturation, flash-cooled instantly, and charged with dense micro-nitrogen cascades.
+                </p>
+</div>
+<div class="flex sm:flex-col items-baseline sm:items-end justify-between sm:justify-center flex-shrink-0">
+<span class="font-label-md text-label-md text-primary font-semibold">$6.00</span>
+<span class="font-label-sm text-label-sm text-outline">On Tap</span>
+</div>
+</div>
+<!-- Filter Item 5 -->
+<div class="bg-surface-container-low hover:bg-surface-container transition-colors duration-200 p-space-md rounded-xl flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm shadow-sm">
+<div class="flex flex-col space-y-1 max-w-xl">
+<div class="flex items-center gap-space-xs">
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Cascara &amp; Meyer Lemon Tonic</h4>
+<span class="px-1.5 py-0.5 rounded-DEFAULT bg-surface-container text-on-surface font-label-sm text-[0.625rem]">V</span>
+<span class="px-1.5 py-0.5 rounded-DEFAULT bg-surface-container text-on-surface font-label-sm text-[0.625rem]">GF</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Sun-Dried Geisha Coffee Cherries • Bolivia</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                  Steeped coffee pulp sparkling elixir balanced with pressed California Meyer lemon and hibiscus syrup.
+                </p>
+</div>
+<div class="flex sm:flex-col items-baseline sm:items-end justify-between sm:justify-center flex-shrink-0">
+<span class="font-label-md text-label-md text-primary font-semibold">$6.75</span>
+<span class="font-label-sm text-label-sm text-outline">Low Caffeine</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 3: NON-COFFEE & CEREMONIAL MATCHA -->
+<section class="menu-category-section w-full px-margin md:px-margin-tablet lg:px-margin-desktop py-space-lg" data-category="botanicals">
+<div class="max-w-7xl mx-auto flex flex-col space-y-space-md">
+<!-- Section Header -->
+<div class="flex flex-col sm:flex-row sm:items-end justify-between gap-space-xs pb-space-xs border-b border-outline-variant/20">
+<div class="flex items-baseline gap-space-sm">
+<span class="font-label-sm text-label-sm text-primary tracking-widest uppercase">03 / BOTANICALS &amp; TEAS</span>
+<h2 class="font-headline-md text-headline-md text-on-surface tracking-normal">Non-Coffee &amp; Matcha</h2>
+</div>
+<span class="font-body-sm text-body-sm text-outline">Whisked stone-ground Japanese imports and restorative whole-spice brews</span>
+</div>
+<!-- 3-Column Visual Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-md">
+<!-- Botanical 1: Matcha -->
+<article class="bg-surface-container-low hover:bg-surface-container transition-all duration-300 p-space-md rounded-xl flex flex-col justify-between space-y-space-md shadow-sm group">
+<div class="flex flex-col space-y-2">
+<div class="flex items-start justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary">Ceremonial Grade</span>
+<span class="font-label-md text-label-md text-primary font-semibold">$7.00</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Uji Ceremonial Matcha Latte</h3>
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">First-Harvest Tencha • Kyoto, Japan</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant pt-1">
+                Granite stone-ground shade-grown leaves traditionally whisked with chasen, served over velvet oat or whole organic milk with wild raw acacia honey.
+              </p>
+</div>
+<div class="pt-space-xs border-t border-outline-variant/15 flex flex-col space-y-2">
+<div class="flex items-center gap-1.5 text-secondary font-label-sm text-label-sm">
+<span class="inline-block w-1.5 h-1.5 rounded-full bg-primary"></span>
+<span>Umami, sweet grass, toasted nori</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="px-1.5 py-0.5 rounded-DEFAULT bg-surface-container text-on-surface font-label-sm text-[0.625rem]">V opt</span>
+<span class="px-1.5 py-0.5 rounded-DEFAULT bg-surface-container text-on-surface font-label-sm text-[0.625rem]">GF</span>
+</div>
+</div>
+</article>
+<!-- Botanical 2: Genmaicha -->
+<article class="bg-surface-container-low hover:bg-surface-container transition-all duration-300 p-space-md rounded-xl flex flex-col justify-between space-y-space-md shadow-sm group">
+<div class="flex flex-col space-y-2">
+<div class="flex items-start justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-outline">Toasted Hearth</span>
+<span class="font-label-md text-label-md text-primary font-semibold">$6.00</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Genmaicha Roasted Rice Tea</h3>
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Shizuoka Sencha • Toasted Mochi Rice</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant pt-1">
+                A comforting, soul-warming balance of emerald green tea leaves and popped heirloom brown rice grains, steeped at 82°C for low astringency.
+              </p>
+</div>
+<div class="pt-space-xs border-t border-outline-variant/15 flex flex-col space-y-2">
+<div class="flex items-center gap-1.5 text-secondary font-label-sm text-label-sm">
+<span class="inline-block w-1.5 h-1.5 rounded-full bg-primary"></span>
+<span>Nutty warmth, roasted grain, hearth</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="px-1.5 py-0.5 rounded-DEFAULT bg-surface-container text-on-surface font-label-sm text-[0.625rem]">V</span>
+<span class="px-1.5 py-0.5 rounded-DEFAULT bg-surface-container text-on-surface font-label-sm text-[0.625rem]">GF</span>
+</div>
+</div>
+</article>
+<!-- Botanical 3: Turmeric Elixir -->
+<article class="bg-surface-container-low hover:bg-surface-container transition-all duration-300 p-space-md rounded-xl flex flex-col justify-between space-y-space-md shadow-sm group">
+<div class="flex flex-col space-y-2">
+<div class="flex items-start justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-tertiary">House Restorative</span>
+<span class="font-label-md text-label-md text-primary font-semibold">$6.50</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Golden Turmeric &amp; Cardamom</h3>
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Cold-Pressed Root • Kerala Spices</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant pt-1">
+                Raw organic turmeric root, bruised green cardamom pods, Tellicherry black peppercorns, and organic oat milk slow-simmered for bio-availability.
+              </p>
+</div>
+<div class="pt-space-xs border-t border-outline-variant/15 flex flex-col space-y-2">
+<div class="flex items-center gap-1.5 text-secondary font-label-sm text-label-sm">
+<span class="inline-block w-1.5 h-1.5 rounded-full bg-primary"></span>
+<span>Earthy warmth, subtle ginger spice, honey</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="px-1.5 py-0.5 rounded-DEFAULT bg-surface-container text-on-surface font-label-sm text-[0.625rem]">V</span>
+<span class="px-1.5 py-0.5 rounded-DEFAULT bg-surface-container text-on-surface font-label-sm text-[0.625rem]">GF</span>
+</div>
+</div>
+</article>
+<!-- Botanical 4: 100-Year Spiced Chai -->
+<article class="bg-surface-container-low hover:bg-surface-container transition-all duration-300 p-space-md rounded-xl flex flex-col justify-between space-y-space-md shadow-sm group">
+<div class="flex flex-col space-y-2">
+<div class="flex items-start justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-outline">Heirloom Decoction</span>
+<span class="font-label-md text-label-md text-primary font-semibold">$6.75</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">100-Year Spiced Chai</h3>
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Direct Assam Black • Whole Spice Simmer</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant pt-1">
+                Brewed over four hours with whole cracked cinnamon bark, green pods, star anise, and fresh mountain ginger with organic demerara sugar.
+              </p>
+</div>
+<div class="pt-space-xs border-t border-outline-variant/15 flex flex-col space-y-2">
+<div class="flex items-center gap-1.5 text-secondary font-label-sm text-label-sm">
+<span class="inline-block w-1.5 h-1.5 rounded-full bg-primary"></span>
+<span>Deep comforting spice, black pepper, malt</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="px-1.5 py-0.5 rounded-DEFAULT bg-surface-container text-on-surface font-label-sm text-[0.625rem]">GF</span>
+</div>
+</div>
+</article>
+<!-- Botanical 5: Wild Herbal Tisane -->
+<article class="bg-surface-container-low hover:bg-surface-container transition-all duration-300 p-space-md rounded-xl flex flex-col justify-between space-y-space-md shadow-sm group">
+<div class="flex flex-col space-y-2">
+<div class="flex items-start justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-outline">Caffeine-Free Herbal</span>
+<span class="font-label-md text-label-md text-primary font-semibold">$5.50</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Wild Mountain Herbal Tisane</h3>
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Foraged Croatian Botanicals • Whole Flowers</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant pt-1">
+                Hand-picked wild yellow chamomile, aromatic linden blossoms, lemon verbena, and provencal lavender petals. Calm and grounding.
+              </p>
+</div>
+<div class="pt-space-xs border-t border-outline-variant/15 flex flex-col space-y-2">
+<div class="flex items-center gap-1.5 text-secondary font-label-sm text-label-sm">
+<span class="inline-block w-1.5 h-1.5 rounded-full bg-primary"></span>
+<span>Delicate wildflower honey, calming meadow flora</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="px-1.5 py-0.5 rounded-DEFAULT bg-surface-container text-on-surface font-label-sm text-[0.625rem]">V</span>
+<span class="px-1.5 py-0.5 rounded-DEFAULT bg-surface-container text-on-surface font-label-sm text-[0.625rem]">GF</span>
+<span class="px-1.5 py-0.5 rounded-DEFAULT bg-surface-container text-on-surface font-label-sm text-[0.625rem]">0% Caf</span>
+</div>
+</div>
+</article>
+<!-- Roasting Atelier Feature Card in the Third Slot -->
+<div class="bg-gradient-to-br from-surface-container to-surface-container-high p-space-md rounded-xl flex flex-col justify-between space-y-space-sm border border-outline-variant/20 shadow-md">
+<div class="flex flex-col space-y-2">
+<div class="flex items-center gap-2 text-primary font-label-sm text-label-sm uppercase tracking-wider">
+<span class="material-symbols-outlined text-lg">local_florist</span>
+<span>Apothecary Custom Blends</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Loose-Leaf Apothecary</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                All single-estate teas and tisanes are available in vacuum-sealed 100g amber glass apothecary jars for home ritual preparation.
+              </p>
+</div>
+<div class="flex items-center justify-between pt-space-xs">
+<span class="font-label-sm text-label-sm text-outline">100g Jar • From $18</span>
+<a class="text-primary hover:text-primary-fixed font-label-sm text-label-sm uppercase tracking-widest flex items-center gap-1" href="#">
+                Inquire Barista <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 4: BAKERY & VIENNOISERIE -->
+<section class="menu-category-section w-full px-margin md:px-margin-tablet lg:px-margin-desktop py-space-lg" data-category="kitchen">
+<div class="max-w-7xl mx-auto flex flex-col space-y-space-md">
+<!-- Section Header -->
+<div class="flex flex-col sm:flex-row sm:items-end justify-between gap-space-xs pb-space-xs border-b border-outline-variant/20">
+<div class="flex items-baseline gap-space-sm">
+<span class="font-label-sm text-label-sm text-primary tracking-widest uppercase">04 / ARTISANAL KITCHEN</span>
+<h2 class="font-headline-md text-headline-md text-on-surface tracking-normal">Bakery &amp; Viennoiserie</h2>
+</div>
+<span class="font-body-sm text-body-sm text-outline">72-hour slow fermented sourdoughs &amp; Isigny Sainte-Mère cultured butter</span>
+</div>
+<!-- 6-Item Masonry / Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-md">
+<!-- Bakery 1 -->
+<article class="bg-surface-container-low hover:bg-surface-container transition-all duration-300 p-space-md rounded-xl flex flex-col justify-between space-y-space-sm shadow-sm group">
+<div class="flex flex-col space-y-2">
+<div class="flex items-start justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary">Swedish Kardemummabulle</span>
+<span class="font-label-md text-label-md text-primary font-semibold">$5.50</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Cardamom Morning Bun</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Laminated brioche pastry twisted by hand, infused with freshly cracked green cardamom seeds and topped with pearl sugar.
+              </p>
+</div>
+<div class="pt-space-xs border-t border-outline-variant/15 flex items-center justify-between text-secondary font-label-sm text-label-sm">
+<span>Warm spice, caramelized buttery crust</span>
+<span class="px-1.5 py-0.5 rounded-DEFAULT bg-surface-container text-on-surface font-label-sm text-[0.625rem]">V</span>
+</div>
+</article>
+<!-- Bakery 2 -->
+<article class="bg-surface-container-low hover:bg-surface-container transition-all duration-300 p-space-md rounded-xl flex flex-col justify-between space-y-space-sm shadow-sm group">
+<div class="flex flex-col space-y-2">
+<div class="flex items-start justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Valrhona Dark Batons</span>
+<span class="font-label-md text-label-md text-primary font-semibold">$6.00</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Pain au Chocolat</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                24 delicate golden folds of laminated dough filled with double French chocolate batons and finished with fleur de sel.
+              </p>
+</div>
+<div class="pt-space-xs border-t border-outline-variant/15 flex items-center justify-between text-secondary font-label-sm text-label-sm">
+<span>Flaky honeycomb layers, bittersweet cocoa</span>
+<span class="text-outline">Fresh at 06:00 &amp; 13:00</span>
+</div>
+</article>
+<!-- Bakery 3 -->
+<article class="bg-surface-container-low hover:bg-surface-container transition-all duration-300 p-space-md rounded-xl flex flex-col justify-between space-y-space-sm shadow-sm group">
+<div class="flex flex-col space-y-2">
+<div class="flex items-start justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Gluten-Conscious</span>
+<span class="font-label-md text-label-md text-primary font-semibold">$4.75</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Toasted Almond Financier</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Stone-ground almond flour roasted hazelnut butter (beurre noisette), wildflower honey glaze, and sea salt flakes.
+              </p>
+</div>
+<div class="pt-space-xs border-t border-outline-variant/15 flex items-center justify-between text-secondary font-label-sm text-label-sm">
+<span>Nutty caramel, moist tender crumb</span>
+<span class="px-1.5 py-0.5 rounded-DEFAULT bg-surface-container text-on-surface font-label-sm text-[0.625rem]">GF</span>
+</div>
+</article>
+<!-- Bakery 4: Tartine -->
+<article class="bg-surface-container-low hover:bg-surface-container transition-all duration-300 p-space-md rounded-xl flex flex-col justify-between space-y-space-sm shadow-sm group">
+<div class="flex flex-col space-y-2">
+<div class="flex items-start justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary">Artisanal Toast</span>
+<span class="font-label-md text-label-md text-primary font-semibold">$13.50</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Whipped Ricotta &amp; Fig Tartine</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Charred country sourdough slab, fresh sheep's milk ricotta, sliced Black Mission figs, garden thyme, and raw local comb honey.
+              </p>
+</div>
+<div class="pt-space-xs border-t border-outline-variant/15 flex items-center justify-between text-secondary font-label-sm text-label-sm">
+<span>Tangy sourdough, luscious cheese, floral sweet</span>
+<span class="px-1.5 py-0.5 rounded-DEFAULT bg-surface-container text-on-surface font-label-sm text-[0.625rem]">All Day</span>
+</div>
+</article>
+<!-- Bakery 5: Savory Tartine -->
+<article class="bg-surface-container-low hover:bg-surface-container transition-all duration-300 p-space-md rounded-xl flex flex-col justify-between space-y-space-sm shadow-sm group">
+<div class="flex flex-col space-y-2">
+<div class="flex items-start justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-tertiary">Savory Brunch</span>
+<span class="font-label-md text-label-md text-primary font-semibold">$14.00</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Wild Mushroom &amp; Poached Egg</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Pan-roasted golden chanterelles, black garlic spread, slow-poached pasture-raised farm egg, and crushed pink peppercorns.
+              </p>
+</div>
+<div class="pt-space-xs border-t border-outline-variant/15 flex items-center justify-between text-secondary font-label-sm text-label-sm">
+<span>Savory umami, earthy forest, velvety yolk</span>
+<span class="px-1.5 py-0.5 rounded-DEFAULT bg-surface-container text-on-surface font-label-sm text-[0.625rem]">Warm Kitchen</span>
+</div>
+</article>
+<!-- Bakery 6: Kouign-Amann -->
+<article class="bg-surface-container-low hover:bg-surface-container transition-all duration-300 p-space-md rounded-xl flex flex-col justify-between space-y-space-sm shadow-sm group">
+<div class="flex flex-col space-y-2">
+<div class="flex items-start justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Breton Specialty</span>
+<span class="font-label-md text-label-md text-primary font-semibold">$5.75</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Smoked Salt Kouign-Amann</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Slow-folded Breton pastry baked in an intense sugar cocoon that crystallizes into a glass-like caramelized salted crust.
+              </p>
+</div>
+<div class="pt-space-xs border-t border-outline-variant/15 flex items-center justify-between text-secondary font-label-sm text-label-sm">
+<span>Golden crunch, rich sweet-savory glaze</span>
+<span class="text-outline">Warm from oven</span>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- ROASTER PAIRING SPOTLIGHT & RESERVATION BOX -->
+<section class="w-full px-margin md:px-margin-tablet lg:px-margin-desktop py-space-xl">
+<div class="max-w-7xl mx-auto">
+<div class="bg-gradient-to-r from-surface-container via-surface-container-high to-surface-container p-space-md md:p-space-lg lg:p-space-xl rounded-2xl border border-outline-variant/20 shadow-xl relative overflow-hidden">
+<!-- Background Glow Effect -->
+<div class="absolute right-0 top-0 w-80 h-80 bg-primary/10 rounded-full blur-3xl pointer-events-none"></div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center relative z-10">
+<!-- Left Info Block -->
+<div class="lg:col-span-7 flex flex-col space-y-space-sm">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-xl">hotel_class</span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary">Curated Sensory Experience</span>
+</div>
+<h2 class="font-headline-md text-headline-md md:text-headline-lg text-on-surface leading-tight">
+                Curated Single-Origin Tasting Flights
+              </h2>
+<p class="font-body-md text-body-md text-on-surface-variant font-light max-w-xl">
+                Experience three contrasting elevations, processing terroirs (Natural, Washed, and Double Anaerobic), presented in heated hand-thrown ceramic tulip vessels with an interactive sensory guide.
+              </p>
+<!-- Tasting Flight Specs -->
+<div class="grid grid-cols-3 gap-space-xs pt-space-xs max-w-lg">
+<div class="bg-surface-container-lowest/80 p-space-xs rounded-lg flex flex-col">
+<span class="font-label-sm text-[0.625rem] text-outline uppercase tracking-wider">Flight</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">3 Varietals</span>
+</div>
+<div class="bg-surface-container-lowest/80 p-space-xs rounded-lg flex flex-col">
+<span class="font-label-sm text-[0.625rem] text-outline uppercase tracking-wider">Duration</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">30 Minutes</span>
+</div>
+<div class="bg-surface-container-lowest/80 p-space-xs rounded-lg flex flex-col">
+<span class="font-label-sm text-[0.625rem] text-outline uppercase tracking-wider">Price</span>
+<span class="font-label-md text-label-md text-primary font-semibold">$14.00</span>
+</div>
+</div>
+</div>
+<!-- Right Action Block & Micro Booking -->
+<div class="lg:col-span-5 flex flex-col justify-center space-y-space-md bg-surface-container-lowest/90 backdrop-blur-md p-space-md md:p-space-lg rounded-xl border border-outline-variant/30 shadow-md">
+<div class="flex flex-col space-y-1">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary">Intimate Cupping Salon</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Roast Master's Table</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                  Private 60-minute private tasting sessions for up to four guests, hosted daily at our central counter.
+                </p>
+</div>
+<!-- Reservation Quick Triggers -->
+<div class="flex flex-col space-y-space-xs">
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm py-1 border-b border-outline-variant/20">
+<span>Available Seats Today</span>
+<span class="text-primary font-medium">3 Slots at 14:00 • 16:30</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm py-1 border-b border-outline-variant/20">
+<span>Includes</span>
+<span class="text-on-surface font-light">3 Flights + Fresh Pastry Pairing</span>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row gap-space-xs pt-space-xs">
+<a class="inline-flex items-center justify-center px-space-md py-3 rounded-lg bg-primary text-on-primary font-label-md text-label-md uppercase tracking-widest hover:bg-primary-fixed-dim transition-colors shadow-sm text-center" data-path="reservations" href="#">
+                  Book Table Session
+                </a>
+<a class="inline-flex items-center justify-center px-space-md py-3 rounded-lg bg-surface-container-high text-on-surface hover:text-primary font-label-md text-label-md uppercase tracking-widest transition-colors text-center" data-path="menu" href="#">
+                  Barista Pairing Guide
+                </a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SOURCING ETHOS FOOTNOTE STRIP -->
+<section class="w-full px-margin md:px-margin-tablet lg:px-margin-desktop pb-space-xl">
+<div class="max-w-7xl mx-auto border-t border-outline-variant/20 pt-space-md grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="flex flex-col space-y-1">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-lg">public</span>
+<span class="font-label-md text-label-md uppercase tracking-wider text-on-surface">100% Direct Trade</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Every green bean lot is acquired directly from family-run estates in Nariño, Huila, Sidama, and Chiriquí with a 300% premium over fair-trade base prices.
+          </p>
+</div>
+<div class="flex flex-col space-y-1">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-lg">science</span>
+<span class="font-label-md text-label-md uppercase tracking-wider text-on-surface">Scientific Extraction</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Custom reverse-osmosis filtration remineralized with tailored magnesium and calcium ions to preserve delicate floral volatile terpenes during extraction.
+          </p>
+</div>
+<div class="flex flex-col space-y-1">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-lg">bakery_dining</span>
+<span class="font-label-md text-label-md uppercase tracking-wider text-on-surface">No Synthetic Additives</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Zero artificial syrups, artificial preservatives, or commercial baker's yeast. Everything is made in-house using pure botanicals and live sourdough cultures.
+          </p>
+</div>
+</div>
+</section>
+</div>
+</div>
+<script>
+  function filterCategory(category) {
+    const sections = document.querySelectorAll('.menu-category-section');
+    const buttons = document.querySelectorAll('.category-pill');
+
+    // Update active tab buttons
+    buttons.forEach(btn => {
+      if (btn.getAttribute('data-target') === category) {
+        btn.classList.add('active-category', 'bg-surface-container-high', 'text-primary');
+        btn.classList.remove('text-on-surface-variant');
+      } else {
+        btn.classList.remove('active-category', 'bg-surface-container-high', 'text-primary');
+        btn.classList.add('text-on-surface-variant');
+      }
+    });
+
+    // Filter section visibility
+    sections.forEach(sec => {
+      if (category === 'all' || sec.getAttribute('data-category') === category) {
+        sec.style.display = 'block';
+      } else {
+        sec.style.display = 'none';
+      }
+    });
+  }
+</script></main><footer class="w-full bg-surface-container-lowest text-on-surface-variant py-space-xl"><div class="w-full px-margin md:px-margin-tablet lg:px-margin-desktop grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-desktop"><div class="lg:col-span-4 flex flex-col space-y-space-md"><div class="flex items-baseline gap-space-xs"><span class="font-headline-sm text-headline-sm uppercase text-on-surface tracking-wider">NOIR CAFÉ</span><span class="font-label-sm text-label-sm uppercase text-primary">Reserve</span></div><p class="font-body-md text-body-md text-on-surface-variant max-w-sm">Slow luxury, artisanal extraction, and sensory intimacy. Micro-lot terroirs roasted in small batches to preserve singular volcanic and high-elevation aromatics.</p><div class="flex items-center gap-space-sm pt-space-xs"><a class="w-8 h-8 rounded-full bg-surface-container-high hover:bg-surface-container-highest flex items-center justify-center text-on-surface transition-colors" href="#"><span class="material-symbols-outlined text-sm">local_cafe</span></a><a class="w-8 h-8 rounded-full bg-surface-container-high hover:bg-surface-container-highest flex items-center justify-center text-on-surface transition-colors" href="#"><span class="material-symbols-outlined text-sm">share</span></a><a class="w-8 h-8 rounded-full bg-surface-container-high hover:bg-surface-container-highest flex items-center justify-center text-on-surface transition-colors" href="#"><span class="material-symbols-outlined text-sm">public</span></a></div></div><div class="lg:col-span-2 flex flex-col space-y-space-sm"><h4 class="font-label-md text-label-md uppercase tracking-widest text-primary">Chapters</h4><ul class="flex flex-col space-y-2"><li class="nav-item"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="home" href="#">The Atelier</a></li><li class="nav-item"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="menu" href="#">Sensory Offerings</a></li><li class="nav-item"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="our-story" href="#">Origins &amp; Terroir</a></li><li class="nav-item"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="locations" href="#">Architectural Houses</a></li><li class="nav-item"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="reservations" href="#">Tasting Appointments</a></li></ul></div><div class="lg:col-span-3 flex flex-col space-y-space-sm"><h4 class="font-label-md text-label-md uppercase tracking-widest text-primary">Service Hours</h4><div class="flex flex-col space-y-space-xs font-body-sm text-body-sm"><div class="flex justify-between py-1"><span class="text-on-surface-variant">Monday – Friday</span><span class="text-on-surface font-medium">07:00 – 18:00</span></div><div class="flex justify-between py-1"><span class="text-on-surface-variant">Saturday – Sunday</span><span class="text-on-surface font-medium">08:00 – 19:00</span></div><div class="flex justify-between py-1"><span class="text-on-surface-variant">Private Tasting Salon</span><span class="text-primary font-medium">By Reservation</span></div><p class="text-outline font-label-sm text-label-sm pt-space-xs">Precision espresso, seasonal pour-over &amp; ceremonial tea service.</p></div></div><div class="lg:col-span-3 flex flex-col space-y-space-sm"><h4 class="font-label-md text-label-md uppercase tracking-widest text-primary">The Gazette</h4><p class="font-body-sm text-body-sm text-on-surface-variant">Receive seasonal micro-lot release notes, cupping schedules, and harvest reports.</p><form class="flex flex-col space-y-space-xs pt-space-xs" onsubmit="event.preventDefault();"><div class="relative flex items-center"><input class="w-full bg-surface-container-low text-on-surface placeholder:text-outline font-body-sm text-body-sm px-space-sm py-2.5 rounded-lg focus:outline-none focus:bg-surface-container transition-all" placeholder="Your email address" type="email"/><button class="absolute right-1 px-space-sm py-1.5 rounded-DEFAULT bg-primary text-on-primary font-label-sm text-label-sm uppercase tracking-wider hover:bg-primary-fixed-dim transition-colors" type="submit">Join</button></div><span class="font-label-sm text-label-sm text-outline">Discreet dispatches only. Unsubscribe at whim.</span></form></div></div><div class="w-full px-margin md:px-margin-tablet lg:px-margin-desktop mt-space-xl pt-space-md flex flex-col sm:flex-row items-center justify-between gap-space-sm font-label-sm text-label-sm text-outline"><p>© 2025 NOIR CAFÉ ROASTERS. ALL RIGHTS RESERVED.</p><div class="flex items-center gap-space-md"><a class="hover:text-on-surface transition-colors" href="#">PRIVACY CHARTER</a><a class="hover:text-on-surface transition-colors" href="#">TERMS OF SERVICE</a><a class="hover:text-on-surface transition-colors" href="#">ETHICAL SOURCING</a></div></div></footer></body></html>

@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&amp;family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"background":"#fcf9f3","surface-tint":"#5f5e5e","outline":"#747878","on-primary-container":"#858383","surface-container-high":"#ebe8e2","inverse-primary":"#c8c6c5","surface-container-low":"#f6f3ed","on-primary-fixed":"#1c1b1b","tertiary-fixed-dim":"#cbc6bc","secondary-container":"#e4dfd8","secondary-fixed-dim":"#cbc6bf","on-secondary-fixed":"#1d1b17","error":"#ba1a1a","on-tertiary":"#ffffff","primary":"#000000","on-secondary":"#ffffff","primary-container":"#1c1b1b","surface-dim":"#dcdad4","on-surface-variant":"#444748","primary-fixed-dim":"#c8c6c5","on-tertiary-fixed-variant":"#4a463f","surface-variant":"#e5e2dc","surface-container":"#f0eee8","on-tertiary-container":"#88837b","inverse-surface":"#31312d","on-error":"#ffffff","outline-variant":"#c4c7c7","on-tertiary-fixed":"#1e1b15","error-container":"#ffdad6","on-background":"#1c1c18","tertiary-fixed":"#e8e2d8","on-secondary-fixed-variant":"#494641","surface-container-highest":"#e5e2dc","surface":"#fcf9f3","surface-bright":"#fcf9f3","on-secondary-container":"#65625d","tertiary-container":"#1e1b15","tertiary":"#000000","secondary":"#615e59","secondary-fixed":"#e7e2db","on-surface":"#1c1c18","inverse-on-surface":"#f3f0ea","surface-container-lowest":"#ffffff","primary-fixed":"#e5e2e1","on-primary-fixed-variant":"#474646","on-error-container":"#93000a","on-primary":"#ffffff"},borderRadius:{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},spacing:{"margin-desktop":"4rem","gutter":"1.5rem","gutter-desktop":"2.5rem","space-md":"1rem","space-lg":"1.75rem","margin":"1.25rem","space-xs":"0.25rem","margin-tablet":"2.5rem","space-xl":"3rem","space-sm":"0.5rem"},fontFamily:{"headline-lg":["Bodoni Moda"],"label-caps-sm":["Hanken Grotesk"],"headline-lg-mobile":["Bodoni Moda"],"body-sm":["Hanken Grotesk"],"headline-sm":["Bodoni Moda"],"title-editorial":["Bodoni Moda"],"display-hero":["Bodoni Moda"],"headline-md":["Bodoni Moda"],"body-lg":["Hanken Grotesk"],"label-caps-md":["Hanken Grotesk"],"body-md":["Hanken Grotesk"],"display-hero-mobile":["Bodoni Moda"],"price-numeral":["Hanken Grotesk"]},fontSize:{"headline-lg":["48px",{"lineHeight":"52px","letterSpacing":"-0.02em","fontWeight":"400"}],"label-caps-sm":["10px",{"lineHeight":"14px","letterSpacing":"0.15em","fontWeight":"600"}],"headline-lg-mobile":["32px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"400"}],"body-sm":["12px",{"lineHeight":"18px","letterSpacing":"0.02em","fontWeight":"400"}],"headline-sm":["22px",{"lineHeight":"28px","letterSpacing":"0em","fontWeight":"500"}],"title-editorial":["18px",{"lineHeight":"24px","letterSpacing":"0.02em","fontWeight":"600"}],"display-hero":["72px",{"lineHeight":"76px","letterSpacing":"-0.03em","fontWeight":"400"}],"headline-md":["28px",{"lineHeight":"34px","letterSpacing":"-0.01em","fontWeight":"500"}],"body-lg":["16px",{"lineHeight":"26px","letterSpacing":"0.01em","fontWeight":"400"}],"label-caps-md":["12px",{"lineHeight":"16px","letterSpacing":"0.12em","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"22px","letterSpacing":"0.015em","fontWeight":"400"}],"display-hero-mobile":["40px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"400"}],"price-numeral":["14px",{"lineHeight":"18px","letterSpacing":"0.05em","fontWeight":"500"}]}}}}</script></head><body class="bg-surface text-on-surface antialiased selection:bg-primary selection:text-on-primary"><div class="fixed top-0 left-0 w-full z-50 bg-surface/95 backdrop-blur-md border-b border-surface-container-highest"><div class="bg-primary text-on-primary px-margin md:px-margin-desktop py-space-xs"><div class="max-w-[1680px] mx-auto flex items-center justify-between font-label-caps-sm text-label-caps-sm uppercase tracking-widest"><div class="hidden md:flex items-center gap-space-sm text-secondary-fixed-dim hover:text-on-primary cursor-pointer transition-colors"><span>USD $</span><span class="opacity-40">|</span><span>GLOBAL</span></div><div class="flex-1 text-center truncate px-space-sm text-on-primary font-medium">COMPLIMENTARY WORLDWIDE EXPRESS SHIPPING ON ORDERS OVER $300 — EXPLORE THE AUTUMN/WINTER COLLECTION</div><div class="hidden md:flex items-center gap-space-sm text-secondary-fixed-dim"><button class="hover:text-on-primary transition-colors flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">close</span></button></div></div></div><header class="w-full"><div class="h-20 max-w-[1680px] mx-auto px-margin md:px-margin-desktop flex items-center justify-between"><div class="flex items-center gap-space-md"><img alt="VELORA Wordmark Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrB0-RD8eHcl-d9ywLDvcOrrf5VDQa3JSZJYsFmL4RhWfR1Q6aNOFvcfgmZYcnTmktAo6CEjPJaJ1ocVCgpNcCP36DO7BpGT0_DPWtO2hk_G1aNeq3dLfb2tvU30UgvWbUAO31o3UAePAs6wP4nf5Dxhc4N9227W9SVukeGCr5flozeAkK8L4EAk2XsWjnb0zKU4zuEkE8EGVR6FPJ2Q-ytWObOSH5x6NDrUxWjFvQ"/><nav class="hidden lg:flex items-center gap-space-lg ml-space-md" data-active-classes="text-primary border-b border-primary pb-0.5"><a class="font-label-caps-md text-label-caps-md uppercase text-on-surface-variant hover:text-on-surface transition-colors" data-path="new-arrivals" href="#">New Arrivals</a><a class="font-label-caps-md text-label-caps-md uppercase text-on-surface-variant hover:text-on-surface transition-colors" data-path="women" href="#">Women</a><a class="font-label-caps-md text-label-caps-md uppercase text-on-surface-variant hover:text-on-surface transition-colors" data-path="men" href="#">Men</a><a class="font-label-caps-md text-label-caps-md uppercase text-on-surface-variant hover:text-on-surface transition-colors" data-path="collections" href="#">Collections</a><a class="font-label-caps-md text-label-caps-md uppercase text-on-surface-variant hover:text-on-surface transition-colors" data-path="editorial" href="#">Editorial</a></nav></div><div class="flex items-center gap-space-md md:gap-space-lg"><button class="flex items-center gap-space-xs text-on-surface-variant hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[20px]">search</span><span class="hidden xl:inline font-label-caps-sm text-label-caps-sm uppercase">Search</span></button><a class="flex items-center gap-space-xs text-on-surface-variant hover:text-on-surface transition-colors" data-path="client-account" href="#"><span class="material-symbols-outlined text-[20px]">account_circle</span><span class="hidden xl:inline font-label-caps-sm text-label-caps-sm uppercase">Account</span></a><a class="flex items-center gap-space-xs text-on-surface-variant hover:text-on-surface transition-colors" data-path="shopping-bag" href="#"><span class="material-symbols-outlined text-[20px]">shopping_bag</span><span class="font-label-caps-sm text-label-caps-sm uppercase">Bag (0)</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header></div><main class="w-full pt-[108px] bg-surface min-h-screen"><div class="flex flex-col w-full text-on-surface">
+<!-- 1. BREADCRUMBS & CONTEXT -->
+<section class="w-full max-w-[1680px] mx-auto px-margin md:px-margin-desktop pt-space-lg pb-space-sm">
+<nav aria-label="Breadcrumb" class="flex items-center gap-space-xs font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-secondary">
+<a class="hover:text-primary transition-colors" href="#">Home</a>
+<span class="opacity-40">/</span>
+<a class="hover:text-primary transition-colors" href="#">Collections</a>
+<span class="opacity-40">/</span>
+<span class="text-primary font-semibold">Women's Collection</span>
+</nav>
+</section>
+<!-- 2. EDITORIAL COLLECTION HERO BANNER -->
+<section class="w-full max-w-[1680px] mx-auto px-margin md:px-margin-desktop pt-space-md pb-space-xl">
+<div class="bg-surface-container-low p-space-lg md:p-space-xl relative overflow-hidden">
+<div class="max-w-4xl relative z-10">
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-secondary block mb-space-sm">
+          COLLECTION MONOGRAPH · AUTUMN / WINTER 2025
+        </span>
+<h1 class="font-display-hero text-headline-lg md:text-display-hero text-primary tracking-tight mb-space-md">
+          The Women's Collection
+        </h1>
+<p class="font-body-lg text-body-lg text-secondary max-w-2xl font-light mb-space-lg">
+          An exploration of architectural tailoring, fluid drape, and timeless silhouette. Crafted from traceable Italian virgin wool, mulberry silk, and Grade-A cashmere designed for effortless permanence.
+        </p>
+<!-- Category Sub-navigation Pills -->
+<div class="flex flex-wrap items-center gap-space-xs md:gap-space-sm pt-space-sm border-t border-surface-container-highest">
+<a class="bg-primary text-on-primary px-space-md py-space-xs font-label-caps-sm text-label-caps-sm uppercase tracking-wider transition-colors" href="#">
+            View All (42)
+          </a>
+<a class="bg-surface hover:bg-surface-container text-on-surface-variant hover:text-on-surface px-space-md py-space-xs font-label-caps-sm text-label-caps-sm uppercase tracking-wider transition-colors" href="#">
+            Tailoring &amp; Blazers (12)
+          </a>
+<a class="bg-surface hover:bg-surface-container text-on-surface-variant hover:text-on-surface px-space-md py-space-xs font-label-caps-sm text-label-caps-sm uppercase tracking-wider transition-colors" href="#">
+            Dresses &amp; Silk (8)
+          </a>
+<a class="bg-surface hover:bg-surface-container text-on-surface-variant hover:text-on-surface px-space-md py-space-xs font-label-caps-sm text-label-caps-sm uppercase tracking-wider transition-colors" href="#">
+            Coats &amp; Trench (6)
+          </a>
+<a class="bg-surface hover:bg-surface-container text-on-surface-variant hover:text-on-surface px-space-md py-space-xs font-label-caps-sm text-label-caps-sm uppercase tracking-wider transition-colors" href="#">
+            Cashmere &amp; Knitwear (9)
+          </a>
+<a class="bg-surface hover:bg-surface-container text-on-surface-variant hover:text-on-surface px-space-md py-space-xs font-label-caps-sm text-label-caps-sm uppercase tracking-wider transition-colors" href="#">
+            Leather Goods (7)
+          </a>
+</div>
+</div>
+<!-- Faint Travertine Graphic Accent -->
+<div class="absolute -right-12 -bottom-12 opacity-5 select-none pointer-events-none hidden lg:block">
+<span class="font-display-hero text-[180px] leading-none text-primary font-bold">V</span>
+</div>
+</div>
+</section>
+<!-- 3. FILTER & UTILITY TOOLBAR -->
+<section class="w-full max-w-[1680px] mx-auto px-margin md:px-margin-desktop pb-space-md">
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md py-space-sm border-y border-surface-container-highest">
+<!-- Left Filters -->
+<div class="flex flex-wrap items-center gap-space-xs md:gap-space-sm">
+<div class="relative inline-block">
+<button class="bg-surface-container px-space-md py-2 flex items-center gap-2 font-label-caps-sm text-label-caps-sm uppercase tracking-wider hover:bg-surface-container-high transition-colors">
+<span>Category</span>
+<span class="material-symbols-outlined text-[16px]">expand_more</span>
+</button>
+</div>
+<div class="relative inline-block">
+<button class="bg-surface-container px-space-md py-2 flex items-center gap-2 font-label-caps-sm text-label-caps-sm uppercase tracking-wider hover:bg-surface-container-high transition-colors">
+<span>Size (XS–XL)</span>
+<span class="material-symbols-outlined text-[16px]">expand_more</span>
+</button>
+</div>
+<div class="relative inline-block">
+<button class="bg-surface-container px-space-md py-2 flex items-center gap-2 font-label-caps-sm text-label-caps-sm uppercase tracking-wider hover:bg-surface-container-high transition-colors">
+<span>Palette</span>
+<span class="material-symbols-outlined text-[16px]">expand_more</span>
+</button>
+</div>
+<div class="relative inline-block">
+<button class="bg-surface-container px-space-md py-2 flex items-center gap-2 font-label-caps-sm text-label-caps-sm uppercase tracking-wider hover:bg-surface-container-high transition-colors">
+<span>Price Range</span>
+<span class="material-symbols-outlined text-[16px]">expand_more</span>
+</button>
+</div>
+<div class="relative inline-block">
+<button class="bg-surface-container px-space-md py-2 flex items-center gap-2 font-label-caps-sm text-label-caps-sm uppercase tracking-wider hover:bg-surface-container-high transition-colors">
+<span>Provenance</span>
+<span class="material-symbols-outlined text-[16px]">expand_more</span>
+</button>
+</div>
+</div>
+<!-- Right Counts & Sort -->
+<div class="flex items-center justify-between lg:justify-end gap-space-lg">
+<div class="font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-secondary">
+<span class="text-primary font-bold">42</span> Pieces <span class="opacity-30">|</span> Showing 1–12
+        </div>
+<!-- Layout & Sort Dropdown -->
+<div class="flex items-center gap-space-md">
+<div class="hidden sm:flex items-center gap-1 bg-surface-container p-0.5">
+<button class="p-1.5 bg-primary text-on-primary transition-colors" id="view-grid-4" title="4-Column Grid">
+<span class="material-symbols-outlined text-[18px] block">grid_view</span>
+</button>
+<button class="p-1.5 text-on-surface-variant hover:text-primary transition-colors" id="view-grid-2" title="Editorial 2-Column">
+<span class="material-symbols-outlined text-[18px] block">view_agenda</span>
+</button>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-wider text-secondary hidden md:inline">Sort:</span>
+<select class="bg-surface-container font-label-caps-sm text-label-caps-sm uppercase tracking-wider py-2 px-space-sm text-on-surface focus:outline-none cursor-pointer">
+<option selected="">Featured</option>
+<option>Price: Low to High</option>
+<option>Price: High to Low</option>
+<option>New Arrivals</option>
+<option>Permanent Archive</option>
+</select>
+</div>
+</div>
+</div>
+</div>
+<!-- 4. ACTIVE FILTERS BAR -->
+<div class="flex flex-wrap items-center gap-space-sm pt-space-sm">
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-secondary">Active:</span>
+<span class="inline-flex items-center gap-1 px-space-sm py-1 bg-surface-container text-on-surface font-label-caps-sm text-label-caps-sm uppercase tracking-wider">
+        Women's Ready-to-Wear
+        <button class="hover:text-primary transition-colors flex items-center"><span class="material-symbols-outlined text-[14px]">close</span></button>
+</span>
+<span class="inline-flex items-center gap-1 px-space-sm py-1 bg-surface-container text-on-surface font-label-caps-sm text-label-caps-sm uppercase tracking-wider">
+        Sand &amp; Warm Neutrals
+        <button class="hover:text-primary transition-colors flex items-center"><span class="material-symbols-outlined text-[14px]">close</span></button>
+</span>
+<button class="font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-secondary hover:text-primary underline underline-offset-4 ml-space-xs transition-colors">
+        Clear All
+      </button>
+</div>
+</section>
+<!-- 5. 12-PIECE LUXURY EDITORIAL PRODUCT WATERFALL -->
+<section class="w-full max-w-[1680px] mx-auto px-margin md:px-margin-desktop py-space-md">
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-gutter gap-y-space-xl" id="product-waterfall-grid">
+<!-- PRODUCT 1: The Oversized Blazer -->
+<article class="group flex flex-col cursor-pointer">
+<div class="relative w-full aspect-[3/4] bg-surface-container-high overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="A modern stylish woman posing gracefully in an impeccably tailored oversized beige double-breasted wool blazer and matching pleated wide-leg trousers, shot in an ultra high-fashion luxury studio with warm travertine lighting, clean Scandinavian minimalist aesthetic, editorial Vogue Paris look." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1rP-R4VpVq6MxRzdpXpVzqJsGr5O8HQrGY7xUMxDzt1L1VZSGKh-OHSxvUA6jghwNLZluF14W-6ffgZN3q7as1PK5e-7bUqjD5XknF6HCvMuX0Rg6YZ4qOH-aDGyMNFAvAxGJ6iPtT3lBKtQmTLZhetZeVIQx-Lu9gLjVu2E81yKNBZORfXOxgqGsArLgfpLEdRc-qb5ucEwQuqHDHEjA_bo5Ra9zzOTwUCEt7A"/>
+<div class="absolute top-3 left-3 bg-surface/90 backdrop-blur-sm px-2 py-1 font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-primary">
+            Look 01 / Biella Virgin Wool
+          </div>
+<button class="absolute top-3 right-3 w-8 h-8 rounded-full bg-surface/80 hover:bg-surface flex items-center justify-center text-primary opacity-0 group-hover:opacity-100 transition-opacity" title="Save to Wishlist">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<div class="absolute inset-x-0 bottom-0 p-space-sm bg-gradient-to-t from-black/50 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex justify-center">
+<button class="w-full py-2.5 bg-surface text-primary font-label-caps-sm text-label-caps-sm uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-colors text-center">
+              Quick Add — $189
+            </button>
+</div>
+</div>
+<div class="pt-space-sm flex flex-col">
+<div class="flex items-center justify-between">
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-secondary">High Tailoring</span>
+<span class="font-price-numeral text-price-numeral text-primary font-medium">$189</span>
+</div>
+<h3 class="font-title-editorial text-title-editorial text-primary mt-1 group-hover:underline underline-offset-4 decoration-1">
+            The Oversized Blazer
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Sand Dune / Relaxed Architectural Fit</p>
+<div class="flex items-center gap-1.5 mt-2">
+<span class="w-3.5 h-3.5 rounded-full bg-[#D8C7B0] ring-1 ring-primary/40" title="Sand Dune"></span>
+<span class="w-3.5 h-3.5 rounded-full bg-[#1A1A18] hover:scale-110 transition-transform" title="Noir"></span>
+<span class="w-3.5 h-3.5 rounded-full bg-[#EAE7DF] hover:scale-110 transition-transform" title="Alabaster"></span>
+</div>
+</div>
+</article>
+<!-- PRODUCT 2: Belted Wool Trench Coat -->
+<article class="group flex flex-col cursor-pointer">
+<div class="relative w-full aspect-[3/4] bg-surface-container-high overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="Sophisticated woman wearing a luxurious cream ivory double-breasted belted wool trench coat with classic epaulettes and horn buttons, standing in a bright minimalist gallery space with blond wood flooring, high-end timeless luxury editorial fashion aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSfR2M-Y5rjjwMP_UiKue-MUAoLDbUTECgjXQmLCAeZiVuZLg95XSkCrdkmJIcMa6t4G8EroKX8ISXAOpnrToDu5MF7ItutkaRzF84YmqfO-MpA-d6MZn_gMQZ6_CjI8AFoPbLNeW_sWQJ954YKAABhmLtRAQMgpc2OhJjw3BIgBd7QJwXycv5eYM7z21_YAyBKE78KsP-7y-ZVPDRWmMG2oD6pNUw_cw2nAb_tQ"/>
+<div class="absolute top-3 left-3 bg-surface/90 backdrop-blur-sm px-2 py-1 font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-primary">
+            Permanent Atelier Archive
+          </div>
+<button class="absolute top-3 right-3 w-8 h-8 rounded-full bg-surface/80 hover:bg-surface flex items-center justify-center text-primary opacity-0 group-hover:opacity-100 transition-opacity" title="Save to Wishlist">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<div class="absolute inset-x-0 bottom-0 p-space-sm bg-gradient-to-t from-black/50 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex justify-center">
+<button class="w-full py-2.5 bg-surface text-primary font-label-caps-sm text-label-caps-sm uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-colors text-center">
+              Quick Add — $620
+            </button>
+</div>
+</div>
+<div class="pt-space-sm flex flex-col">
+<div class="flex items-center justify-between">
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-secondary">Outerwear</span>
+<span class="font-price-numeral text-price-numeral text-primary font-medium">$620</span>
+</div>
+<h3 class="font-title-editorial text-title-editorial text-primary mt-1 group-hover:underline underline-offset-4 decoration-1">
+            Belted Wool Trench Coat
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Alabaster / 100% Traceable Virgin Wool</p>
+<div class="flex items-center gap-1.5 mt-2">
+<span class="w-3.5 h-3.5 rounded-full bg-[#EAE7DF] ring-1 ring-primary/40" title="Alabaster"></span>
+<span class="w-3.5 h-3.5 rounded-full bg-[#B29377] hover:scale-110 transition-transform" title="Camel"></span>
+</div>
+</div>
+</article>
+<!-- PRODUCT 3: Draped Silk Slip Dress -->
+<article class="group flex flex-col cursor-pointer">
+<div class="relative w-full aspect-[3/4] bg-surface-container-high overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="Chic elegant woman wearing a fluid black mulberry silk slip dress with delicate spaghetti straps and subtle waist gathering, posing against a warm plaster architectural wall, moody sophisticated high fashion lighting, luxury cocktail evening editorial." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCisUF1EuMfNuLxW-2CO1KhOUFtBC4cTcR2rph821Qv8Ei8tewvGN1Vr0bD8zoGcLu-cEmdg_7vvVwPwtD_DxK1FLHyuN6AAHXsdoJk0lnhke1Q2lZethGOMH5G9x7dCTmYgi0C8YZ1-93f1awhhJFcAeR2kW9p6xHjnWpeKY1RybdzF3ayouBzhMRIouh7dceGX2uZ9HD82xOg5JR8qs9cr61MX2tlYDiMVEwlgA"/>
+<div class="absolute top-3 left-3 bg-surface/90 backdrop-blur-sm px-2 py-1 font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-primary">
+            22mm Mulberry Charmeuse
+          </div>
+<button class="absolute top-3 right-3 w-8 h-8 rounded-full bg-surface/80 hover:bg-surface flex items-center justify-center text-primary opacity-0 group-hover:opacity-100 transition-opacity" title="Save to Wishlist">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<div class="absolute inset-x-0 bottom-0 p-space-sm bg-gradient-to-t from-black/50 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex justify-center">
+<button class="w-full py-2.5 bg-surface text-primary font-label-caps-sm text-label-caps-sm uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-colors text-center">
+              Quick Add — $390
+            </button>
+</div>
+</div>
+<div class="pt-space-sm flex flex-col">
+<div class="flex items-center justify-between">
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-secondary">Silk Archive</span>
+<span class="font-price-numeral text-price-numeral text-primary font-medium">$390</span>
+</div>
+<h3 class="font-title-editorial text-title-editorial text-primary mt-1 group-hover:underline underline-offset-4 decoration-1">
+            Draped Silk Slip Dress
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Noir / Bias Cut Silhouette</p>
+<div class="flex items-center gap-1.5 mt-2">
+<span class="w-3.5 h-3.5 rounded-full bg-[#181816] ring-1 ring-primary/40" title="Noir"></span>
+<span class="w-3.5 h-3.5 rounded-full bg-[#F3EDE2] hover:scale-110 transition-transform" title="Ivory"></span>
+</div>
+</div>
+</article>
+<!-- PRODUCT 4: Travertine Calfskin Tote -->
+<article class="group flex flex-col cursor-pointer">
+<div class="relative w-full aspect-[3/4] bg-surface-container-high overflow-hidden">
+<img alt="Travertine Calfskin Tote" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" src="https://lh3.googleusercontent.com/aida/ALJJyrComieJO37z_HNsI_Sv5-zEsDiZzmv1Dth08Qmrl57oCt2WrJ450KzCOi3XynGAHBwA2PyyjkpegCapXzOlO0nXEZfIZy5epbn7etyUzn-bxg4QC5XTDcOgqvsavkdmNQPlXAktbJJ3-ehbukWROTUvqBdvnGJPrZtgCpGy_0z_Cg5q-9TZ7-TyJUvDPEo43lzPUXVNMJZhGgTKVIxd5Kp9HST54pQPA-oK1G3mmts"/>
+<div class="absolute top-3 left-3 bg-surface/90 backdrop-blur-sm px-2 py-1 font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-primary">
+            Sculpted Tuscan Leather
+          </div>
+<button class="absolute top-3 right-3 w-8 h-8 rounded-full bg-surface/80 hover:bg-surface flex items-center justify-center text-primary opacity-0 group-hover:opacity-100 transition-opacity" title="Save to Wishlist">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<div class="absolute inset-x-0 bottom-0 p-space-sm bg-gradient-to-t from-black/50 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex justify-center">
+<button class="w-full py-2.5 bg-surface text-primary font-label-caps-sm text-label-caps-sm uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-colors text-center">
+              Quick Add — $560
+            </button>
+</div>
+</div>
+<div class="pt-space-sm flex flex-col">
+<div class="flex items-center justify-between">
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-secondary">Leather Goods</span>
+<span class="font-price-numeral text-price-numeral text-primary font-medium">$560</span>
+</div>
+<h3 class="font-title-editorial text-title-editorial text-primary mt-1 group-hover:underline underline-offset-4 decoration-1">
+            Travertine Calfskin Tote
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Noir / Hand-Finished Edge Beveling</p>
+<div class="flex items-center gap-1.5 mt-2">
+<span class="w-3.5 h-3.5 rounded-full bg-[#181816] ring-1 ring-primary/40" title="Noir"></span>
+<span class="w-3.5 h-3.5 rounded-full bg-[#A88768] hover:scale-110 transition-transform" title="Raw Tan"></span>
+</div>
+</div>
+</article>
+<!-- PRODUCT 5: Tailored Architectural Trouser -->
+<article class="group flex flex-col cursor-pointer">
+<div class="relative w-full aspect-[3/4] bg-surface-container-high overflow-hidden">
+<img alt="Tailored Architectural Trouser" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" src="https://lh3.googleusercontent.com/aida/ALJJyrDq-heIrL9_nbv-csafREdTV3W8f7fnWpyhPBj_KA3KuRs-Rjf4U5BQwsX_1MAA8ui9_8OYBy-oUQ_aqMDuYCeKt_I7jLxIwhhZ9W8H9alt2e6pd_73FnA0KaJ52ktUy1KNJRsbb7WPfpem1BSMHkz5JwTqlm3tfk2F2wRgO1de-yU965D7ffJ97CKoVgFxj4EJWrAVl6ycaoU9IVEkAoDJuRJi-e2ohXmtY85SX_Y"/>
+<div class="absolute top-3 left-3 bg-surface/90 backdrop-blur-sm px-2 py-1 font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-primary">
+            Pleated Double-Faced Wool
+          </div>
+<button class="absolute top-3 right-3 w-8 h-8 rounded-full bg-surface/80 hover:bg-surface flex items-center justify-center text-primary opacity-0 group-hover:opacity-100 transition-opacity" title="Save to Wishlist">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<div class="absolute inset-x-0 bottom-0 p-space-sm bg-gradient-to-t from-black/50 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex justify-center">
+<button class="w-full py-2.5 bg-surface text-primary font-label-caps-sm text-label-caps-sm uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-colors text-center">
+              Quick Add — $320
+            </button>
+</div>
+</div>
+<div class="pt-space-sm flex flex-col">
+<div class="flex items-center justify-between">
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-secondary">High Tailoring</span>
+<span class="font-price-numeral text-price-numeral text-primary font-medium">$320</span>
+</div>
+<h3 class="font-title-editorial text-title-editorial text-primary mt-1 group-hover:underline underline-offset-4 decoration-1">
+            Tailored Architectural Trouser
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Sand Dune / High-Rise Pressed Crease</p>
+<div class="flex items-center gap-1.5 mt-2">
+<span class="w-3.5 h-3.5 rounded-full bg-[#C9BAA3] ring-1 ring-primary/40" title="Sand Dune"></span>
+<span class="w-3.5 h-3.5 rounded-full bg-[#525256] hover:scale-110 transition-transform" title="Heather Slate"></span>
+</div>
+</div>
+</article>
+<!-- PRODUCT 6: Structured Cashmere Mock-Neck -->
+<article class="group flex flex-col cursor-pointer">
+<div class="relative w-full aspect-[3/4] bg-surface-container-high overflow-hidden">
+<img alt="Structured Cashmere Mock-Neck" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" src="https://lh3.googleusercontent.com/aida/ALJJyrAtdW9gLUHHaPF1UfCxdyXEewGdLQpclj6cof_IFW2zEATAGp83V3ERrhPvW5Djx3R80U32A8wuigyHHqy_PK9b9-ssyuzZshJyj5G5EAZDcQlbRaiCUhNNkw4dQFIS1aVZs2KKp4KLzwjStd1a3j-FJWakQGyqf1HlkSZ2Wh3lu11LG8RYClZFydb4QbsGn7lW-NTP1rsFtFahtyYmOinDeIvQIzeSFNvbSW9TWZs"/>
+<div class="absolute top-3 left-3 bg-surface/90 backdrop-blur-sm px-2 py-1 font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-primary">
+            Grade-A Mongolian Cashmere
+          </div>
+<button class="absolute top-3 right-3 w-8 h-8 rounded-full bg-surface/80 hover:bg-surface flex items-center justify-center text-primary opacity-0 group-hover:opacity-100 transition-opacity" title="Save to Wishlist">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<div class="absolute inset-x-0 bottom-0 p-space-sm bg-gradient-to-t from-black/50 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex justify-center">
+<button class="w-full py-2.5 bg-surface text-primary font-label-caps-sm text-label-caps-sm uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-colors text-center">
+              Quick Add — $340
+            </button>
+</div>
+</div>
+<div class="pt-space-sm flex flex-col">
+<div class="flex items-center justify-between">
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-secondary">Knitwear</span>
+<span class="font-price-numeral text-price-numeral text-primary font-medium">$340</span>
+</div>
+<h3 class="font-title-editorial text-title-editorial text-primary mt-1 group-hover:underline underline-offset-4 decoration-1">
+            Structured Cashmere Mock-Neck
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Charcoal Melange / 7-Gauge Rib</p>
+<div class="flex items-center gap-1.5 mt-2">
+<span class="w-3.5 h-3.5 rounded-full bg-[#414141] ring-1 ring-primary/40" title="Charcoal"></span>
+<span class="w-3.5 h-3.5 rounded-full bg-[#DFD9CE] hover:scale-110 transition-transform" title="Oatmeal"></span>
+</div>
+</div>
+</article>
+<!-- PRODUCT 7: Double-Breasted Wool Blazer -->
+<article class="group flex flex-col cursor-pointer">
+<div class="relative w-full aspect-[3/4] bg-surface-container-high overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="Chic European model standing poised in a camel double-breasted wool blazer with sharp shoulders and tortoise buttons, paired with matching tailored pants in a clean sun-drenched architectural setting, luxury warm-toned fashion catalog." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvnu6Y6nLOlnkQovnimryO-BSMXzxjDlFVFgGlQQ62kkFzCpmxSHROtHBqCtYlmHg9icMTHl_mhDoWcaOoFbc070Blz3A1unGFADNiLg7cxBBPhdFarNaf11L1wfrLGf0aP0AIxVunwqRwW4cHt7_iLQWtULKGt8PrJaUVqoLGnyEpv7rR53ihWaHEwpSz1txAdBoVO2Py9YNzzdjBJxhUqqTr1QQuwi2hh2rorA"/>
+<div class="absolute top-3 left-3 bg-surface/90 backdrop-blur-sm px-2 py-1 font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-primary">
+            Relaxed Horn Button Finish
+          </div>
+<button class="absolute top-3 right-3 w-8 h-8 rounded-full bg-surface/80 hover:bg-surface flex items-center justify-center text-primary opacity-0 group-hover:opacity-100 transition-opacity" title="Save to Wishlist">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<div class="absolute inset-x-0 bottom-0 p-space-sm bg-gradient-to-t from-black/50 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex justify-center">
+<button class="w-full py-2.5 bg-surface text-primary font-label-caps-sm text-label-caps-sm uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-colors text-center">
+              Quick Add — $480
+            </button>
+</div>
+</div>
+<div class="pt-space-sm flex flex-col">
+<div class="flex items-center justify-between">
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-secondary">High Tailoring</span>
+<span class="font-price-numeral text-price-numeral text-primary font-medium">$480</span>
+</div>
+<h3 class="font-title-editorial text-title-editorial text-primary mt-1 group-hover:underline underline-offset-4 decoration-1">
+            Double-Breasted Wool Blazer
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Camel Dune / Peak Lapel Design</p>
+<div class="flex items-center gap-1.5 mt-2">
+<span class="w-3.5 h-3.5 rounded-full bg-[#BFA68A] ring-1 ring-primary/40" title="Camel Dune"></span>
+<span class="w-3.5 h-3.5 rounded-full bg-[#181816] hover:scale-110 transition-transform" title="Noir"></span>
+</div>
+</div>
+</article>
+<!-- PRODUCT 8: Bias-Cut Silk Evening Gown -->
+<article class="group flex flex-col cursor-pointer">
+<div class="relative w-full aspect-[3/4] bg-surface-container-high overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="Full-length portrait of a graceful model in a flowing black silk evening slip gown with fluid drape and delicate cowl neckline, styled with minimal gold jewelry in a warm ambient museum space, elegant Vogue eveningwear portrait." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCJoSmx43lALzWGBNnZ21wWz5ZH7m_tSHSni93XbCvl57lguMp4Pt2lCtx87KJeZ2waNW8-todI6HuF7UDeHOtJmeXujdV3rseQQ04zZ0yVxKXJkWstKog70wSkKD8Glk6eO53MRUmVizbOTPx1_2ZBWX_gpWblMoWpA5g_1BQQfnH-6L64F6s6g5B41F9K4YVm6zNSpig8-nKDoT44qL97Z5iVcFcocj5xEmSEA"/>
+<div class="absolute top-3 left-3 bg-surface/90 backdrop-blur-sm px-2 py-1 font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-primary">
+            Cocktail &amp; Gala Edition
+          </div>
+<button class="absolute top-3 right-3 w-8 h-8 rounded-full bg-surface/80 hover:bg-surface flex items-center justify-center text-primary opacity-0 group-hover:opacity-100 transition-opacity" title="Save to Wishlist">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<div class="absolute inset-x-0 bottom-0 p-space-sm bg-gradient-to-t from-black/50 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex justify-center">
+<button class="w-full py-2.5 bg-surface text-primary font-label-caps-sm text-label-caps-sm uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-colors text-center">
+              Quick Add — $440
+            </button>
+</div>
+</div>
+<div class="pt-space-sm flex flex-col">
+<div class="flex items-center justify-between">
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-secondary">Silk Archive</span>
+<span class="font-price-numeral text-price-numeral text-primary font-medium">$440</span>
+</div>
+<h3 class="font-title-editorial text-title-editorial text-primary mt-1 group-hover:underline underline-offset-4 decoration-1">
+            Bias-Cut Silk Evening Gown
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Raven Silk / Floor-Length Drape</p>
+<div class="flex items-center gap-1.5 mt-2">
+<span class="w-3.5 h-3.5 rounded-full bg-[#161614] ring-1 ring-primary/40" title="Raven Silk"></span>
+<span class="w-3.5 h-3.5 rounded-full bg-[#F0E6D2] hover:scale-110 transition-transform" title="Champagne"></span>
+</div>
+</div>
+</article>
+<!-- PRODUCT 9: Minimalist Silk Lapel Overcoat -->
+<article class="group flex flex-col cursor-pointer">
+<div class="relative w-full aspect-[3/4] bg-surface-container-high overflow-hidden">
+<img alt="Minimalist Silk Lapel Overcoat" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" src="https://lh3.googleusercontent.com/aida/ALJJyrDq-heIrL9_nbv-csafREdTV3W8f7fnWpyhPBj_KA3KuRs-Rjf4U5BQwsX_1MAA8ui9_8OYBy-oUQ_aqMDuYCeKt_I7jLxIwhhZ9W8H9alt2e6pd_73FnA0KaJ52ktUy1KNJRsbb7WPfpem1BSMHkz5JwTqlm3tfk2F2wRgO1de-yU965D7ffJ97CKoVgFxj4EJWrAVl6ycaoU9IVEkAoDJuRJi-e2ohXmtY85SX_Y"/>
+<div class="absolute top-3 left-3 bg-surface/90 backdrop-blur-sm px-2 py-1 font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-primary">
+            Runway Edition
+          </div>
+<button class="absolute top-3 right-3 w-8 h-8 rounded-full bg-surface/80 hover:bg-surface flex items-center justify-center text-primary opacity-0 group-hover:opacity-100 transition-opacity" title="Save to Wishlist">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<div class="absolute inset-x-0 bottom-0 p-space-sm bg-gradient-to-t from-black/50 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex justify-center">
+<button class="w-full py-2.5 bg-surface text-primary font-label-caps-sm text-label-caps-sm uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-colors text-center">
+              Quick Add — $690
+            </button>
+</div>
+</div>
+<div class="pt-space-sm flex flex-col">
+<div class="flex items-center justify-between">
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-secondary">Outerwear</span>
+<span class="font-price-numeral text-price-numeral text-primary font-medium">$690</span>
+</div>
+<h3 class="font-title-editorial text-title-editorial text-primary mt-1 group-hover:underline underline-offset-4 decoration-1">
+            Minimalist Silk Lapel Overcoat
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Sand / Silk Contrast Facings</p>
+<div class="flex items-center gap-1.5 mt-2">
+<span class="w-3.5 h-3.5 rounded-full bg-[#C7B59F] ring-1 ring-primary/40" title="Sand"></span>
+<span class="w-3.5 h-3.5 rounded-full bg-[#3B3A39] hover:scale-110 transition-transform" title="Charcoal"></span>
+</div>
+</div>
+</article>
+<!-- PRODUCT 10: Belted Wool Trench — Noir Edition -->
+<article class="group flex flex-col cursor-pointer">
+<div class="relative w-full aspect-[3/4] bg-surface-container-high overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="Sophisticated woman wearing a tailored double-breasted long trench coat with waist sash tied neatly, posing against an ivory backdrop with warm soft lighting, minimalist French luxury aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZM3VYpYg0VU3RneugkK21279D9u0dITmZts7iG9b_ed3cR_LWLFyGTHa14jWaVBOF9X3FqLWZhJaxvG1IzbDO-09_aHVI8wxpG5Mu-u_PGT9x1ORCYTIYojF0to2SNN-TlKOlKIXtnKnDWs8wo7xxwVkJno7lL24l_BxFvlPn3wEt9fyqHnj5NR5fML7kfAV5a2XbtuJ4A6sKktOz2cjTGneqXpsCtJdUZrU6Zg"/>
+<div class="absolute top-3 left-3 bg-surface/90 backdrop-blur-sm px-2 py-1 font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-primary">
+            Hand-Stitched Storm Flap
+          </div>
+<button class="absolute top-3 right-3 w-8 h-8 rounded-full bg-surface/80 hover:bg-surface flex items-center justify-center text-primary opacity-0 group-hover:opacity-100 transition-opacity" title="Save to Wishlist">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<div class="absolute inset-x-0 bottom-0 p-space-sm bg-gradient-to-t from-black/50 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex justify-center">
+<button class="w-full py-2.5 bg-surface text-primary font-label-caps-sm text-label-caps-sm uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-colors text-center">
+              Quick Add — $620
+            </button>
+</div>
+</div>
+<div class="pt-space-sm flex flex-col">
+<div class="flex items-center justify-between">
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-secondary">Outerwear</span>
+<span class="font-price-numeral text-price-numeral text-primary font-medium">$620</span>
+</div>
+<h3 class="font-title-editorial text-title-editorial text-primary mt-1 group-hover:underline underline-offset-4 decoration-1">
+            Belted Wool Trench — Noir Edition
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Noir / Waterproof Bonded Virgin Wool</p>
+<div class="flex items-center gap-1.5 mt-2">
+<span class="w-3.5 h-3.5 rounded-full bg-[#181816] ring-1 ring-primary/40" title="Noir"></span>
+<span class="w-3.5 h-3.5 rounded-full bg-[#EAE7DF] hover:scale-110 transition-transform" title="Alabaster"></span>
+</div>
+</div>
+</article>
+<!-- PRODUCT 11: Fluid Silk Cami & Trouser Set -->
+<article class="group flex flex-col cursor-pointer">
+<div class="relative w-full aspect-[3/4] bg-surface-container-high overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="Close-up editorial portrait of a woman wearing a black mulberry silk slip camisole with relaxed flowing trousers, elegant natural makeup and minimalist gold jewelry, warm gallery lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuALbXgVs01LKRFUpVb0LBTC-inDWYyQaNo17IVAo-UxY9CIfMv-WCFuUKli0h5Fd2JYMAwmYPak4DFPiPJBkzIb-gUxx7UltXszqy9Fw8HtMNV5PraaZpGoO3MxLpoBaIuDhE2Lq0FVJZVx9NQrwPqD_hpqCqkknDDNeRzynzd_JdJBenASXEAyr--AwyHYUCW5RopoekE0EIiFnHhUvQdQwLAUhihQlESxvoblyQ"/>
+<div class="absolute top-3 left-3 bg-surface/90 backdrop-blur-sm px-2 py-1 font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-primary">
+            Resort Capsule
+          </div>
+<button class="absolute top-3 right-3 w-8 h-8 rounded-full bg-surface/80 hover:bg-surface flex items-center justify-center text-primary opacity-0 group-hover:opacity-100 transition-opacity" title="Save to Wishlist">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<div class="absolute inset-x-0 bottom-0 p-space-sm bg-gradient-to-t from-black/50 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex justify-center">
+<button class="w-full py-2.5 bg-surface text-primary font-label-caps-sm text-label-caps-sm uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-colors text-center">
+              Quick Add — $460
+            </button>
+</div>
+</div>
+<div class="pt-space-sm flex flex-col">
+<div class="flex items-center justify-between">
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-secondary">Silk Archive</span>
+<span class="font-price-numeral text-price-numeral text-primary font-medium">$460</span>
+</div>
+<h3 class="font-title-editorial text-title-editorial text-primary mt-1 group-hover:underline underline-offset-4 decoration-1">
+            Fluid Silk Cami &amp; Trouser Set
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Noir / Pure Silk Twill</p>
+<div class="flex items-center gap-1.5 mt-2">
+<span class="w-3.5 h-3.5 rounded-full bg-[#181816] ring-1 ring-primary/40" title="Noir"></span>
+<span class="w-3.5 h-3.5 rounded-full bg-[#D2BFA9] hover:scale-110 transition-transform" title="Warm Sand"></span>
+</div>
+</div>
+</article>
+<!-- PRODUCT 12: Sculpted Italian Calfskin Shoulder Bag -->
+<article class="group flex flex-col cursor-pointer">
+<div class="relative w-full aspect-[3/4] bg-surface-container-high overflow-hidden">
+<img alt="Sculpted Italian Calfskin Shoulder Bag" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" src="https://lh3.googleusercontent.com/aida/ALJJyrComieJO37z_HNsI_Sv5-zEsDiZzmv1Dth08Qmrl57oCt2WrJ450KzCOi3XynGAHBwA2PyyjkpegCapXzOlO0nXEZfIZy5epbn7etyUzn-bxg4QC5XTDcOgqvsavkdmNQPlXAktbJJ3-ehbukWROTUvqBdvnGJPrZtgCpGy_0z_Cg5q-9TZ7-TyJUvDPEo43lzPUXVNMJZhGgTKVIxd5Kp9HST54pQPA-oK1G3mmts"/>
+<div class="absolute top-3 left-3 bg-surface/90 backdrop-blur-sm px-2 py-1 font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-primary">
+            Solid Brass Hardware
+          </div>
+<button class="absolute top-3 right-3 w-8 h-8 rounded-full bg-surface/80 hover:bg-surface flex items-center justify-center text-primary opacity-0 group-hover:opacity-100 transition-opacity" title="Save to Wishlist">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<div class="absolute inset-x-0 bottom-0 p-space-sm bg-gradient-to-t from-black/50 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex justify-center">
+<button class="w-full py-2.5 bg-surface text-primary font-label-caps-sm text-label-caps-sm uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-colors text-center">
+              Quick Add — $490
+            </button>
+</div>
+</div>
+<div class="pt-space-sm flex flex-col">
+<div class="flex items-center justify-between">
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-secondary">Leather Goods</span>
+<span class="font-price-numeral text-price-numeral text-primary font-medium">$490</span>
+</div>
+<h3 class="font-title-editorial text-title-editorial text-primary mt-1 group-hover:underline underline-offset-4 decoration-1">
+            Sculpted Italian Calfskin Shoulder Bag
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Espresso / Magnetic Envelope Flap</p>
+<div class="flex items-center gap-1.5 mt-2">
+<span class="w-3.5 h-3.5 rounded-full bg-[#181816] ring-1 ring-primary/40" title="Noir"></span>
+<span class="w-3.5 h-3.5 rounded-full bg-[#3D2F27] hover:scale-110 transition-transform" title="Espresso"></span>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- 6. PAGINATION & LOAD MORE PROGRESSION -->
+<section class="w-full max-w-[1680px] mx-auto px-margin md:px-margin-desktop py-space-xl flex flex-col items-center">
+<div class="w-full max-w-md flex flex-col items-center gap-space-sm text-center">
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-secondary">
+        Showing 12 of 42 Pieces
+      </span>
+<!-- Progress Bar -->
+<div class="w-full h-0.5 bg-surface-container-highest overflow-hidden">
+<div class="h-full bg-primary w-[28.5%]"></div>
+</div>
+<button class="mt-space-md w-full sm:w-auto px-space-xl py-3.5 bg-transparent border border-primary text-primary font-label-caps-sm text-label-caps-sm uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-colors">
+        Load More Pieces (30 Remaining)
+      </button>
+</div>
+</section>
+<!-- 7. ATELIER LOOKBOOK INTERLUDE -->
+<section class="w-full max-w-[1680px] mx-auto px-margin md:px-margin-desktop pb-space-xl">
+<div class="grid grid-cols-1 lg:grid-cols-12 bg-surface-container-low overflow-hidden">
+<!-- Visual Half -->
+<div class="lg:col-span-6 relative min-h-[380px] lg:min-h-[440px]">
+<img alt="Atelier Tailoring Service" class="absolute inset-0 w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrDq-heIrL9_nbv-csafREdTV3W8f7fnWpyhPBj_KA3KuRs-Rjf4U5BQwsX_1MAA8ui9_8OYBy-oUQ_aqMDuYCeKt_I7jLxIwhhZ9W8H9alt2e6pd_73FnA0KaJ52ktUy1KNJRsbb7WPfpem1BSMHkz5JwTqlm3tfk2F2wRgO1de-yU965D7ffJ97CKoVgFxj4EJWrAVl6ycaoU9IVEkAoDJuRJi-e2ohXmtY85SX_Y"/>
+</div>
+<!-- Copy Half -->
+<div class="lg:col-span-6 p-space-lg md:p-space-xl flex flex-col justify-center">
+<span class="font-label-caps-sm text-label-caps-sm uppercase tracking-widest text-secondary block mb-space-xs">
+          VELORA Service Privé
+        </span>
+<h2 class="font-headline-md text-headline-md text-primary tracking-tight mb-space-sm">
+          Atelier Bespoke Tailoring &amp; Fit Service
+        </h2>
+<p class="font-body-md text-body-md text-secondary leading-relaxed mb-space-lg max-w-lg">
+          Every silhouette in our Women's Collection is eligible for complimentary bespoke adjustments at our Parisian atelier or partner tailors worldwide on all orders above $300. We ensure every shoulder line, sleeve pitch, and trouser hem falls precisely to your measure.
+        </p>
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-space-sm">
+<a class="inline-flex items-center justify-center px-space-lg py-3 bg-primary text-on-primary font-label-caps-sm text-label-caps-sm uppercase tracking-widest hover:bg-on-surface-variant transition-colors" href="#">
+            Book Atelier Appointment
+          </a>
+<a class="inline-flex items-center justify-center px-space-lg py-3 bg-transparent border border-primary text-primary font-label-caps-sm text-label-caps-sm uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-colors" href="#">
+            Explore Materiality Guide
+          </a>
+</div>
+</div>
+</div>
+</section>
+</div>
+<script>
+  // Simple micro-interaction for Grid View toggle
+  const grid4Btn = document.getElementById('view-grid-4');
+  const grid2Btn = document.getElementById('view-grid-2');
+  const gridContainer = document.getElementById('product-waterfall-grid');
+
+  if (grid4Btn && grid2Btn && gridContainer) {
+    grid2Btn.addEventListener('click', () => {
+      gridContainer.classList.remove('lg:grid-cols-4');
+      gridContainer.classList.add('lg:grid-cols-2');
+      grid2Btn.classList.add('bg-primary', 'text-on-primary');
+      grid2Btn.classList.remove('text-on-surface-variant');
+      grid4Btn.classList.remove('bg-primary', 'text-on-primary');
+      grid4Btn.classList.add('text-on-surface-variant');
+    });
+
+    grid4Btn.addEventListener('click', () => {
+      gridContainer.classList.remove('lg:grid-cols-2');
+      gridContainer.classList.add('lg:grid-cols-4');
+      grid4Btn.classList.add('bg-primary', 'text-on-primary');
+      grid4Btn.classList.remove('text-on-surface-variant');
+      grid2Btn.classList.remove('bg-primary', 'text-on-primary');
+      grid2Btn.classList.add('text-on-surface-variant');
+    });
+  }
+</script></main><footer class="w-full bg-surface-container-low border-t border-surface-container-highest"><div class="max-w-[1680px] mx-auto px-margin md:px-margin-desktop pt-space-xl pb-space-lg"><div class="pb-space-xl border-b border-surface-container-highest grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-baseline"><div class="lg:col-span-5"><span class="font-label-caps-sm text-label-caps-sm uppercase text-secondary block mb-space-xs">The Maison Gazette</span><h3 class="font-headline-md text-headline-md text-on-surface">Receive private runway invitations and seasonal monographs.</h3></div><div class="lg:col-span-7 flex flex-col sm:flex-row items-stretch gap-space-sm"><div class="flex-1 border-b border-on-surface flex items-center"><input class="w-full bg-transparent py-space-sm font-label-caps-sm text-label-caps-sm uppercase text-on-surface placeholder:text-secondary focus:outline-none" placeholder="ENTER YOUR EMAIL ADDRESS" type="email"/></div><button class="bg-primary text-on-primary px-space-lg py-space-sm font-label-caps-sm text-label-caps-sm uppercase tracking-widest hover:bg-on-surface-variant hover:text-on-primary transition-colors">Subscribe</button></div></div><div class="py-space-xl grid grid-cols-2 md:grid-cols-4 gap-gutter-desktop"><div class="flex flex-col gap-space-sm"><span class="font-label-caps-md text-label-caps-md uppercase text-primary mb-space-xs">Shop</span><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Autumn/Winter 2025</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">High Tailoring</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Fine Leathergoods</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Silk &amp; Cashmere</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Permanent Archive</a></div><div class="flex flex-col gap-space-sm"><span class="font-label-caps-md text-label-caps-md uppercase text-primary mb-space-xs">Client Services</span><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Private Concierge</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Bespoke Appointments</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Complimentary Shipping</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Returns &amp; Guarantees</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Garment Care</a></div><div class="flex flex-col gap-space-sm"><span class="font-label-caps-md text-label-caps-md uppercase text-primary mb-space-xs">Atelier &amp; Heritage</span><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Parisian Atelier</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Sustainable Traceability</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Artistic Partnerships</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Careers at Velora</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Press Archives</a></div><div class="flex flex-col gap-space-sm"><span class="font-label-caps-md text-label-caps-md uppercase text-primary mb-space-xs">Connect</span><div class="flex items-center gap-space-md mb-space-sm text-on-surface-variant"><a class="hover:text-on-surface transition-colors" href="#"><span class="material-symbols-outlined text-[18px]">photo_camera</span></a><a class="hover:text-on-surface transition-colors" href="#"><span class="material-symbols-outlined text-[18px]">push_pin</span></a><a class="hover:text-on-surface transition-colors" href="#"><span class="material-symbols-outlined text-[18px]">music_note</span></a><a class="hover:text-on-surface transition-colors" href="#"><span class="material-symbols-outlined text-[18px]">smart_display</span></a></div><span class="font-body-sm text-body-sm text-secondary">Avenue Montaigne, 75008 Paris</span><span class="font-body-sm text-body-sm text-secondary">concierge@velora-atelier.com</span></div></div><div class="pt-space-lg border-t border-surface-container-highest flex flex-col md:flex-row items-center justify-between gap-space-md font-label-caps-sm text-label-caps-sm text-secondary"><div class="flex flex-wrap items-center gap-space-md uppercase"><button class="hover:text-on-surface transition-colors">Currency: USD ($)</button><span class="opacity-30">/</span><button class="hover:text-on-surface transition-colors">Language: English</button></div><div class="text-center uppercase tracking-widest">© 2025 VELORA ATELIER PARIS. ALL RIGHTS RESERVED.</div><div class="flex items-center gap-space-md uppercase"><a class="hover:text-on-surface transition-colors" href="#">Legal Notice</a><a class="hover:text-on-surface transition-colors" href="#">Privacy Policy</a><a class="hover:text-on-surface transition-colors" href="#">Terms of Sale</a></div></div></div></footer></body></html>

@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>NOIR CAFÉ — Specialty Coffee House</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "secondary-container": "#4f4b44", "on-secondary-fixed": "#1e1b15", "primary": "#f2bc89", "outline": "#9d8e82", "on-error": "#690005", "on-surface": "#f0dfd6", "inverse-primary": "#7f562b", "on-secondary-fixed-variant": "#4a463f", "on-tertiary": "#4b2700", "tertiary": "#f9b981", "tertiary-fixed-dim": "#f9b981", "inverse-surface": "#f0dfd6", "surface-container-highest": "#3d332d", "surface": "#1a120d", "primary-fixed": "#ffdcbe", "error": "#ffb4ab", "on-secondary-container": "#c1bbb2", "primary-container": "#c89666", "surface-container-high": "#312822", "background": "#1a120d", "error-container": "#93000a", "on-background": "#f0dfd6", "outline-variant": "#50453b", "surface-tint": "#f2bc89", "surface-variant": "#3d332d", "on-primary-fixed": "#2d1600", "surface-container": "#271e18", "on-tertiary-fixed": "#2e1600", "surface-bright": "#413731", "primary-fixed-dim": "#f2bc89", "on-error-container": "#ffdad6", "tertiary-fixed": "#ffdcc0", "on-tertiary-fixed-variant": "#683c0e", "tertiary-container": "#cf945e", "on-surface-variant": "#d4c3b7", "on-secondary": "#333029", "secondary": "#ccc6bc", "surface-container-lowest": "#140d08", "on-primary-fixed-variant": "#633e16", "surface-container-low": "#221a15", "inverse-on-surface": "#382e29", "on-tertiary-container": "#552d00", "on-primary": "#492902", "surface-dim": "#1a120d", "secondary-fixed": "#e8e2d8", "on-primary-container": "#512f07", "secondary-fixed-dim": "#ccc6bc" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "space-sm": "0.75rem", "space-md": "1.25rem", "margin-tablet": "2.5rem", "margin-desktop": "4.5rem", "space-lg": "2.25rem", "space-xl": "3.75rem", "gutter": "1.5rem", "margin": "1.25rem", "space-xs": "0.375rem", "gutter-desktop": "2.5rem" }, "fontFamily": { "headline-lg": [ "Playfair Display" ], "body-lg": [ "Plus Jakarta Sans" ], "label-sm": [ "Plus Jakarta Sans" ], "headline-md": [ "Playfair Display" ], "headline-sm": [ "Playfair Display" ], "display-mobile": [ "Playfair Display" ], "body-sm": [ "Plus Jakarta Sans" ], "body-md": [ "Plus Jakarta Sans" ], "label-md": [ "Plus Jakarta Sans" ], "headline-lg-mobile": [ "Playfair Display" ], "display": [ "Playfair Display" ] }, "fontSize": { "headline-lg": [ "3rem", { "lineHeight": "3.5rem", "letterSpacing": "-0.01em", "fontWeight": "400" } ], "body-lg": [ "1.125rem", { "lineHeight": "1.875rem", "letterSpacing": "0.01em", "fontWeight": "300" } ], "label-sm": [ "0.6875rem", { "lineHeight": "0.9rem", "letterSpacing": "0.16em", "fontWeight": "600" } ], "headline-md": [ "2rem", { "lineHeight": "2.5rem", "letterSpacing": "0em", "fontWeight": "500" } ], "headline-sm": [ "1.5rem", { "lineHeight": "2rem", "letterSpacing": "0em", "fontWeight": "600" } ], "display-mobile": [ "2.75rem", { "lineHeight": "3.25rem", "letterSpacing": "-0.01em", "fontWeight": "400" } ], "body-sm": [ "0.8125rem", { "lineHeight": "1.35rem", "letterSpacing": "0.015em", "fontWeight": "400" } ], "body-md": [ "0.9375rem", { "lineHeight": "1.6rem", "letterSpacing": "0.01em", "fontWeight": "400" } ], "label-md": [ "0.75rem", { "lineHeight": "1rem", "letterSpacing": "0.14em", "fontWeight": "600" } ], "headline-lg-mobile": [ "2rem", { "lineHeight": "2.5rem", "letterSpacing": "0em", "fontWeight": "400" } ], "display": [ "4.5rem", { "lineHeight": "5rem", "letterSpacing": "-0.02em", "fontWeight": "400" } ] } } } }</script></head><body class="bg-surface-container-lowest font-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 left-0 w-full z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.4)]"><div class="h-20 w-full px-margin md:px-margin-tablet lg:px-margin-desktop flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-md"><a class="flex items-center gap-space-sm group" data-path="home" href="#"><span class="font-headline-sm text-headline-sm tracking-wider uppercase text-on-surface group-hover:text-primary transition-colors duration-200">NOIR CAFÉ</span><span class="font-label-sm text-label-sm uppercase text-outline tracking-widest hidden sm:inline-block">Atelier</span></a></div><nav class="hidden md:flex items-center gap-space-xs" data-active-classes="bg-surface-container-high text-primary font-medium rounded-lg"><a aria-current="page" class="px-space-sm py-2 transition-colors uppercase tracking-wider bg-surface-container-high text-primary font-medium rounded-lg" data-path="home" href="#">Home</a><a class="px-space-sm py-2 text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors rounded-lg font-label-md text-label-md uppercase tracking-wider" data-path="menu" href="#">Menu</a><a class="px-space-sm py-2 text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors rounded-lg font-label-md text-label-md uppercase tracking-wider" data-path="our-story" href="#">Our Story</a><a class="px-space-sm py-2 text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors rounded-lg font-label-md text-label-md uppercase tracking-wider" data-path="locations" href="#">Locations</a></nav><div class="flex items-center gap-space-md"><a class="inline-flex items-center justify-center px-space-md py-2.5 rounded-lg bg-surface-container-low text-primary hover:bg-primary hover:text-on-primary font-label-md text-label-md uppercase tracking-widest transition-all duration-300 shadow-[0_0_0_1px_rgba(200,150,102,0.4)] hover:shadow-[0_0_0_1px_rgba(200,150,102,0.9)]" data-path="reservations" href="#">Reserve a Table</a><div class="flex items-center pl-2"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrBGU7YIfAluNygVJ7J3POgkopXc7XasXvxA-8g_SMI04CRTeT2L_4PYOLhhjAc7dY_lanJydRiVMH4R8VcQXjGlN2rhsnZjNb5HSiikUJSUGhBbuBiXcofSWpgVx-rED41DhYeoMbv3KJbE15vOfOPzTms6JUebcRjc1Kk9NnIdeAiRY64bKfIBddrq_FYosO1f_Lg4beNcbPcTKfn_9oWcKtfA6hFHeaRaE085b1Y7VQ"/></div></div></div></header><main class="w-full pt-20 bg-surface-container-lowest"><div class="flex flex-col w-full">
+<!-- ================= 1. HERO SECTION ================= -->
+<section class="relative w-full -mt-20 min-h-[92vh] flex items-center justify-center overflow-hidden bg-surface-container-lowest">
+<!-- Atmospheric Visual Background with Scrim -->
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Atmospheric moody specialty coffee shop with cinematic warm raking amber light, an artisan barista in dark apron crafting latte art in a matte ceramic cup, dark walnut counter, copper brew kettle steam, quiet luxury editorial magazine photography, deep shadows and bronze tones" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBItnZ3tR4qaFiXqunk_pf5h0x6wPdMW6Ic8MZ-bwQtsU6utXhb4W2tj8FJxxRdFNM-utSdagks7s8-pD4YUPuTmLewL5PfA5hCiRBeKj9vmt9RDUNKQZuS0eRNwR81TQ1lYo1P-2s1rD1nnpEswzev8piQZUI75r74sk51SXtKqobWapAuOXxR2-pF3bro-VlmLr3EX2x26fNqVj-nAochtqJ0LzRStYM3LoGzjMbK')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/80 to-surface-container-lowest/40"></div>
+<div class="absolute inset-0 bg-surface-container-low/30 backdrop-blur-[2px]"></div>
+<!-- Hero Content -->
+<div class="relative z-10 w-full px-margin md:px-margin-tablet lg:px-margin-desktop pt-32 pb-20 flex flex-col items-center text-center">
+<!-- Refined Est. Badge -->
+<div class="inline-flex items-center gap-space-xs px-space-sm py-1.5 rounded-full bg-surface-container/80 text-primary border-0 shadow-sm mb-space-md">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
+<span class="font-label-sm text-label-sm tracking-[0.2em] uppercase">Specialty Coffee Roasters • Est. 2021</span>
+</div>
+<!-- Main Headline -->
+<h1 class="font-display text-display max-w-4xl text-on-surface tracking-tight mb-space-sm leading-[1.05]">
+        A Little Pause. <br/><span class="italic font-normal text-primary">A Better Coffee.</span>
+</h1>
+<!-- Supporting Copy -->
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl mb-space-lg font-light tracking-wide">
+        Thoughtfully sourced beans. Carefully crafted moments. Roasted in micro-batches to honor volcanic altitudes and serene rituals.
+      </p>
+<!-- Action Buttons -->
+<div class="flex flex-col sm:flex-row items-center gap-space-md w-full sm:w-auto mb-space-xl">
+<a class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-3.5 rounded bg-primary-container text-on-primary-container font-label-md text-label-md uppercase tracking-widest hover:bg-primary transition-all duration-300 shadow-md" href="#signature-menu">
+          Explore Our Menu
+        </a>
+<a class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-3.5 rounded bg-surface-container-high/60 hover:bg-surface-container-highest text-on-surface font-label-md text-label-md uppercase tracking-widest transition-all duration-300 shadow-sm" href="#reservations">
+          Reserve a Table
+        </a>
+</div>
+<!-- Trust Badges Bar -->
+<div class="w-full max-w-4xl grid grid-cols-1 md:grid-cols-3 gap-gutter pt-space-lg">
+<div class="flex items-center justify-center gap-space-xs py-3 px-space-md bg-surface-container/60 rounded-lg shadow-sm">
+<span class="material-symbols-outlined text-primary text-lg">altitude</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface">Single-Origin Microlots</span>
+</div>
+<div class="flex items-center justify-center gap-space-xs py-3 px-space-md bg-surface-container/60 rounded-lg shadow-sm">
+<span class="material-symbols-outlined text-primary text-lg">handshake</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface">Fair Direct Trade</span>
+</div>
+<div class="flex items-center justify-center gap-space-xs py-3 px-space-md bg-surface-container/60 rounded-lg shadow-sm">
+<span class="material-symbols-outlined text-primary text-lg">science</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface">House Oat &amp; Milk Lab</span>
+</div>
+</div>
+</div>
+</section>
+<!-- ================= 2. FEATURED COFFEE COLLECTION ================= -->
+<section class="w-full py-space-xl bg-surface-container-lowest relative">
+<div class="w-full px-margin md:px-margin-tablet lg:px-margin-desktop">
+<!-- Section Title & Meta -->
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-space-lg gap-space-md">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-[0.2em] text-primary block mb-space-xs">The Roastery</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Signature Harvests &amp; Single-Origin Microlots</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+          Directly imported from smallholder farms above 1,750m elevation. Roasted twice weekly on our 1968 cast-iron Probat.
+        </p>
+</div>
+<!-- 3 Products Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-desktop">
+<!-- Card 1 -->
+<div class="group bg-surface-container-low rounded-lg p-space-md flex flex-col justify-between transition-all duration-300 hover:bg-surface-container shadow-md">
+<div>
+<div class="relative w-full aspect-[4/5] rounded overflow-hidden mb-space-md bg-surface-container-highest">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Minimalist dark luxury matte black craft coffee bag labeled Yirgacheffe Mist Noir Cafe, standing on dark walnut surface with fresh green coffee leaves and dried roasted beans scattered softly around" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDh6hXRKaqqJ2X6f6HfKCGVcP6hMdX8iHw2w8f_7L4yQZNAlNMskzr5UcroiTv7JfL3Nf7gY8A2lp3Ut0pqYiSX9_pVmC7k_Se3UKHy1UKLIv9aOLeMBer5L0h2T9auChtEsUJ3KNQd8XelLow2udfR756OIbJju146lK1um23f1krL_pPu-XoeIm3PSkOQnDcxnYYzHeTzosRfOX8PkgH3bifa-Lp97NwIXkJNLd9R"/>
+<div class="absolute top-3 left-3 bg-surface-container-lowest/90 px-2.5 py-1 rounded text-primary font-label-sm text-label-sm uppercase tracking-wider">
+                Ethiopia • Yirgacheffe
+              </div>
+<div class="absolute bottom-3 right-3 bg-primary-container text-on-primary-container px-2.5 py-1 rounded font-label-sm text-label-sm font-semibold">
+                $22.00 / 250g
+              </div>
+</div>
+<div class="flex items-center justify-between text-outline mb-1">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary">Washed Process • 2,100 MASL</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Light-Medium</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Yirgacheffe Mist</h3>
+<!-- Tasting Notes -->
+<div class="flex flex-wrap gap-1.5 my-space-sm">
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">Bergamot</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">Jasmine Blossom</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">White Peach</span>
+</div>
+<!-- Roast Spectrum Gauge -->
+<div class="mt-space-sm mb-space-md">
+<div class="flex items-center justify-between text-outline font-label-sm text-label-sm mb-1">
+<span>Roast Profile</span>
+<span class="text-primary">Step 2 / 5 (Cinnamon)</span>
+</div>
+<div class="grid grid-cols-5 gap-1.5 h-1.5 w-full">
+<div class="bg-primary rounded-full"></div>
+<div class="bg-primary rounded-full"></div>
+<div class="bg-surface-container-highest rounded-full"></div>
+<div class="bg-surface-container-highest rounded-full"></div>
+<div class="bg-surface-container-highest rounded-full"></div>
+</div>
+</div>
+</div>
+<div class="pt-space-sm flex items-center justify-between">
+<button class="w-full py-2.5 rounded bg-surface-container-high text-on-surface hover:bg-primary hover:text-on-primary font-label-md text-label-md uppercase tracking-wider transition-colors duration-200 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">shopping_bag</span> Order Beans
+            </button>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group bg-surface-container-low rounded-lg p-space-md flex flex-col justify-between transition-all duration-300 hover:bg-surface-container shadow-md">
+<div>
+<div class="relative w-full aspect-[4/5] rounded overflow-hidden mb-space-md bg-surface-container-highest">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Refined matte deep bronze coffee package pouch with gold foiled typography Finca El Paraiso, placed near a warm ceramic pour over cone with aromatic drip drops, editorial studio coffee bag shot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAl8UxE41ygZgWbOWX3OqxGo-xT1w7xof9hEyuFtTknLxyjzqlKz4wSiYNRIWTW6J6WTiNFIvuI34Sg4arATIg94XPU0WnIJ8D9pVB9nmjqDUA3BB6q3_qR99Xk8-jFqih0_GjhgQfpkIdxsI76WAGR7gQIg5BYDPI77OnfklXymm_VL9k2ugdrJE-Meb-a5AYhmJWDE34e9y3GBl60l56C6ZpYjWGjyH_-xD-8j4nb"/>
+<div class="absolute top-3 left-3 bg-surface-container-lowest/90 px-2.5 py-1 rounded text-primary font-label-sm text-label-sm uppercase tracking-wider">
+                Colombia • Cauca
+              </div>
+<div class="absolute bottom-3 right-3 bg-primary-container text-on-primary-container px-2.5 py-1 rounded font-label-sm text-label-sm font-semibold">
+                $26.00 / 250g
+              </div>
+</div>
+<div class="flex items-center justify-between text-outline mb-1">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary">Double Anaerobic • 1,930 MASL</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Light Roast</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Finca El Paraíso</h3>
+<!-- Tasting Notes -->
+<div class="flex flex-wrap gap-1.5 my-space-sm">
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">Raspberry Compote</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">Cacao Nibs</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">Wild Rose</span>
+</div>
+<!-- Roast Spectrum Gauge -->
+<div class="mt-space-sm mb-space-md">
+<div class="flex items-center justify-between text-outline font-label-sm text-label-sm mb-1">
+<span>Roast Profile</span>
+<span class="text-primary">Step 1 / 5 (Light Nordic)</span>
+</div>
+<div class="grid grid-cols-5 gap-1.5 h-1.5 w-full">
+<div class="bg-primary rounded-full"></div>
+<div class="bg-surface-container-highest rounded-full"></div>
+<div class="bg-surface-container-highest rounded-full"></div>
+<div class="bg-surface-container-highest rounded-full"></div>
+<div class="bg-surface-container-highest rounded-full"></div>
+</div>
+</div>
+</div>
+<div class="pt-space-sm flex items-center justify-between">
+<button class="w-full py-2.5 rounded bg-surface-container-high text-on-surface hover:bg-primary hover:text-on-primary font-label-md text-label-md uppercase tracking-wider transition-colors duration-200 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">shopping_bag</span> Order Beans
+            </button>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group bg-surface-container-low rounded-lg p-space-md flex flex-col justify-between transition-all duration-300 hover:bg-surface-container shadow-md">
+<div>
+<div class="relative w-full aspect-[4/5] rounded overflow-hidden mb-space-md bg-surface-container-highest">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Luxurious black craft coffee box packaging with gold foil typography Midnight Velvet Signature Blend, placed on textured charcoal travertine slab beside dark roasted glistening beans" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqIXMklOtw7oea0kLk49nR3BhSDYJNTl7O0B_YoFIYP8qwbdnKEmkqVl3k54cLViEZhYg74olqtBRSPriUf0Z0HIq0fxsXEmEo2vp0J-_HU4kfccAMNaMQdap0O9NsRKmtQVh_XKEtrlkDIAA4VhLnBVPYgG0lUjva8oKAGebJxe3FOBB-gHlj3idx2v6WhfQOJemwAaK_HNOyM6Euo8sWUZ0i6YyEqXxQ4ZtTAp0c"/>
+<div class="absolute top-3 left-3 bg-surface-container-lowest/90 px-2.5 py-1 rounded text-primary font-label-sm text-label-sm uppercase tracking-wider">
+                Guatemala &amp; Sumatra
+              </div>
+<div class="absolute bottom-3 right-3 bg-primary-container text-on-primary-container px-2.5 py-1 rounded font-label-sm text-label-sm font-semibold">
+                $20.00 / 250g
+              </div>
+</div>
+<div class="flex items-center justify-between text-outline mb-1">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary">Signature Espresso Blend</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Medium-Dark</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Midnight Velvet</h3>
+<!-- Tasting Notes -->
+<div class="flex flex-wrap gap-1.5 my-space-sm">
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">Dark Chocolate</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">Toasted Hazelnut</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">Brown Sugar</span>
+</div>
+<!-- Roast Spectrum Gauge -->
+<div class="mt-space-sm mb-space-md">
+<div class="flex items-center justify-between text-outline font-label-sm text-label-sm mb-1">
+<span>Roast Profile</span>
+<span class="text-primary">Step 4 / 5 (Full City)</span>
+</div>
+<div class="grid grid-cols-5 gap-1.5 h-1.5 w-full">
+<div class="bg-primary rounded-full"></div>
+<div class="bg-primary rounded-full"></div>
+<div class="bg-primary rounded-full"></div>
+<div class="bg-primary rounded-full"></div>
+<div class="bg-surface-container-highest rounded-full"></div>
+</div>
+</div>
+</div>
+<div class="pt-space-sm flex items-center justify-between">
+<button class="w-full py-2.5 rounded bg-surface-container-high text-on-surface hover:bg-primary hover:text-on-primary font-label-md text-label-md uppercase tracking-wider transition-colors duration-200 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">shopping_bag</span> Order Beans
+            </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ================= 3. OUR STORY (SPLIT EDITORIAL SECTION) ================= -->
+<section class="w-full py-space-xl bg-surface-container-low overflow-hidden">
+<div class="w-full px-margin md:px-margin-tablet lg:px-margin-desktop">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-center">
+<!-- Visual Column -->
+<div class="lg:col-span-6 relative">
+<div class="relative w-full aspect-[4/5] rounded-xl overflow-hidden shadow-2xl">
+<img class="w-full h-full object-cover" data-alt="Chiaroscuro editorial portrait of a dedicated female barista slowly pouring hot water from a copper kettle onto a Hario V60 filter, dark warm timber interior, atmospheric morning sunbeam cutting through coffee steam, intimate coffee sanctuary" src="https://lh3.googleusercontent.com/aida-public/AB6AXuALutK4vceF6Ca4KnEzkliXvPmMmkHssXUe_p2qgxJ8NEvqLFRDWs-lG2WYfq3SG0eY8KYtbkvuAxQ1AbmeuX_grLaG6K3l4iXIxf2GfyIJf9FpTs76wzl5BH07FcvHfB2aAi5iPdREk-BK1m5MYYl-TAHoTDgyQYYWTrymlJcty8LHDYeWjWVa_-KzmOT_neMeTUSs-Mbt-8l3ozyNYeE2rYvoOnnJA3aoK9NsJfuR"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/80 via-transparent to-transparent"></div>
+<!-- Precision Stats Overlay -->
+<div class="absolute bottom-6 left-6 right-6 p-4 rounded bg-surface/90 backdrop-blur-md shadow-lg flex items-center justify-between">
+<div>
+<p class="font-label-sm text-label-sm uppercase text-primary tracking-widest">Brew Temperature</p>
+<p class="font-headline-sm text-headline-sm text-on-surface">93.5°C</p>
+</div>
+<div class="h-8 w-px bg-surface-container-highest"></div>
+<div>
+<p class="font-label-sm text-label-sm uppercase text-primary tracking-widest">Extraction Ratio</p>
+<p class="font-headline-sm text-headline-sm text-on-surface">1 : 15.8</p>
+</div>
+<div class="h-8 w-px bg-surface-container-highest"></div>
+<div>
+<p class="font-label-sm text-label-sm uppercase text-primary tracking-widest">Origin Purity</p>
+<p class="font-headline-sm text-headline-sm text-on-surface">100%</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Narrative Column -->
+<div class="lg:col-span-6 flex flex-col justify-center space-y-space-md lg:pl-space-md">
+<div class="inline-flex items-center gap-2">
+<span class="w-8 h-px bg-primary"></span>
+<span class="font-label-sm text-label-sm uppercase tracking-[0.2em] text-primary">Our Philosophy</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+            Honoring the ritual of slow, deliberate craft.
+          </h2>
+<div class="space-y-4 font-body-md text-body-md text-on-surface-variant leading-relaxed">
+<p>
+              NOIR CAFÉ emerged from a shared reverence for quietude. In a world calibrated for hurried consumption, we designed a sanctuary where time recalibrates around the rhythmic drip of single-origin extraction and the warm touch of handcrafted ceramics.
+            </p>
+<p>
+              We bypass speculative coffee brokers. Instead, our roasters form multi-season covenants with smallholder families in Huila, Yirgacheffe, and Antigua, guaranteeing prices 65% above fair-trade baselines. We respect each terroir by roasting exclusively in 8-kilogram batches on restored cast-iron drums.
+            </p>
+<p class="italic text-on-surface">
+              "We do not merely brew coffee; we preserve the fleeting nuances of rain, soil, and mountain sunlight, served without pretense."
+            </p>
+</div>
+<!-- Roaster Signature Block -->
+<div class="pt-space-md flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-surface-container-highest">
+<img class="w-full h-full object-cover" data-alt="Monochrome black and white portrait of a master coffee roaster in linen work shirt, thoughtful expression, warm lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIvuR20PWd_i6Cla46ZJIz3wSSycK8PM_22lUrmwWJyWdo-_O4z5_bnUWs9NrgHmE3OpipHcXRiloH5-6OwIWbtZ8dmgSt6XYv1fOInCMZOhKDzhVvqErrN4AHwroaSiD6CMuM64X3J4VowYDJ8SW0U7P6SwBBMPck5-WpZ8hurr847Zl3zycyXhczCQakucRBbXTtPt4jQbiGV3nYAdWE0drXsxgSdeqTJo3h4VWV"/>
+</div>
+<div>
+<p class="font-headline-sm text-headline-sm text-on-surface text-base">Alasdair Vance</p>
+<p class="font-label-sm text-label-sm text-primary uppercase tracking-wider">Founder &amp; Head of Roast</p>
+</div>
+</div>
+<div class="font-headline-md text-headline-md italic text-primary/70 tracking-widest select-none">
+              A. Vance
+            </div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ================= 4. SIGNATURE SENSORY MENU ================= -->
+<section class="w-full py-space-xl bg-surface-container-lowest" id="signature-menu">
+<div class="w-full px-margin md:px-margin-tablet lg:px-margin-desktop">
+<!-- Section Heading -->
+<div class="text-center max-w-2xl mx-auto mb-space-xl">
+<span class="font-label-sm text-label-sm uppercase tracking-[0.2em] text-primary block mb-space-xs">Daily Extraction</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-space-sm">Sensory Offerings</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Prepared with precision temperature profiles, micro-filtered mineral water, and seasonal milk formulations.</p>
+</div>
+<!-- 3-Column Menu Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-desktop">
+<!-- Column 1: Espresso & Milk -->
+<div class="bg-surface-container-low p-space-lg rounded-xl shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between pb-space-sm mb-space-md border-b border-surface-container-highest">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Espresso &amp; Milk</h3>
+<span class="material-symbols-outlined text-primary text-xl">coffee_maker</span>
+</div>
+<ul class="space-y-space-md">
+<li class="group">
+<div class="flex justify-between items-baseline mb-1">
+<span class="font-headline-sm text-base text-on-surface group-hover:text-primary transition-colors">Single Shot Espresso</span>
+<span class="font-label-md text-label-md text-primary">$4.50</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Double extracted 18g basket. Candied orange peel &amp; dark cocoa.</p>
+</li>
+<li class="group">
+<div class="flex justify-between items-baseline mb-1">
+<span class="font-headline-sm text-base text-on-surface group-hover:text-primary transition-colors">Cortado 1:1</span>
+<span class="font-label-md text-label-md text-primary">$5.25</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Equal parts ristretto and velvety steamed grass-fed whole milk.</p>
+</li>
+<li class="group">
+<div class="flex justify-between items-baseline mb-1">
+<span class="font-headline-sm text-base text-on-surface group-hover:text-primary transition-colors">Velvet Flat White</span>
+<span class="font-label-md text-label-md text-primary">$5.75</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">6oz silk microfoam over double shot single-origin harvest.</p>
+</li>
+<li class="group">
+<div class="flex justify-between items-baseline mb-1">
+<span class="font-headline-sm text-base text-on-surface group-hover:text-primary transition-colors">Bourbon Vanilla Latte</span>
+<span class="font-label-md text-label-md text-primary">$6.50</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">House-infused Madagascar vanilla bean, demerara, steamed oat milk.</p>
+</li>
+<li class="group">
+<div class="flex justify-between items-baseline mb-1">
+<span class="font-headline-sm text-base text-on-surface group-hover:text-primary transition-colors">Smoked Sea Salt Mocha</span>
+<span class="font-label-md text-label-md text-primary">$7.00</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">72% single-estate Ecuadorian chocolate, Maldon smoked salt flake.</p>
+</li>
+</ul>
+</div>
+<p class="font-label-sm text-label-sm text-outline pt-space-md uppercase">Oat, almond, or whole milk included</p>
+</div>
+<!-- Column 2: Slow Bar & Cold Brew -->
+<div class="bg-surface-container-low p-space-lg rounded-xl shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between pb-space-sm mb-space-md border-b border-surface-container-highest">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Slow Bar &amp; Cold</h3>
+<span class="material-symbols-outlined text-primary text-xl">hourglass_top</span>
+</div>
+<ul class="space-y-space-md">
+<li class="group">
+<div class="flex justify-between items-baseline mb-1">
+<span class="font-headline-sm text-base text-on-surface group-hover:text-primary transition-colors">Hario V60 Pour-Over</span>
+<span class="font-label-md text-label-md text-primary">$6.50</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Clean, tea-like body. Choice of seasonal Ethiopian or Panamanian lot.</p>
+</li>
+<li class="group">
+<div class="flex justify-between items-baseline mb-1">
+<span class="font-headline-sm text-base text-on-surface group-hover:text-primary transition-colors">Chemex for Two</span>
+<span class="font-label-md text-label-md text-primary">$11.00</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Triple-filtered shared carafe served in artisan ceramic beakers.</p>
+</li>
+<li class="group">
+<div class="flex justify-between items-baseline mb-1">
+<span class="font-headline-sm text-base text-on-surface group-hover:text-primary transition-colors">Kyoto Slow-Drip (16-Hour)</span>
+<span class="font-label-md text-label-md text-primary">$7.50</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Cold water gravity extraction. Unrivaled clarity and wine-like sweetness.</p>
+</li>
+<li class="group">
+<div class="flex justify-between items-baseline mb-1">
+<span class="font-headline-sm text-base text-on-surface group-hover:text-primary transition-colors">Cascara Citrus Tonic</span>
+<span class="font-label-md text-label-md text-primary">$6.75</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Sun-dried coffee cherry infusion, botanic tonic, expressed grapefruit.</p>
+</li>
+<li class="group">
+<div class="flex justify-between items-baseline mb-1">
+<span class="font-headline-sm text-base text-on-surface group-hover:text-primary transition-colors">Nitro Flash Brew</span>
+<span class="font-label-md text-label-md text-primary">$6.00</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Flash chilled at 95°C and infused with micro-nitrogen bubbles on tap.</p>
+</li>
+</ul>
+</div>
+<p class="font-label-sm text-label-sm text-outline pt-space-md uppercase">Brewed fresh to order (4-6 min)</p>
+</div>
+<!-- Column 3: Artisanal Bakery & Kitchen -->
+<div class="bg-surface-container-low p-space-lg rounded-xl shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between pb-space-sm mb-space-md border-b border-surface-container-highest">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Bakery &amp; Kitchen</h3>
+<span class="material-symbols-outlined text-primary text-xl">bakery_dining</span>
+</div>
+<ul class="space-y-space-md">
+<li class="group">
+<div class="flex justify-between items-baseline mb-1">
+<span class="font-headline-sm text-base text-on-surface group-hover:text-primary transition-colors">Cardamom Morning Bun</span>
+<span class="font-label-md text-label-md text-primary">$5.50</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Swedish style laminated pastry, freshly ground green cardamom sugar.</p>
+</li>
+<li class="group">
+<div class="flex justify-between items-baseline mb-1">
+<span class="font-headline-sm text-base text-on-surface group-hover:text-primary transition-colors">Pain au Chocolat</span>
+<span class="font-label-md text-label-md text-primary">$6.00</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Isigny Sainte-Mère cultured butter, double Valrhona dark chocolate batons.</p>
+</li>
+<li class="group">
+<div class="flex justify-between items-baseline mb-1">
+<span class="font-headline-sm text-base text-on-surface group-hover:text-primary transition-colors">Brown Butter Financier</span>
+<span class="font-label-md text-label-md text-primary">$4.75</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Toasted almond meal, wildflower honey glaze, flaky sea salt.</p>
+</li>
+<li class="group">
+<div class="flex justify-between items-baseline mb-1">
+<span class="font-headline-sm text-base text-on-surface group-hover:text-primary transition-colors">Whipped Ricotta &amp; Fig Toast</span>
+<span class="font-label-md text-label-md text-primary">$13.50</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">House country sourdough, sheep's milk ricotta, black mission figs, thyme.</p>
+</li>
+<li class="group">
+<div class="flex justify-between items-baseline mb-1">
+<span class="font-headline-sm text-base text-on-surface group-hover:text-primary transition-colors">Wild Mushroom Tartine</span>
+<span class="font-label-md text-label-md text-primary">$14.00</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Roasted chanterelles, black garlic purée, poached farm egg, micro herbs.</p>
+</li>
+</ul>
+</div>
+<p class="font-label-sm text-label-sm text-outline pt-space-md uppercase">Baked fresh every morning at 06:00</p>
+</div>
+</div>
+</div>
+</section>
+<!-- ================= 5. THE SPACE / ARCHITECTURAL GALLERY ================= -->
+<section class="w-full py-space-xl bg-surface-container-low">
+<div class="w-full px-margin md:px-margin-tablet lg:px-margin-desktop">
+<!-- Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-space-lg">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-[0.2em] text-primary block mb-space-xs">Architectural Sanctuary</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Designed for Tranquility</h2>
+</div>
+<div class="mt-4 md:mt-0 flex gap-space-sm">
+<div class="flex items-center gap-2 px-3 py-1.5 rounded bg-surface-container text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-primary text-sm">volume_off</span> Acoustic Damping
+          </div>
+<div class="flex items-center gap-2 px-3 py-1.5 rounded bg-surface-container text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-primary text-sm">wifi</span> Fiber 500Mbps
+          </div>
+</div>
+</div>
+<!-- Mosaic Layout -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Large Main Card -->
+<div class="md:col-span-8 relative aspect-[16/10] rounded-xl overflow-hidden shadow-lg group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Architectural modern minimalist coffeehouse interior with dark fluted oak panels, smooth travertine stone counter, patrons quietly conversing under soft warm pendant lights, Japanese wabi-sabi aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuJi_FdBh8sGwZe9Udig0Ba4E_IPDhirZkYPhKD3aV4HNSoDdi28B9_KiT2YbocDh-UWe1MREVtu_vAvlT8rU17P4P3jM8nepNHHSsiZLah3L6nIa0jdOKDazVqy3Y0lZ5HB_wVaNiLz8bum6KriF__FAzWfbV0fC4ivelokAnzc2ZNbwwaiSpNeWRfgMYDMmYUVLi123cRdRpNM5unQPJ5ZwqltPw3b_W0zeHq4c8"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/90 via-surface-container-lowest/20 to-transparent"></div>
+<div class="absolute bottom-6 left-6 max-w-md">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary">The Main Espresso Atelier</span>
+<p class="font-headline-sm text-headline-sm text-on-surface mt-1">Honoring natural stone, hand-carved oak, and filtered northern light.</p>
+</div>
+</div>
+<!-- Right Side Vertical Card -->
+<div class="md:col-span-4 relative aspect-[4/5] md:aspect-auto rounded-xl overflow-hidden shadow-lg group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Quiet reading lounge corner in luxury coffee house with custom walnut bookshelves filled with architecture monographs, low mid-century lounge chair, soft reading lamp and linen throw blanket" src="https://lh3.googleusercontent.com/aida-public/AB6AXuALsAGAVPaj3FIFEwfl3F3LUdNXZ9GQN9cGVvESyD1Fhr6kiJGs_ow-sCkxs1DjT8Ic6Q6yQQhVuS_sF_6MEjXEwcl6tCtke04yX0WJa0keegAeGHpM_lZG3gq-UUywL7fY5VXqtz4pEcDGv5HiIzUKEvSzqkG75O9gK2m8A1qqwukDqQ4Aqp_2duVTL76jBgDY0HbNVztPPUM1xjAionxlG9GbL6oid2aaoPNmtpKJ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/90 via-transparent to-transparent"></div>
+<div class="absolute bottom-6 left-6 right-6">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary">The Reading Nook</span>
+<p class="font-headline-sm text-base text-on-surface mt-1">A silent pavilion with curated art, design, and philosophy monographs.</p>
+</div>
+</div>
+<!-- 3 Feature Footers under Gallery -->
+<div class="md:col-span-4 bg-surface-container p-space-md rounded-lg shadow-sm">
+<span class="material-symbols-outlined text-primary text-2xl mb-2">auto_stories</span>
+<h4 class="font-headline-sm text-base text-on-surface mb-1">Acoustic Quiet Hours</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Daily from 07:00 to 10:00 AM, our atelier maintains a hushed soundscape strictly for contemplative reading and focus.</p>
+</div>
+<div class="md:col-span-4 bg-surface-container p-space-md rounded-lg shadow-sm">
+<span class="material-symbols-outlined text-primary text-2xl mb-2">yard</span>
+<h4 class="font-headline-sm text-base text-on-surface mb-1">The Sunlit Courtyard</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">A secluded brick terrace wrapped in Japanese maple and bamboo, heated discreetly for year-round tranquility.</p>
+</div>
+<div class="md:col-span-4 bg-surface-container p-space-md rounded-lg shadow-sm">
+<span class="material-symbols-outlined text-primary text-2xl mb-2">power</span>
+<h4 class="font-headline-sm text-base text-on-surface mb-1">Discreet Power &amp; Wi-Fi</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Sub-surface brass outlets integrated beneath every banquette table, supporting deliberate remote deep work.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- ================= 6. LOCATION & OPENING HOURS ================= -->
+<section class="w-full py-space-xl bg-surface-container-lowest">
+<div class="w-full px-margin md:px-margin-tablet lg:px-margin-desktop">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-stretch">
+<!-- Hours and Directions Card -->
+<div class="lg:col-span-6 flex flex-col justify-between bg-surface-container-low p-space-lg rounded-xl shadow-md">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-[0.2em] text-primary block mb-space-xs">Find Your Sanctuary</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-space-md">Atelier &amp; Tasting Salon</h2>
+<div class="space-y-space-md">
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary mt-1">pin_drop</span>
+<div>
+<h4 class="font-label-md text-label-md uppercase tracking-wider text-on-surface">Street Address</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">428 Mercer Street, Soho District<br/>New York, NY 10013</p>
+<p class="font-label-sm text-label-sm text-outline mt-1">2 min walk from Prince St Station (N, R, W) • Valet bicycle racks available</p>
+</div>
+</div>
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary mt-1">schedule</span>
+<div class="w-full">
+<h4 class="font-label-md text-label-md uppercase tracking-wider text-on-surface mb-2">Hours of Extraction</h4>
+<div class="space-y-2 font-body-sm text-body-sm">
+<div class="flex justify-between py-1 border-b border-surface-container-highest">
+<span class="text-on-surface-variant">Monday – Friday</span>
+<span class="text-on-surface font-medium">07:00 AM – 07:00 PM</span>
+</div>
+<div class="flex justify-between py-1 border-b border-surface-container-highest">
+<span class="text-on-surface-variant">Saturday – Sunday</span>
+<span class="text-on-surface font-medium">08:00 AM – 08:00 PM</span>
+</div>
+<div class="flex justify-between py-1">
+<span class="text-primary font-medium">Slow Bar &amp; Evening Tasting</span>
+<span class="text-primary font-medium">Thu – Sat until 10:00 PM</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="pt-space-lg flex items-center gap-space-md">
+<a class="inline-flex items-center gap-2 px-6 py-3 rounded bg-primary text-on-primary font-label-md text-label-md uppercase tracking-wider hover:bg-primary-fixed-dim transition-colors shadow" href="https://maps.google.com" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-sm">directions</span> Get Directions
+            </a>
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Walk-ins welcome daily</span>
+</div>
+</div>
+<!-- Architectural Map Container with Google Maps trigger -->
+<div class="lg:col-span-6 relative min-h-[380px] rounded-xl overflow-hidden shadow-lg bg-surface-container">
+<div class="w-full h-full min-h-[380px] bg-cover bg-center" data-location="428 Mercer Street, New York, NY 10013" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAfgJyDxAHIWz7Y28-mcflvElQjRLhllHyDT2YyYHkmQ90jLIMDWLVbvg-ZwIySjL8fVigodiq9nIqK_P1sQh94ZC_VgQCdT0H20T4J9sZ5ZQMm82qecjh7V_aVjDXUjjxDZ79wmbuOEZYN59HUWGdk1qcl_9kRHcceMM8YEVhbaKUHdxdLChfdfBUYqCqg_jBaf5SxII6n6pHPTeYiLKYAExYek89s0RgS3HLrboH1')"></div>
+<!-- Map Overlay Badge -->
+<div class="absolute top-4 left-4 bg-surface-container-lowest/90 backdrop-blur-md px-4 py-2.5 rounded shadow flex items-center gap-3">
+<div class="w-3 h-3 rounded-full bg-primary animate-ping"></div>
+<div>
+<p class="font-label-md text-label-md text-on-surface uppercase tracking-wider font-semibold">NOIR CAFÉ SOHO</p>
+<p class="font-label-sm text-label-sm text-outline">Historic Cast Iron District</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ================= 7. TABLE RESERVATIONS SECTION ================= -->
+<section class="w-full py-space-xl bg-surface-container-low" id="reservations">
+<div class="w-full px-margin md:px-margin-tablet lg:px-margin-desktop">
+<div class="max-w-4xl mx-auto bg-surface-container rounded-2xl p-space-md md:p-space-xl shadow-2xl relative overflow-hidden">
+<!-- Header -->
+<div class="text-center max-w-xl mx-auto mb-space-lg">
+<span class="font-label-sm text-label-sm uppercase tracking-[0.2em] text-primary block mb-space-xs">Tasting Appointments</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-2">Reserve a Table</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Ensure dedicated table service for cupping flights, morning meetings, or quiet afternoon study.</p>
+</div>
+<!-- Form -->
+<form class="space-y-space-md" onsubmit="event.preventDefault(); alert('Reservation inquiry confirmed. A concierge will email you shortly.');">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Date -->
+<div class="flex flex-col">
+<label class="font-label-sm text-label-sm uppercase text-outline mb-1.5 tracking-wider">Date</label>
+<div class="relative">
+<input class="w-full bg-surface-container-lowest text-on-surface font-body-sm text-body-sm px-4 py-3 rounded focus:outline-none focus:ring-1 focus:ring-primary" required="" type="date" value="2025-05-18"/>
+</div>
+</div>
+<!-- Time Slot -->
+<div class="flex flex-col">
+<label class="font-label-sm text-label-sm uppercase text-outline mb-1.5 tracking-wider">Time Slot</label>
+<select class="w-full bg-surface-container-lowest text-on-surface font-body-sm text-body-sm px-4 py-3 rounded focus:outline-none focus:ring-1 focus:ring-primary appearance-none cursor-pointer">
+<option value="09:00">09:00 AM — Morning Cupping</option>
+<option selected="" value="11:30">11:30 AM — Brunch &amp; Slow Bar</option>
+<option value="14:00">02:00 PM — Quiet Focus Session</option>
+<option value="16:30">04:30 PM — Afternoon Flight</option>
+<option value="19:00">07:00 PM — Evening Tasting Salon</option>
+</select>
+</div>
+<!-- Party Size -->
+<div class="flex flex-col">
+<label class="font-label-sm text-label-sm uppercase text-outline mb-1.5 tracking-wider">Party Size</label>
+<select class="w-full bg-surface-container-lowest text-on-surface font-body-sm text-body-sm px-4 py-3 rounded focus:outline-none focus:ring-1 focus:ring-primary appearance-none cursor-pointer">
+<option value="1">1 Guest (Solo Contemplation)</option>
+<option selected="" value="2">2 Guests (Coffee Date)</option>
+<option value="3-4">3–4 Guests (Small Collaborative)</option>
+<option value="flight">Private Tasting Table (Up to 6)</option>
+</select>
+</div>
+</div>
+<!-- Seating Preference Radios -->
+<div class="pt-space-xs">
+<label class="font-label-sm text-label-sm uppercase text-outline mb-2 block tracking-wider">Seating Preference</label>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm">
+<label class="flex items-center gap-space-xs p-3 rounded bg-surface-container-lowest cursor-pointer hover:bg-surface-container-high transition-colors">
+<input checked="" class="accent-primary" name="seating" type="radio" value="bar"/>
+<span class="font-body-sm text-body-sm text-on-surface">Main Bar (Barista View)</span>
+</label>
+<label class="flex items-center gap-space-xs p-3 rounded bg-surface-container-lowest cursor-pointer hover:bg-surface-container-high transition-colors">
+<input class="accent-primary" name="seating" type="radio" value="lounge"/>
+<span class="font-body-sm text-body-sm text-on-surface">Quiet Reading Lounge</span>
+</label>
+<label class="flex items-center gap-space-xs p-3 rounded bg-surface-container-lowest cursor-pointer hover:bg-surface-container-high transition-colors">
+<input class="accent-primary" name="seating" type="radio" value="courtyard"/>
+<span class="font-body-sm text-body-sm text-on-surface">Sunlit Brick Courtyard</span>
+</label>
+</div>
+</div>
+<!-- Contact Fields -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter pt-space-xs">
+<div class="flex flex-col">
+<label class="font-label-sm text-label-sm uppercase text-outline mb-1.5 tracking-wider">Your Full Name</label>
+<input class="w-full bg-surface-container-lowest text-on-surface placeholder:text-outline/50 font-body-sm text-body-sm px-4 py-3 rounded focus:outline-none focus:ring-1 focus:ring-primary" placeholder="Elena Rostova" required="" type="text"/>
+</div>
+<div class="flex flex-col">
+<label class="font-label-sm text-label-sm uppercase text-outline mb-1.5 tracking-wider">Email Address</label>
+<input class="w-full bg-surface-container-lowest text-on-surface placeholder:text-outline/50 font-body-sm text-body-sm px-4 py-3 rounded focus:outline-none focus:ring-1 focus:ring-primary" placeholder="elena@atelier.com" required="" type="email"/>
+</div>
+<div class="flex flex-col">
+<label class="font-label-sm text-label-sm uppercase text-outline mb-1.5 tracking-wider">Mobile Number</label>
+<input class="w-full bg-surface-container-lowest text-on-surface placeholder:text-outline/50 font-body-sm text-body-sm px-4 py-3 rounded focus:outline-none focus:ring-1 focus:ring-primary" placeholder="+1 (555) 019-2834" required="" type="tel"/>
+</div>
+</div>
+<!-- Notes -->
+<div class="flex flex-col">
+<label class="font-label-sm text-label-sm uppercase text-outline mb-1.5 tracking-wider">Special Requests or Coffee Allergies</label>
+<textarea class="w-full bg-surface-container-lowest text-on-surface placeholder:text-outline/50 font-body-sm text-body-sm px-4 py-2.5 rounded focus:outline-none focus:ring-1 focus:ring-primary" placeholder="e.g. Dietary preferences, interest in anaerobic coffee flight, anniversary..." rows="2"></textarea>
+</div>
+<!-- Submit CTA -->
+<div class="pt-space-sm flex flex-col sm:flex-row items-center justify-between gap-space-md">
+<p class="font-label-sm text-label-sm text-outline">
+              Instant digital receipt. No booking fees. Cancellations honored with 1-hr notice.
+            </p>
+<button class="w-full sm:w-auto px-8 py-3.5 rounded bg-primary-container text-on-primary-container font-label-md text-label-md uppercase tracking-widest hover:bg-primary transition-all duration-300 shadow-md" type="submit">
+              Confirm Reservation
+            </button>
+</div>
+</form>
+</div>
+</div>
+</section>
+<!-- ================= 8. GUEST QUOTE / TESTIMONIAL STRIP ================= -->
+<section class="w-full py-space-xl bg-surface-container-lowest relative overflow-hidden">
+<div class="w-full px-margin md:px-margin-tablet lg:px-margin-desktop">
+<div class="max-w-4xl mx-auto text-center flex flex-col items-center">
+<!-- Star Rating -->
+<div class="flex items-center gap-1 text-primary mb-space-sm">
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant ml-2 uppercase tracking-widest">5.0 • 420+ Specialty Reviews</span>
+</div>
+<blockquote class="font-headline-md text-headline-md text-on-surface leading-snug mb-space-md italic">
+          “NOIR CAFÉ has achieved what few modern spaces can: it honors the uncompromising precision of championship coffee while offering a sanctuary of genuine stillness.”
+        </blockquote>
+<div class="flex items-center gap-space-sm">
+<span class="w-6 h-px bg-primary"></span>
+<cite class="not-italic font-label-md text-label-md uppercase tracking-widest text-primary">
+            The Coffee Chronicle / Architectural Digest
+          </cite>
+<span class="w-6 h-px bg-primary"></span>
+</div>
+</div>
+</div>
+</section>
+<!-- ================= 9. NEWSLETTER & SUNDAY BREW CLUB ================= -->
+<section class="w-full py-space-xl bg-surface-container-low">
+<div class="w-full px-margin md:px-margin-tablet lg:px-margin-desktop">
+<div class="max-w-3xl mx-auto bg-surface-container-lowest p-space-lg md:p-space-xl rounded-xl shadow-lg text-center">
+<span class="material-symbols-outlined text-primary text-3xl mb-space-xs">mark_email_read</span>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-2">The Sunday Brew Club</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-lg mx-auto mb-space-md">
+          A weekly dispatch delivering micro-lot origin field notes, curated home brewing ratios, and slow living essays. No commercial clutter.
+        </p>
+<form class="flex flex-col sm:flex-row items-center gap-space-xs max-w-md mx-auto" onsubmit="event.preventDefault(); alert('Welcome to The Sunday Brew Club.');">
+<input class="w-full bg-surface-container text-on-surface placeholder:text-outline font-body-sm text-body-sm px-4 py-3 rounded focus:outline-none focus:ring-1 focus:ring-primary" placeholder="Enter your email" required="" type="email"/>
+<button class="w-full sm:w-auto px-6 py-3 rounded bg-primary text-on-primary font-label-md text-label-md uppercase tracking-wider hover:bg-primary-fixed-dim transition-colors shrink-0" type="submit">
+            Subscribe
+          </button>
+</form>
+<span class="font-label-sm text-label-sm text-outline block mt-space-xs">Delivered every Sunday at 08:00 AM EST. Unsubscribe at whim.</span>
+</div>
+</div>
+</section>
+</div></main><footer class="w-full bg-surface-container-lowest text-on-surface-variant py-space-xl"><div class="w-full px-margin md:px-margin-tablet lg:px-margin-desktop grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-desktop"><div class="lg:col-span-4 flex flex-col space-y-space-md"><div class="flex items-baseline gap-space-xs"><span class="font-headline-sm text-headline-sm uppercase text-on-surface tracking-wider">NOIR CAFÉ</span><span class="font-label-sm text-label-sm uppercase text-primary">Reserve</span></div><p class="font-body-md text-body-md text-on-surface-variant max-w-sm">Slow luxury, artisanal extraction, and sensory intimacy. Micro-lot terroirs roasted in small batches to preserve singular volcanic and high-elevation aromatics.</p><div class="flex items-center gap-space-sm pt-space-xs"><a class="w-8 h-8 rounded-full bg-surface-container-high hover:bg-surface-container-highest flex items-center justify-center text-on-surface transition-colors" href="#"><span class="material-symbols-outlined text-sm">local_cafe</span></a><a class="w-8 h-8 rounded-full bg-surface-container-high hover:bg-surface-container-highest flex items-center justify-center text-on-surface transition-colors" href="#"><span class="material-symbols-outlined text-sm">share</span></a><a class="w-8 h-8 rounded-full bg-surface-container-high hover:bg-surface-container-highest flex items-center justify-center text-on-surface transition-colors" href="#"><span class="material-symbols-outlined text-sm">public</span></a></div></div><div class="lg:col-span-2 flex flex-col space-y-space-sm"><h4 class="font-label-md text-label-md uppercase tracking-widest text-primary">Chapters</h4><ul class="flex flex-col space-y-2"><li class="nav-item"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="home" href="#">The Atelier</a></li><li class="nav-item"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="menu" href="#">Sensory Offerings</a></li><li class="nav-item"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="our-story" href="#">Origins &amp; Terroir</a></li><li class="nav-item"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="locations" href="#">Architectural Houses</a></li><li class="nav-item"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="reservations" href="#">Tasting Appointments</a></li></ul></div><div class="lg:col-span-3 flex flex-col space-y-space-sm"><h4 class="font-label-md text-label-md uppercase tracking-widest text-primary">Service Hours</h4><div class="flex flex-col space-y-space-xs font-body-sm text-body-sm"><div class="flex justify-between py-1"><span class="text-on-surface-variant">Monday – Friday</span><span class="text-on-surface font-medium">07:00 – 18:00</span></div><div class="flex justify-between py-1"><span class="text-on-surface-variant">Saturday – Sunday</span><span class="text-on-surface font-medium">08:00 – 19:00</span></div><div class="flex justify-between py-1"><span class="text-on-surface-variant">Private Tasting Salon</span><span class="text-primary font-medium">By Reservation</span></div><p class="text-outline font-label-sm text-label-sm pt-space-xs">Precision espresso, seasonal pour-over &amp; ceremonial tea service.</p></div></div><div class="lg:col-span-3 flex flex-col space-y-space-sm"><h4 class="font-label-md text-label-md uppercase tracking-widest text-primary">The Gazette</h4><p class="font-body-sm text-body-sm text-on-surface-variant">Receive seasonal micro-lot release notes, cupping schedules, and harvest reports.</p><form class="flex flex-col space-y-space-xs pt-space-xs" onsubmit="event.preventDefault();"><div class="relative flex items-center"><input class="w-full bg-surface-container-low text-on-surface placeholder:text-outline font-body-sm text-body-sm px-space-sm py-2.5 rounded-lg focus:outline-none focus:bg-surface-container transition-all" placeholder="Your email address" type="email"/><button class="absolute right-1 px-space-sm py-1.5 rounded-DEFAULT bg-primary text-on-primary font-label-sm text-label-sm uppercase tracking-wider hover:bg-primary-fixed-dim transition-colors" type="submit">Join</button></div><span class="font-label-sm text-label-sm text-outline">Discreet dispatches only. Unsubscribe at whim.</span></form></div></div><div class="w-full px-margin md:px-margin-tablet lg:px-margin-desktop mt-space-xl pt-space-md flex flex-col sm:flex-row items-center justify-between gap-space-sm font-label-sm text-label-sm text-outline"><p>© 2025 NOIR CAFÉ ROASTERS. ALL RIGHTS RESERVED.</p><div class="flex items-center gap-space-md"><a class="hover:text-on-surface transition-colors" href="#">PRIVACY CHARTER</a><a class="hover:text-on-surface transition-colors" href="#">TERMS OF SERVICE</a><a class="hover:text-on-surface transition-colors" href="#">ETHICAL SOURCING</a></div></div></footer></body></html>

@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>NOIR CAFÉ ATELIER — Specialty Coffee House</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "inverse-on-surface": "#382e29", "on-tertiary-fixed-variant": "#683c0e", "surface-tint": "#f2bc89", "secondary-container": "#4f4b44", "surface-dim": "#1a120d", "primary-container": "#c89666", "secondary": "#ccc6bc", "on-tertiary-fixed": "#2e1600", "tertiary-container": "#cf945e", "on-secondary-fixed": "#1e1b15", "outline-variant": "#50453b", "tertiary-fixed": "#ffdcc0", "on-background": "#f0dfd6", "on-surface": "#f0dfd6", "inverse-surface": "#f0dfd6", "on-primary-fixed": "#2d1600", "surface-container-highest": "#3d332d", "on-secondary": "#333029", "background": "#1a120d", "on-tertiary": "#4b2700", "surface-container-lowest": "#140d08", "surface": "#1a120d", "primary": "#f2bc89", "surface-container-high": "#312822", "on-primary-container": "#512f07", "secondary-fixed": "#e8e2d8", "surface-variant": "#3d332d", "surface-bright": "#413731", "on-error-container": "#ffdad6", "on-tertiary-container": "#552d00", "on-secondary-container": "#c1bbb2", "error-container": "#93000a", "surface-container-low": "#221a15", "primary-fixed": "#ffdcbe", "surface-container": "#271e18", "primary-fixed-dim": "#f2bc89", "on-error": "#690005", "inverse-primary": "#7f562b", "on-secondary-fixed-variant": "#4a463f", "error": "#ffb4ab", "tertiary-fixed-dim": "#f9b981", "on-primary-fixed-variant": "#633e16", "outline": "#9d8e82", "tertiary": "#f9b981", "on-surface-variant": "#d4c3b7", "secondary-fixed-dim": "#ccc6bc", "on-primary": "#492902" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "space-sm": "0.75rem", "space-lg": "2.25rem", "gutter": "1.5rem", "margin-tablet": "2.5rem", "space-xs": "0.375rem", "margin-desktop": "4.5rem", "gutter-desktop": "2.5rem", "space-xl": "3.75rem", "space-md": "1.25rem", "margin": "1.25rem" }, "fontFamily": { "headline-sm": [ "Playfair Display" ], "display-mobile": [ "Playfair Display" ], "headline-lg": [ "Playfair Display" ], "headline-lg-mobile": [ "Playfair Display" ], "label-sm": [ "Plus Jakarta Sans" ], "body-md": [ "Plus Jakarta Sans" ], "label-md": [ "Plus Jakarta Sans" ], "headline-md": [ "Playfair Display" ], "body-lg": [ "Plus Jakarta Sans" ], "display": [ "Playfair Display" ], "body-sm": [ "Plus Jakarta Sans" ] }, "fontSize": { "headline-sm": [ "1.5rem", { "lineHeight": "2rem", "letterSpacing": "0em", "fontWeight": "600" } ], "display-mobile": [ "2.75rem", { "lineHeight": "3.25rem", "letterSpacing": "-0.01em", "fontWeight": "400" } ], "headline-lg": [ "3rem", { "lineHeight": "3.5rem", "letterSpacing": "-0.01em", "fontWeight": "400" } ], "headline-lg-mobile": [ "2rem", { "lineHeight": "2.5rem", "letterSpacing": "0em", "fontWeight": "400" } ], "label-sm": [ "0.6875rem", { "lineHeight": "0.9rem", "letterSpacing": "0.16em", "fontWeight": "600" } ], "body-md": [ "0.9375rem", { "lineHeight": "1.6rem", "letterSpacing": "0.01em", "fontWeight": "400" } ], "label-md": [ "0.75rem", { "lineHeight": "1rem", "letterSpacing": "0.14em", "fontWeight": "600" } ], "headline-md": [ "2rem", { "lineHeight": "2.5rem", "letterSpacing": "0em", "fontWeight": "500" } ], "body-lg": [ "1.125rem", { "lineHeight": "1.875rem", "letterSpacing": "0.01em", "fontWeight": "300" } ], "display": [ "4.5rem", { "lineHeight": "5rem", "letterSpacing": "-0.02em", "fontWeight": "400" } ], "body-sm": [ "0.8125rem", { "lineHeight": "1.35rem", "letterSpacing": "0.015em", "fontWeight": "400" } ] } } } }</script></head><body class="bg-surface-container-lowest font-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 left-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_12px_rgba(10,7,5,0.7)]"><div class="h-20 w-full px-margin md:px-margin-tablet lg:px-margin-desktop flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-md"><a class="flex items-center gap-space-sm group" data-path="home" href="#"><span class="font-headline-sm text-headline-sm tracking-wider uppercase text-on-surface group-hover:text-primary transition-colors duration-200">NOIR CAFÉ ATELIER</span></a></div><nav class="hidden md:flex items-center gap-space-xs" data-active-classes="bg-surface-container-high text-primary font-medium rounded-lg"><a class="px-space-sm py-2 text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors rounded-lg font-label-md text-label-md uppercase tracking-wider" data-path="home" href="#">Home</a><a class="px-space-sm py-2 text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors rounded-lg font-label-md text-label-md uppercase tracking-wider" data-path="menu" href="#">Menu</a><a class="px-space-sm py-2 text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors rounded-lg font-label-md text-label-md uppercase tracking-wider" data-path="our-story" href="#">Our Story</a><a class="px-space-sm py-2 text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors rounded-lg font-label-md text-label-md uppercase tracking-wider" data-path="locations-reservations" href="#">Locations &amp; Reservations</a></nav><div class="flex items-center gap-space-md"><a class="inline-flex items-center justify-center px-space-md py-2.5 rounded-DEFAULT bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary font-label-md text-label-md uppercase tracking-widest transition-all duration-300 shadow-[0_0_0_1px_rgba(200,150,102,0.4)] hover:shadow-[0_0_0_1px_rgba(200,150,102,0.9)]" data-path="locations-reservations" href="#">Reserve a Table</a><div class="flex items-center pl-2"><img alt="Patron Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrBGU7YIfAluNygVJ7J3POgkopXc7XasXvxA-8g_SMI04CRTeT2L_4PYOLhhjAc7dY_lanJydRiVMH4R8VcQXjGlN2rhsnZjNb5HSiikUJSUGhBbuBiXcofSWpgVx-rED41DhYeoMbv3KJbE15vOfOPzTms6JUebcRjc1Kk9NnIdeAiRY64bKfIBddrq_FYosO1f_Lg4beNcbPcTKfn_9oWcKtfA6hFHeaRaE085b1Y7VQ"/></div></div></div></header><main class="w-full pt-20 bg-surface-container-lowest"><div class="flex flex-col w-full">
+<!-- Top Ambient Banner / Location Marker -->
+<section class="w-full px-margin md:px-margin-tablet lg:px-margin-desktop pt-space-md pb-space-lg">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-md">
+<!-- Breadcrumb & Tag -->
+<div class="flex items-center gap-space-sm text-outline">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+          Soho Atelier &amp; Tasting Salon • 42 Crosby Street, New York
+        </span>
+<span class="text-outline-variant font-light hidden sm:inline">|</span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest hidden sm:inline">Curated Guest Reservations</span>
+</div>
+<!-- Main Editorial Header -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-baseline">
+<div class="lg:col-span-8 space-y-space-xs">
+<h1 class="font-headline-lg text-headline-lg tracking-tight text-on-surface">
+            Spaces for Contemplation. <span class="italic text-primary font-normal">Reserve Your Experience.</span>
+</h1>
+</div>
+<div class="lg:col-span-4">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            Our flagship atelier was built as an antidote to urban noise — featuring honed Italian travertine, dark American walnut, acoustic lime-wash plaster, and natural daylight.
+          </p>
+</div>
+</div>
+<!-- Quick Details Tonal Summary Strip -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter mt-space-sm">
+<!-- Address & Arrival -->
+<div class="bg-surface-container p-space-md rounded-DEFAULT flex flex-col justify-between shadow-sm">
+<div class="flex items-center gap-space-xs text-primary mb-2">
+<span class="material-symbols-outlined text-lg">location_on</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Address &amp; Quarter</span>
+</div>
+<div>
+<p class="font-headline-sm text-headline-sm text-on-surface">42 Crosby Street</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">SoHo, New York, NY 10013</p>
+</div>
+<p class="font-label-sm text-label-sm text-outline mt-space-sm">Between Broome &amp; Spring St.</p>
+</div>
+<!-- Extraction Hours -->
+<div class="bg-surface-container p-space-md rounded-DEFAULT flex flex-col justify-between shadow-sm">
+<div class="flex items-center gap-space-xs text-primary mb-2">
+<span class="material-symbols-outlined text-lg">schedule</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Extraction Hours</span>
+</div>
+<div class="space-y-1">
+<div class="flex justify-between font-body-sm text-body-sm">
+<span class="text-on-surface-variant">Mon – Fri</span>
+<span class="text-on-surface font-medium">07:00 – 18:00</span>
+</div>
+<div class="flex justify-between font-body-sm text-body-sm">
+<span class="text-on-surface-variant">Sat – Sun</span>
+<span class="text-on-surface font-medium">08:00 – 19:00</span>
+</div>
+</div>
+<p class="font-label-sm text-label-sm text-primary-container mt-space-sm">Thu–Sat Evening Salon: 19:00–22:00</p>
+</div>
+<!-- Transit & Arrival -->
+<div class="bg-surface-container p-space-md rounded-DEFAULT flex flex-col justify-between shadow-sm">
+<div class="flex items-center gap-space-xs text-primary mb-2">
+<span class="material-symbols-outlined text-lg">directions_subway</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Arrival &amp; Transit</span>
+</div>
+<div>
+<p class="font-body-sm text-body-sm text-on-surface">N, R, W at Prince St / 6 at Spring St</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Valet bicycle rack in courtyard</p>
+</div>
+<p class="font-label-sm text-label-sm text-outline mt-space-sm">Mercer Parking Garage partner validation</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 2: Spatial Zones Preview (Editorial Asymmetric Cards) -->
+<section class="w-full px-margin md:px-margin-tablet lg:px-margin-desktop py-space-xl bg-surface-container-low">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary">Acoustic Architectures</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mt-1">Select Your Sensory Atmosphere</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-md">
+          Each spatial zone is deliberately calibrated with distinct decibel thresholds, acoustic damping, and daylight orientation to complement your state of mind.
+        </p>
+</div>
+<!-- 3 Spatial Zone Cards -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter">
+<!-- Zone A: Main Espresso Bar -->
+<div class="group bg-surface-container rounded-DEFAULT overflow-hidden flex flex-col justify-between shadow-md transition-all duration-300 hover:translate-y-[-2px]">
+<div>
+<div class="relative h-64 overflow-hidden bg-surface-container-high">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Honed monolithic travertine coffee counter inside a minimalist dark luxury cafe, with a master barista performing a deliberate hand pour-over, soft ambient downlight and walnut wooden details, editorial architectural photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgHPoTGTQQMrLoUgoKowy0jwkde84-ZPziKb3BwlGIJyG6bVXbyrO_ZRDW6SFlQn0kuNhiqB7bWDLm2XR-8sjEhyNw7UbstFriOTL94qr2HNbJ7tafWMRVlkIbJ6VGYQe2bNlXR-CRt9TbONLUbWPApDesc6EKkAMd0KDzC6_w2UCiLxE9o30HuXQN-CzetQxp7eM_VeadYWG2g8Ye_PfWZ7mv8xlEislZ0Fvnm2tT"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/20 to-transparent"></div>
+<div class="absolute top-3 left-3 bg-surface-container-lowest/80 backdrop-blur-md px-2.5 py-1 rounded-DEFAULT text-primary font-label-sm text-label-sm tracking-wider uppercase">
+                Zone 01
+              </div>
+<div class="absolute bottom-3 left-3 right-3 flex justify-between items-baseline text-on-surface">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Acoustic Level</span>
+<span class="font-label-sm text-label-sm font-semibold text-primary">60 dB • Conversational</span>
+</div>
+</div>
+<div class="p-space-md space-y-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">The Main Espresso Bar</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                Honoring tactile travertine and front-row interaction with master baristas. Best for curious individuals and espresso flight exploration under gentle overhead morning light.
+              </p>
+</div>
+</div>
+<div class="p-space-md pt-0 flex items-center justify-between text-outline font-label-sm text-label-sm">
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-sm text-primary">person</span> Bar Stools &amp; High Tops</span>
+<span>Walk-ins &amp; Reservations</span>
+</div>
+</div>
+<!-- Zone B: The Quiet Reading Salon -->
+<div class="group bg-surface-container rounded-DEFAULT overflow-hidden flex flex-col justify-between shadow-md transition-all duration-300 hover:translate-y-[-2px]">
+<div>
+<div class="relative h-64 overflow-hidden bg-surface-container-high">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A serene patron sitting inside a dark American walnut wood reading alcove in a tranquil coffee shop, reading an open hardcover book next to a ceramic cup and glowing 2400K ceramic table lamp, soft natural courtyard light seen through a vertical picture window." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA87BTlq1D-ykB8bg8m-1GeI04THIsFwTCxWeFBZp03LcKpXOvjmIpfPTdkX4Nf584cFs49oYgMAaGffG8152hcfpiB_EQ5pz58eF_0mXZa5s1Y51uJ_lHdd_yUj6yZwiJRp9mmHpQicWG3kshLUY8cg5zZHCmVkPVxkHO994XZKb7O49TpgVHINEswS5_JkZhW43cxra3570z4ZXKN5A0mP0Arz5OcQsu-leSpFMMN"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/20 to-transparent"></div>
+<div class="absolute top-3 left-3 bg-surface-container-lowest/80 backdrop-blur-md px-2.5 py-1 rounded-DEFAULT text-primary font-label-sm text-label-sm tracking-wider uppercase">
+                Zone 02
+              </div>
+<div class="absolute bottom-3 left-3 right-3 flex justify-between items-baseline text-on-surface">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Acoustic Level</span>
+<span class="font-label-sm text-label-sm font-semibold text-primary">42 dB • Whispered Library</span>
+</div>
+</div>
+<div class="p-space-md space-y-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">The Quiet Reading Salon</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                Secluded walnut alcoves, soft 2400K reading lamps, strict library silence protocol, and discreet power outlets. Designed expressly for immersive literature, writing, and solitary reflection.
+              </p>
+</div>
+</div>
+<div class="p-space-md pt-0 flex items-center justify-between text-outline font-label-sm text-label-sm">
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-sm text-primary">menu_book</span> Solo Nooks &amp; Settees</span>
+<span class="text-primary font-medium">Reservation Recommended</span>
+</div>
+</div>
+<!-- Zone C: The Sunlit Courtyard Patio -->
+<div class="group bg-surface-container rounded-DEFAULT overflow-hidden flex flex-col justify-between shadow-md transition-all duration-300 hover:translate-y-[-2px]">
+<div>
+<div class="relative h-64 overflow-hidden bg-surface-container-high">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Sunlit minimalist Japanese-inspired courtyard coffee patio with weathered stone slate flooring, built-in dark timber bench seating, lush green bamboo and maple trees, bathed in gentle dappled sunlight." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMZuoi9ksfFA6LXDfkD0XF9zEpQF634l6aBAp1cCjZ4yANZB_djSG0bQV_nzj2ynlsCwCKf5LJOVmqtmWLDxk4JHUDUasm33YolqY3HwEno0gxwu-OpyQ8IvFkruqH91xtfwi_rW6-xaigz0d7bQwWwkHZ0JDoXr1eHdHXrCIszdCdD40SW5ilHMJ3p1rhz21jMt0CwOTNNczOCSAKm3dZbVAuEuWzGFJbYV6RfTg9"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/20 to-transparent"></div>
+<div class="absolute top-3 left-3 bg-surface-container-lowest/80 backdrop-blur-md px-2.5 py-1 rounded-DEFAULT text-primary font-label-sm text-label-sm tracking-wider uppercase">
+                Zone 03
+              </div>
+<div class="absolute bottom-3 left-3 right-3 flex justify-between items-baseline text-on-surface">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Acoustic Level</span>
+<span class="font-label-sm text-label-sm font-semibold text-primary">48 dB • Natural Rustle</span>
+</div>
+</div>
+<div class="p-space-md space-y-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">The Sunlit Courtyard Patio</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                Weathered dark limestone slabs, Japanese dwarf maple, bamboo garden, and open sky air. A sheltered courtyard haven sheltered from Manhattan's avenues.
+              </p>
+</div>
+</div>
+<div class="p-space-md pt-0 flex items-center justify-between text-outline font-label-sm text-label-sm">
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-sm text-primary">yard</span> Open-Air Benches &amp; Tables</span>
+<span>Seasonal Service</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 3: Interactive Reservation Module -->
+<section class="w-full px-margin md:px-margin-tablet lg:px-margin-desktop py-space-xl" id="reservation-module">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-start">
+<!-- Left: Form Narrative & Service Philosophy -->
+<div class="lg:col-span-4 flex flex-col gap-space-md">
+<div class="space-y-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary">Table Curation</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface leading-tight">Securing Your Chamber</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">
+              To preserve our slow luxury ethos and acoustic balance, reservations are allocated in 90-minute rituals. We hold your curated sanctuary for 15 minutes past arrival.
+            </p>
+</div>
+<!-- Service Guarantee & Etiquette Box -->
+<div class="bg-surface-container p-space-md rounded-DEFAULT space-y-space-sm shadow-sm">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-lg">verified</span>
+<span class="font-label-md text-label-md uppercase tracking-wider text-on-surface">The Atelier Guarantee</span>
+</div>
+<ul class="space-y-2 text-body-sm font-body-sm text-on-surface-variant">
+<li class="flex items-start gap-2">
+<span class="text-primary font-bold">•</span>
+<span>Immediate calendar sync (.ics &amp; Google Calendar) with private access code.</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="text-primary font-bold">•</span>
+<span>No cancellation fees with at least 1-hour digital notification.</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="text-primary font-bold">•</span>
+<span>Complimentary filtered water treated with balanced mineral remineralization.</span>
+</li>
+</ul>
+</div>
+<!-- Live Room Meter Visual -->
+<div class="bg-surface-container-low p-space-md rounded-DEFAULT space-y-space-xs">
+<div class="flex justify-between items-center text-label-sm font-label-sm">
+<span class="text-on-surface-variant uppercase tracking-wider">Today's Salon Density</span>
+<span class="text-primary font-medium">Optimal Serenity (62%)</span>
+</div>
+<div class="w-full bg-surface-container-highest h-1.5 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full w-[62%] transition-all duration-1000"></div>
+</div>
+<p class="text-outline font-label-sm text-label-sm pt-1">
+              Courtyard patio has open seating; Reading Salon nearing capacity after 14:00.
+            </p>
+</div>
+</div>
+<!-- Right: Reservation Form Card -->
+<div class="lg:col-span-8 bg-surface-container p-space-md md:p-space-lg rounded-DEFAULT shadow-xl">
+<form class="space-y-space-md" id="reservation-form" onsubmit="event.preventDefault(); handleReservationSubmit();">
+<!-- Step 1: Date & Party Size -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Date Selector -->
+<div class="flex flex-col space-y-2">
+<label class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant flex items-center justify-between">
+<span>Ritual Date</span>
+<span class="text-primary text-xs lowercase">booking up to 30 days ahead</span>
+</label>
+<div class="relative">
+<input class="w-full bg-surface-container-low text-on-surface font-body-md text-body-md px-4 py-3 rounded-DEFAULT focus:outline-none focus:bg-surface-container-high transition-colors" type="date" value="2025-10-24"/>
+</div>
+</div>
+<!-- Party Size Selector -->
+<div class="flex flex-col space-y-2">
+<label class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">
+                  Party Volume
+                </label>
+<div class="grid grid-cols-4 gap-2">
+<button class="party-btn py-3 text-center rounded-DEFAULT bg-primary-container text-on-primary-container font-label-md text-label-md uppercase tracking-wider transition-all" onclick="setPartySize(1, this)" type="button">
+                    1 Solo
+                  </button>
+<button class="party-btn py-3 text-center rounded-DEFAULT bg-surface-container-low text-on-surface-variant hover:text-on-surface font-label-md text-label-md uppercase tracking-wider transition-all" onclick="setPartySize(2, this)" type="button">
+                    2 Pair
+                  </button>
+<button class="party-btn py-3 text-center rounded-DEFAULT bg-surface-container-low text-on-surface-variant hover:text-on-surface font-label-md text-label-md uppercase tracking-wider transition-all" onclick="setPartySize(4, this)" type="button">
+                    3–4
+                  </button>
+<button class="party-btn py-3 text-center rounded-DEFAULT bg-surface-container-low text-on-surface-variant hover:text-on-surface font-label-md text-label-md uppercase tracking-wider transition-all" onclick="setPartySize(6, this)" type="button">
+                    5–6
+                  </button>
+</div>
+</div>
+</div>
+<!-- Step 2: Time Slot Curated Chips -->
+<div class="flex flex-col space-y-2">
+<div class="flex justify-between items-baseline">
+<label class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">
+                  Extraction Window
+                </label>
+<span class="font-label-sm text-label-sm text-primary">All seatings include 90 min residency</span>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-2">
+<button class="time-slot-btn py-2.5 px-2 text-center rounded-DEFAULT bg-surface-container-low hover:bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm transition-all" onclick="setTimeSlot('08:30 AM', this)" type="button">
+                  08:30 AM
+                </button>
+<button class="time-slot-btn py-2.5 px-2 text-center rounded-DEFAULT bg-primary-container text-on-primary-container font-label-sm text-label-sm transition-all font-semibold" onclick="setTimeSlot('10:00 AM', this)" type="button">
+                  10:00 AM
+                </button>
+<button class="time-slot-btn py-2.5 px-2 text-center rounded-DEFAULT bg-surface-container-low hover:bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm transition-all" onclick="setTimeSlot('11:30 AM', this)" type="button">
+                  11:30 AM
+                </button>
+<button class="time-slot-btn py-2.5 px-2 text-center rounded-DEFAULT bg-surface-container-low hover:bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm transition-all" onclick="setTimeSlot('02:00 PM', this)" type="button">
+                  02:00 PM
+                </button>
+<button class="time-slot-btn py-2.5 px-2 text-center rounded-DEFAULT bg-surface-container-low hover:bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm transition-all" onclick="setTimeSlot('04:00 PM', this)" type="button">
+                  04:00 PM
+                </button>
+<button class="time-slot-btn py-2.5 px-2 text-center rounded-DEFAULT bg-surface-container-low hover:bg-surface-container-high text-primary font-label-sm text-label-sm transition-all" onclick="setTimeSlot('07:30 PM', this)" type="button">
+                  07:30 PM
+                </button>
+</div>
+</div>
+<!-- Step 3: Zone Selection Radio Pills -->
+<div class="flex flex-col space-y-2">
+<label class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">
+                Seating Atmosphere Preference
+              </label>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+<label class="zone-card relative flex flex-col p-3 rounded-DEFAULT bg-surface-container-low cursor-pointer transition-all hover:bg-surface-container-high">
+<input checked="" class="sr-only" name="seating_zone" onchange="updateZoneStyle()" type="radio" value="reading"/>
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-primary font-medium uppercase tracking-wider">Quiet Salon</span>
+<span class="material-symbols-outlined text-base text-primary">check_circle</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-1">Solitary walnut alcove</span>
+</label>
+<label class="zone-card relative flex flex-col p-3 rounded-DEFAULT bg-surface-container-low cursor-pointer transition-all hover:bg-surface-container-high">
+<input class="sr-only" name="seating_zone" onchange="updateZoneStyle()" type="radio" value="bar"/>
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface font-medium uppercase tracking-wider">Espresso Bar</span>
+<span class="material-symbols-outlined text-base text-outline opacity-40">radio_button_unchecked</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-1">Tactile travertine counter</span>
+</label>
+<label class="zone-card relative flex flex-col p-3 rounded-DEFAULT bg-surface-container-low cursor-pointer transition-all hover:bg-surface-container-high">
+<input class="sr-only" name="seating_zone" onchange="updateZoneStyle()" type="radio" value="courtyard"/>
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface font-medium uppercase tracking-wider">Sunlit Patio</span>
+<span class="material-symbols-outlined text-base text-outline opacity-40">radio_button_unchecked</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-1">Bamboo &amp; limestone garden</span>
+</label>
+</div>
+</div>
+<!-- Step 4: Sensory Tasting Add-On Toggle -->
+<div class="bg-surface-container-low p-space-md rounded-DEFAULT flex flex-col sm:flex-row items-start sm:items-center justify-between gap-space-sm">
+<div class="space-y-1">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-on-surface text-lg">Curated Single-Origin Flight</span>
+<span class="px-2 py-0.5 rounded-DEFAULT bg-surface-container-highest text-primary font-label-sm text-label-sm">+ $14 / Guest</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                  3 micro-lot extractions (washed Gesha, anaerobic SL28, natural heirloom) with sensory flavor card.
+                </p>
+</div>
+<label class="relative inline-flex items-center cursor-pointer shrink-0">
+<input checked="" class="sr-only peer" id="tasting-flight-toggle" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-surface peer-checked:bg-primary-container after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-on-primary-container after:rounded-full after:h-5 after:w-5 after:transition-all"></div>
+</label>
+</div>
+<!-- Step 5: Guest Information Inputs -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter">
+<div class="space-y-1.5">
+<label class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Full Name</label>
+<input class="w-full bg-surface-container-low text-on-surface placeholder:text-outline/40 font-body-sm text-body-sm px-4 py-3 rounded-DEFAULT focus:outline-none focus:bg-surface-container-high transition-colors" placeholder="Julian Vance" required="" type="text"/>
+</div>
+<div class="space-y-1.5">
+<label class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Email Address (for calendar sync)</label>
+<input class="w-full bg-surface-container-low text-on-surface placeholder:text-outline/40 font-body-sm text-body-sm px-4 py-3 rounded-DEFAULT focus:outline-none focus:bg-surface-container-high transition-colors" placeholder="julian@atelier.com" required="" type="email"/>
+</div>
+<div class="space-y-1.5">
+<label class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Mobile Contact</label>
+<input class="w-full bg-surface-container-low text-on-surface placeholder:text-outline/40 font-body-sm text-body-sm px-4 py-3 rounded-DEFAULT focus:outline-none focus:bg-surface-container-high transition-colors" placeholder="+1 (917) 555-0192" required="" type="tel"/>
+</div>
+<div class="space-y-1.5">
+<label class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Special Inquiries / Milk &amp; Roasting Preferences</label>
+<input class="w-full bg-surface-container-low text-on-surface placeholder:text-outline/40 font-body-sm text-body-sm px-4 py-3 rounded-DEFAULT focus:outline-none focus:bg-surface-container-high transition-colors" placeholder="Oat dairy, low acid preference, quiet nook requested" type="text"/>
+</div>
+</div>
+<!-- Submit Button & Confirmation Notice -->
+<div class="pt-space-xs flex flex-col sm:flex-row items-center justify-between gap-space-sm">
+<p class="font-label-sm text-label-sm text-outline order-2 sm:order-1">
+                Instant digital receipt. No booking fees. Cancellations honored with 1-hr notice.
+              </p>
+<button class="w-full sm:w-auto px-space-lg py-3.5 rounded-DEFAULT bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary font-label-md text-label-md uppercase tracking-widest transition-all duration-300 shadow-md order-1 sm:order-2 flex items-center justify-center gap-2" type="submit">
+<span>Confirm Reservation</span>
+<span class="material-symbols-outlined text-base">arrow_forward</span>
+</button>
+</div>
+</form>
+<!-- Dynamic Client-Side Confirmation State (Initially Hidden) -->
+<div class="hidden mt-space-md p-space-md bg-surface-container-high rounded-DEFAULT border-l-4 border-primary" id="confirmation-modal">
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary text-2xl">check_circle</span>
+<div class="space-y-1">
+<h4 class="font-headline-sm text-headline-sm text-on-surface text-base font-semibold">Residency Confirmed — Reference #NC-9428</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                  We look forward to welcoming you at 42 Crosby St on Oct 24, 2025 at 10:00 AM. Your sensory pass and calendar invite have been dispatched.
+                </p>
+<div class="pt-2 flex items-center gap-3 font-label-sm text-label-sm text-primary">
+<a class="underline hover:text-on-surface" href="#">Download .ICS Calendar</a>
+<span>•</span>
+<a class="underline hover:text-on-surface" href="#">Modify Ritual</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 4: Private Tasting & Cupping Salon Inquiry (Split Editorial Layout) -->
+<section class="w-full px-margin md:px-margin-tablet lg:px-margin-desktop py-space-xl bg-surface-container-low">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-center">
+<!-- Left: Sensory Imagery & Roast Master Badge -->
+<div class="lg:col-span-6 relative">
+<div class="relative h-96 md:h-[480px] w-full rounded-DEFAULT overflow-hidden shadow-xl">
+<img class="w-full h-full object-cover" data-alt="An intimate private coffee cupping table inside a moody dark wood laboratory salon, cupping bowls with freshly extracted rare light-roast single origin coffees, brass cupping spoons, tasting journals, and steam rising under dramatic beam lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsMwyYlcY9dQFtubGFaY499oJyWjo5WFOCUSuxqgdpUTy1UFxwaGaqIOnJeaIkUR38LfPFNMf4H38blbGXUC0mxLjI08sA77cxTgvdTrQaHKpNQcVAnhDzQPGVuklrf5LSFxQJvNMqhBYaqoc8S2CKcm_Qq5DhbLRwZYY5GC93sVUM65EVRh7o2z1LaK4toZvOrVJSAV4v_97-v-E6BoF7FnShNAogwKexqrriU5xW"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/30 to-transparent"></div>
+<div class="absolute bottom-6 left-6 right-6 p-space-sm bg-surface-container/90 backdrop-blur-md rounded-DEFAULT flex items-center justify-between">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary">Curated Masterclass</span>
+<p class="font-headline-sm text-headline-sm text-on-surface text-base">Alasdair Vance, Head of Roasting</p>
+</div>
+<span class="material-symbols-outlined text-primary text-xl">cognition</span>
+</div>
+</div>
+</div>
+<!-- Right: Inquiry Description & Specifications -->
+<div class="lg:col-span-6 flex flex-col gap-space-md">
+<div class="space-y-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary">Bespoke Engagements</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface leading-tight">
+              The Roast Master's Table &amp; Private Salons
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              For teams, design studios, and passionate coffee collectors seeking an immersive sensory retreat. Private 60-minute sensory cupping rituals held after hours in our sequestered tasting annex for parties of 4 to 12.
+            </p>
+</div>
+<!-- Feature Bullets Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm pt-space-xs">
+<div class="bg-surface-container p-3.5 rounded-DEFAULT space-y-1">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary">Micro-Lot Flights</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">4 rare seasonal auction-lot pour-overs and siphon extractions.</p>
+</div>
+<div class="bg-surface-container p-3.5 rounded-DEFAULT space-y-1">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary">Triangulation</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">SCA sensory triangulation scoring sheets and aroma wheel guidance.</p>
+</div>
+<div class="bg-surface-container p-3.5 rounded-DEFAULT space-y-1">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary">Viennoiserie</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Artisanal laminations and savory buckwheat galette pairings.</p>
+</div>
+<div class="bg-surface-container p-3.5 rounded-DEFAULT space-y-1">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary">Private Salon</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Exclusive residency of the rear courtyard and acoustic listening space.</p>
+</div>
+</div>
+<!-- Action Button & Response Protocol -->
+<div class="pt-space-xs flex flex-col sm:flex-row items-baseline gap-space-md">
+<a class="inline-flex items-center justify-center px-space-md py-3.5 rounded-DEFAULT bg-surface-container-high hover:bg-surface-container-highest text-primary font-label-md text-label-md uppercase tracking-widest transition-all shadow-sm" href="mailto:curator@noircafe.com?subject=Private%20Cupping%20Salon%20Inquiry">
+              Submit Cupping Inquiry
+            </a>
+<span class="font-label-sm text-label-sm text-outline">
+              Responses dispatched by Head Concierge within 12 hours.
+            </span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 5: Minimalist SoHo Cartography & Wayfinding Strip -->
+<section class="w-full px-margin md:px-margin-tablet lg:px-margin-desktop py-space-xl">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<!-- Section Title -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary">Neighborhood Wayfinding</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mt-1">Finding the Sanctuary on Crosby</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-md">
+          Tucked away on SoHo’s historic cobblestone stretch, between Broome and Spring Streets. Look for the discreet bronze crest and dark wood transom.
+        </p>
+</div>
+<!-- Map & Directions Block -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Interactive Cartography Canvas Block -->
+<div class="lg:col-span-8 bg-surface-container rounded-DEFAULT overflow-hidden relative min-h-[380px] shadow-lg flex flex-col justify-between p-space-md">
+<!-- Stylized Dark Map Layout SVG Mockup -->
+<div class="absolute inset-0 opacity-40 mix-blend-screen pointer-events-none">
+<svg class="w-full h-full text-outline-variant" fill="none" viewbox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+<!-- Grid Roads / Soho Blocks -->
+<path d="M50 0V450M180 0V450M320 0V450M460 0V450M600 0V450M740 0V450" stroke="currentColor" stroke-dasharray="4 4" stroke-width="2"></path>
+<path d="M0 80H800M0 190H800M0 310H800M0 400H800" stroke="currentColor" stroke-dasharray="4 4" stroke-width="2"></path>
+<!-- Crosby St Highlight -->
+<path d="M460 0V450" opacity="0.6" stroke="#C89666" stroke-width="6"></path>
+<!-- Broome St Cross -->
+<path d="M0 310H800" opacity="0.4" stroke="#C89666" stroke-width="4"></path>
+</svg>
+</div>
+<!-- Street Names Overlays -->
+<div class="relative z-10 flex justify-between font-label-sm text-label-sm text-outline uppercase tracking-widest">
+<span>Prince Street (North)</span>
+<span class="text-primary font-semibold">Crosby Cobblestone Corridor</span>
+<span>Broome Street (South)</span>
+</div>
+<!-- Central Pin Callout -->
+<div class="relative z-10 self-center my-auto flex flex-col items-center text-center">
+<div class="w-14 h-14 rounded-full bg-surface-container-lowest/90 backdrop-blur-md flex items-center justify-center text-primary shadow-xl ring-2 ring-primary/40 animate-bounce">
+<span class="material-symbols-outlined text-3xl">local_cafe</span>
+</div>
+<div class="mt-3 bg-surface-container-lowest/95 backdrop-blur-md px-4 py-2 rounded-DEFAULT shadow-lg">
+<p class="font-headline-sm text-headline-sm text-on-surface text-base font-semibold">42 Crosby Street</p>
+<p class="font-label-sm text-label-sm text-primary uppercase tracking-wider">Noir Café Flagship &amp; Roastery</p>
+</div>
+</div>
+<!-- Bottom Coordinates / Directions Link -->
+<div class="relative z-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-space-xs text-on-surface-variant font-label-sm text-label-sm">
+<span class="text-outline">40.7214° N, 73.9984° W • ELEVATION 11M</span>
+<a class="text-primary hover:underline flex items-center gap-1" href="https://maps.google.com" rel="noopener noreferrer" target="_blank">
+<span>Open in Google Maps</span>
+<span class="material-symbols-outlined text-xs">open_in_new</span>
+</a>
+</div>
+</div>
+<!-- Walking Routes & Subway Guidance -->
+<div class="lg:col-span-4 flex flex-col gap-space-sm justify-between">
+<div class="bg-surface-container p-space-md rounded-DEFAULT space-y-space-xs shadow-sm">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary">Transit Pathways</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface text-base">Arriving from the Subway</h3>
+<div class="space-y-3 pt-2 font-body-sm text-body-sm text-on-surface-variant">
+<div class="flex gap-2.5 items-start">
+<span class="w-5 h-5 rounded-full bg-yellow-500/20 text-yellow-300 font-label-sm text-label-sm flex items-center justify-center shrink-0">N</span>
+<p><strong class="text-on-surface">Prince St Station:</strong> Walk east 1 block to Crosby St, then south 1.5 blocks past Jersey St. Atelier is on the left.</p>
+</div>
+<div class="flex gap-2.5 items-start">
+<span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-300 font-label-sm text-label-sm flex items-center justify-center shrink-0">6</span>
+<p><strong class="text-on-surface">Spring St Station:</strong> Walk west 1 block to Crosby St, then south 40 paces. Hand-carved walnut double door.</p>
+</div>
+</div>
+</div>
+<div class="bg-surface-container p-space-md rounded-DEFAULT space-y-space-xs shadow-sm">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary">Accessibility &amp; Strollers</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Street-level zero-threshold entry on Crosby St. Restrooms are gender-neutral and fully ADA accessible. Assistance animals always welcomed with fresh water bowls.
+            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Inline Vanilla Script for Micro-Interactions -->
+<script>
+  function setPartySize(size, el) {
+    document.querySelectorAll('.party-btn').forEach(btn => {
+      btn.classList.remove('bg-primary-container', 'text-on-primary-container');
+      btn.classList.add('bg-surface-container-low', 'text-on-surface-variant');
+    });
+    el.classList.remove('bg-surface-container-low', 'text-on-surface-variant');
+    el.classList.add('bg-primary-container', 'text-on-primary-container');
+  }
+
+  function setTimeSlot(time, el) {
+    document.querySelectorAll('.time-slot-btn').forEach(btn => {
+      btn.classList.remove('bg-primary-container', 'text-on-primary-container', 'font-semibold');
+      btn.classList.add('bg-surface-container-low', 'text-on-surface-variant');
+    });
+    el.classList.remove('bg-surface-container-low', 'text-on-surface-variant');
+    el.classList.add('bg-primary-container', 'text-on-primary-container', 'font-semibold');
+  }
+
+  function updateZoneStyle() {
+    const cards = document.querySelectorAll('.zone-card');
+    cards.forEach(card => {
+      const radio = card.querySelector('input[type="radio"]');
+      const icon = card.querySelector('.material-symbols-outlined');
+      const title = card.querySelector('.font-label-md');
+      if (radio.checked) {
+        icon.textContent = 'check_circle';
+        icon.classList.remove('opacity-40', 'text-outline');
+        icon.classList.add('text-primary');
+        title.classList.add('text-primary');
+        title.classList.remove('text-on-surface');
+      } else {
+        icon.textContent = 'radio_button_unchecked';
+        icon.classList.add('opacity-40', 'text-outline');
+        icon.classList.remove('text-primary');
+        title.classList.remove('text-primary');
+        title.classList.add('text-on-surface');
+      }
+    });
+  }
+
+  function handleReservationSubmit() {
+    const modal = document.getElementById('confirmation-modal');
+    modal.classList.remove('hidden');
+    modal.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }
+</script></main><footer class="w-full bg-surface-container-lowest text-on-surface-variant py-space-xl border-t border-outline-variant/15"><div class="w-full px-margin md:px-margin-tablet lg:px-margin-desktop grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-desktop"><div class="lg:col-span-4 flex flex-col space-y-space-md"><div class="flex items-baseline gap-space-xs"><span class="font-headline-sm text-headline-sm uppercase text-on-surface tracking-wider">NOIR CAFÉ ATELIER</span><span class="font-label-sm text-label-sm uppercase text-primary">Reserve</span></div><p class="font-body-md text-body-md text-on-surface-variant max-w-sm">Slow luxury, artisanal extraction, and sensory intimacy. Micro-lot terroirs roasted in small batches to preserve singular volcanic and high-elevation aromatics.</p><div class="flex items-center gap-space-sm pt-space-xs"><a class="w-8 h-8 rounded-full bg-surface-container-high hover:bg-surface-container-highest flex items-center justify-center text-on-surface transition-colors" href="#"><span class="material-symbols-outlined text-sm">local_cafe</span></a><a class="w-8 h-8 rounded-full bg-surface-container-high hover:bg-surface-container-highest flex items-center justify-center text-on-surface transition-colors" href="#"><span class="material-symbols-outlined text-sm">share</span></a><a class="w-8 h-8 rounded-full bg-surface-container-high hover:bg-surface-container-highest flex items-center justify-center text-on-surface transition-colors" href="#"><span class="material-symbols-outlined text-sm">public</span></a></div></div><div class="lg:col-span-2 flex flex-col space-y-space-sm"><h4 class="font-label-md text-label-md uppercase tracking-widest text-primary">Chapters</h4><ul class="flex flex-col space-y-2"><li class="nav-item"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="home" href="#">The Atelier</a></li><li class="nav-item"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="menu" href="#">Sensory Offerings</a></li><li class="nav-item"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="our-story" href="#">Our Story &amp; Terroir</a></li><li class="nav-item"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="locations-reservations" href="#">Locations &amp; Reservations</a></li></ul></div><div class="lg:col-span-3 flex flex-col space-y-space-sm"><h4 class="font-label-md text-label-md uppercase tracking-widest text-primary">Service Hours</h4><div class="flex flex-col space-y-space-xs font-body-sm text-body-sm"><div class="flex justify-between py-1"><span class="text-on-surface-variant">Monday – Friday</span><span class="text-on-surface font-medium">07:00 – 18:00</span></div><div class="flex justify-between py-1"><span class="text-on-surface-variant">Saturday – Sunday</span><span class="text-on-surface font-medium">08:00 – 19:00</span></div><div class="flex justify-between py-1"><span class="text-on-surface-variant">Private Tasting Salon</span><span class="text-primary font-medium">By Reservation</span></div><p class="text-outline font-label-sm text-label-sm pt-space-xs">Precision espresso, seasonal pour-over &amp; ceremonial tea service.</p></div></div><div class="lg:col-span-3 flex flex-col space-y-space-sm"><h4 class="font-label-md text-label-md uppercase tracking-widest text-primary">The Gazette</h4><p class="font-body-sm text-body-sm text-on-surface-variant">Receive seasonal micro-lot release notes, cupping schedules, and harvest reports.</p><form class="flex flex-col space-y-space-xs pt-space-xs" onsubmit="event.preventDefault();"><div class="relative flex items-center"><input class="w-full bg-surface-container-low text-on-surface placeholder:text-outline font-body-sm text-body-sm px-space-sm py-2.5 rounded-lg focus:outline-none focus:bg-surface-container transition-all" placeholder="Your email address" type="email"/><button class="absolute right-1 px-space-sm py-1.5 rounded-DEFAULT bg-primary text-on-primary font-label-sm text-label-sm uppercase tracking-wider hover:bg-primary-fixed-dim transition-colors" type="submit">Join</button></div><span class="font-label-sm text-label-sm text-outline">Discreet dispatches only. Unsubscribe at whim.</span></form></div></div><div class="w-full px-margin md:px-margin-tablet lg:px-margin-desktop mt-space-xl pt-space-md flex flex-col sm:flex-row items-center justify-between gap-space-sm font-label-sm text-label-sm text-outline"><p>© 2025 NOIR CAFÉ ATELIER. ALL RIGHTS RESERVED.</p><div class="flex items-center gap-space-md"><a class="hover:text-on-surface transition-colors" href="#">PRIVACY CHARTER</a><a class="hover:text-on-surface transition-colors" href="#">TERMS OF SERVICE</a><a class="hover:text-on-surface transition-colors" href="#">ETHICAL SOURCING</a></div></div></footer></body></html>
